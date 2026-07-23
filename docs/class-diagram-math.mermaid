@@ -1,0 +1,168 @@
+classDiagram
+    class Data {
+        <<existing singleton>>
+        + books()
+        + unit(book, unit)
+        + exercises(grade) Promise~ExerciseBank~
+        + challenge() Promise~ChallengeCfg~
+        + mathExercises(grade) Promise~MathBank~
+        + mathChallenge() Promise~MathChallengeCfg~
+    }
+    class Question {
+        <<abstract>>
+        + String id
+        + String type
+        + String grade
+        + String subject
+        + String topic
+        + String point
+        + String question
+        + Number timer
+        + String figure
+        + String explain
+    }
+    class ChooseQ {
+        + String[] options
+        + int answer
+    }
+    class FillQ {
+        + String answer
+        + String[] accept
+    }
+    class MatchQ {
+        + Pair[] pairs
+    }
+    class Pair {
+        + String left
+        + String right
+        + String leftEmoji
+    }
+    class MathBank {
+        + String grade
+        + map~String,Question[]~ topics
+    }
+    class MathChallengeCfg {
+        + MathLevel[] levels
+    }
+    class MathLevel {
+        + String id
+        + String grade
+        + int level
+        + String title
+        + String[] topics
+        + String[] types
+        + int count
+        + StarRule starRule
+    }
+    class StarRule {
+        + float three
+        + float two
+        + float one
+    }
+    class MathSession {
+        + String mode
+        + String grade
+        + String topic
+        + String levelId
+        + Question[] queue
+        + int qidx
+        + int correct
+        + int combo
+        + int maxCombo
+        + Question[] wrongItems
+        + long startTime
+        + buildQueue(raw, opts)
+        + current() Question
+        + judge(answer) Result
+        + next() bool
+        + event(correct, item)
+        + settle() Summary
+        + computeStars(acc, maxCombo, rule)
+    }
+    class Result {
+        + bool correct
+        + Question q
+    }
+    class Summary {
+        + int total
+        + int correct
+        + float acc
+        + int stars
+        + int maxCombo
+        + long timeMs
+    }
+    class WrongItem {
+        + String id
+        + String type
+        + String grade
+        + String topic
+        + String point
+        + String question
+        + String[] options
+        + Pair[] pairs
+        + String answer
+        + String figure
+        + String explain
+        + String wrongAt
+        + int times
+    }
+    class MathStore {
+        + KEY_WRONG = 'wrongbook_math'
+        + KEY_PROGRESS = 'math_progress'
+        + KEY_CHALLENGE = 'math_challenge'
+        + addWrong(item) void
+        + listWrong() WrongItem[]
+        + removeWrong(id) void
+        + clearWrong() void
+        + recordSession(grade, topic, correct, total) void
+        + setStars(id, stars, acc) void
+        + unlock(id) void
+        + getChallenge(id) Object
+    }
+    class SubjectEntry {
+        + String id
+        + String ic
+        + String title
+        + String desc
+        + String meta
+        + String hash
+        + String cls
+    }
+    class Math {
+        <<controller singleton>>
+        + renderHome(view) void
+        + renderPractice(view, grade, topic) void
+        + renderChallenge(view, grade, level) void
+        + renderResult(view) void
+        + renderWrong(view) void
+        + onAct(act, t, e) void
+        + nav(active) String
+        + NAV SubjectEntry[]
+    }
+    class SubjectHall {
+        + renderSubjectHall(view) void
+        + renderChineseSoon(view) void
+        + legacyEnglishRedirect(h) bool
+        + dispatchEnglishCore(view, h) void
+        + dispatchMath(view, h) void
+        + SUBJECTS SubjectEntry[]
+    }
+
+    Question <|-- ChooseQ
+    Question <|-- FillQ
+    Question <|-- MatchQ
+    MatchQ *-- Pair
+    MathBank o-- Question
+    MathChallengeCfg o-- MathLevel
+    MathLevel *-- StarRule
+    MathSession --> Question : queue
+    MathSession ..> Result
+    MathSession ..> Summary
+    Math ..> MathSession : creates
+    Math ..> MathStore : persists
+    Data ..> MathBank
+    Data ..> MathChallengeCfg
+    MathStore o-- WrongItem
+    SubjectHall ..> SubjectEntry : hall cards
+    SubjectHall ..> Math : route #/math
+    SubjectHall ..> Data : legacy #/en redirect

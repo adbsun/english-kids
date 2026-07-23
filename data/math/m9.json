@@ -1,0 +1,691 @@
+{
+  "grade": "m9",
+  "subject": "math",
+  "topics": {
+    "expr": [
+      {
+        "id": "m9_expr_f01",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式",
+        "question": "化简：√(5²) = ?",
+        "answer": "5",
+        "accept": [
+          "5"
+        ],
+        "explain": "√(5²) = 5（算术平方根取非负）。"
+      },
+      {
+        "id": "m9_expr_f02",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式",
+        "question": "化简：√(2²) = ?",
+        "answer": "2",
+        "accept": [
+          "2"
+        ],
+        "explain": "√(2²) = 2（算术平方根取非负）。"
+      },
+      {
+        "id": "m9_expr_f03",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式乘法",
+        "question": "计算：√2 · √2 = ?",
+        "answer": "2",
+        "accept": [
+          "2"
+        ],
+        "explain": "√2 · √2 = √(2×2) = √4 = 2。"
+      },
+      {
+        "id": "m9_expr_f04",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式",
+        "question": "化简：√(3²) = ?",
+        "answer": "3",
+        "accept": [
+          "3"
+        ],
+        "explain": "√(3²) = 3（算术平方根取非负）。"
+      },
+      {
+        "id": "m9_expr_f06",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式",
+        "question": "化简：√(6²) = ?",
+        "answer": "6",
+        "accept": [
+          "6"
+        ],
+        "explain": "√(6²) = 6（算术平方根取非负）。"
+      },
+      {
+        "id": "m9_expr_f07",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式乘法",
+        "question": "计算：√3 · √3 = ?",
+        "answer": "3",
+        "accept": [
+          "3"
+        ],
+        "explain": "√3 · √3 = √(3×3) = √9 = 3。"
+      },
+      {
+        "id": "m9_expr_f09",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "expr",
+        "point": "二次根式",
+        "question": "化简：√(4²) = ?",
+        "answer": "4",
+        "accept": [
+          "4"
+        ],
+        "explain": "√(4²) = 4（算术平方根取非负）。"
+      }
+    ],
+    "equation": [
+      {
+        "id": "m9_equation_f01",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -4x + 4 = 0 的一个正根是？",
+        "answer": "2",
+        "accept": [
+          "2",
+          "x=2"
+        ],
+        "explain": "因式分解：(x−2)(x−2)=0，根为 x=2 或 x=2。"
+      },
+      {
+        "id": "m9_equation_f02",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -7x + 12 = 0 的一个正根是？",
+        "answer": "4",
+        "accept": [
+          "4",
+          "x=4"
+        ],
+        "explain": "因式分解：(x−3)(x−4)=0，根为 x=3 或 x=4。"
+      },
+      {
+        "id": "m9_equation_f03",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -5x + 4 = 0 的一个正根是？",
+        "answer": "4",
+        "accept": [
+          "4",
+          "x=4"
+        ],
+        "explain": "因式分解：(x−1)(x−4)=0，根为 x=1 或 x=4。"
+      },
+      {
+        "id": "m9_equation_f04",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -6x + 5 = 0 的一个正根是？",
+        "answer": "5",
+        "accept": [
+          "5",
+          "x=5"
+        ],
+        "explain": "因式分解：(x−1)(x−5)=0，根为 x=1 或 x=5。"
+      },
+      {
+        "id": "m9_equation_f05",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -9x + 20 = 0 的一个正根是？",
+        "answer": "5",
+        "accept": [
+          "5",
+          "x=5"
+        ],
+        "explain": "因式分解：(x−4)(x−5)=0，根为 x=4 或 x=5。"
+      },
+      {
+        "id": "m9_equation_f06",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -8x + 16 = 0 的一个正根是？",
+        "answer": "4",
+        "accept": [
+          "4",
+          "x=4"
+        ],
+        "explain": "因式分解：(x−4)(x−4)=0，根为 x=4 或 x=4。"
+      },
+      {
+        "id": "m9_equation_f07",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -6x + 9 = 0 的一个正根是？",
+        "answer": "3",
+        "accept": [
+          "3",
+          "x=3"
+        ],
+        "explain": "因式分解：(x−3)(x−3)=0，根为 x=3 或 x=3。"
+      },
+      {
+        "id": "m9_equation_f08",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -4x + 3 = 0 的一个正根是？",
+        "answer": "3",
+        "accept": [
+          "3",
+          "x=3"
+        ],
+        "explain": "因式分解：(x−1)(x−3)=0，根为 x=1 或 x=3。"
+      },
+      {
+        "id": "m9_equation_f09",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -6x + 8 = 0 的一个正根是？",
+        "answer": "4",
+        "accept": [
+          "4",
+          "x=4"
+        ],
+        "explain": "因式分解：(x−4)(x−2)=0，根为 x=4 或 x=2。"
+      },
+      {
+        "id": "m9_equation_f10",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元二次方程",
+        "question": "方程 x² -8x + 15 = 0 的一个正根是？",
+        "answer": "5",
+        "accept": [
+          "5",
+          "x=5"
+        ],
+        "explain": "因式分解：(x−3)(x−5)=0，根为 x=3 或 x=5。"
+      },
+      {
+        "id": "m9_equation_m101",
+        "type": "match",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "equation",
+        "point": "方程—解",
+        "question": "把左边的方程和右边的解连起来",
+        "pairs": [
+          {
+            "left": "x + 3 = 7",
+            "right": "x = 4",
+            "audio": "",
+            "leftEmoji": "📐"
+          },
+          {
+            "left": "2x = 10",
+            "right": "x = 5",
+            "audio": "",
+            "leftEmoji": "📏"
+          },
+          {
+            "left": "3x = 9",
+            "right": "x = 3",
+            "audio": "",
+            "leftEmoji": "➗"
+          },
+          {
+            "left": "x − 2 = 1",
+            "right": "x = 3",
+            "audio": "",
+            "leftEmoji": "✏️"
+          }
+        ],
+        "explain": "x + 3 = 7 → x = 4；2x = 10 → x = 5；3x = 9 → x = 3；x − 2 = 1 → x = 3。"
+      }
+    ],
+    "function": [
+      {
+        "id": "m9_function_f01",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 3(x−3)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 3(x−3)² ≥ 0，当 x=3 时取最小值 0。"
+      },
+      {
+        "id": "m9_function_f02",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 2(x−0)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 2(x−0)² ≥ 0，当 x=0 时取最小值 0。"
+      },
+      {
+        "id": "m9_function_f03",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 3(x−0)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 3(x−0)² ≥ 0，当 x=0 时取最小值 0。"
+      },
+      {
+        "id": "m9_function_f04",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 3(x−2)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 3(x−2)² ≥ 0，当 x=2 时取最小值 0。"
+      },
+      {
+        "id": "m9_function_f05",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 2(x−3)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 2(x−3)² ≥ 0，当 x=3 时取最小值 0。"
+      },
+      {
+        "id": "m9_function_f06",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 3(x−1)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 3(x−1)² ≥ 0，当 x=1 时取最小值 0。"
+      },
+      {
+        "id": "m9_function_f08",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "function",
+        "point": "二次函数最值",
+        "question": "二次函数 y = 1(x−1)² 的最小值是？",
+        "answer": "0",
+        "accept": [
+          "0",
+          "0个",
+          "零"
+        ],
+        "explain": "平方项 1(x−1)² ≥ 0，当 x=1 时取最小值 0。"
+      }
+    ],
+    "geometry": [
+      {
+        "id": "m9_geometry_f01",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的周长",
+        "question": "圆的半径 r = 7，周长大约是多少？（π 取 3.14）",
+        "answer": "43.96",
+        "accept": [
+          "43.96",
+          "43.96"
+        ],
+        "explain": "C = 2πr ≈ 2 × 3.14 × 7 = 43.96。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      },
+      {
+        "id": "m9_geometry_f02",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的面积",
+        "question": "圆的半径 r = 7，面积大约是多少？（π 取 3.14）",
+        "answer": "153.86",
+        "accept": [
+          "153.86",
+          "153.86"
+        ],
+        "explain": "S = πr² ≈ 3.14 × 7² = 153.86。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      },
+      {
+        "id": "m9_geometry_c03",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "三角函数",
+        "question": "在直角三角形里，sin 30° 等于多少？",
+        "options": [
+          "1/2",
+          "√3/2",
+          "1",
+          "√2/2"
+        ],
+        "answer": 0,
+        "explain": "30° 角的对边是斜边的一半，所以 sin30° = 1/2。",
+        "figure": "<svg viewBox='0 0 100 100'><polygon points='15,82 85,82 15,22' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><path d='M15,70 L27,70 L27,82 Z' fill='none' stroke='#FF5B7A' stroke-width='3'/></svg>"
+      },
+      {
+        "id": "m9_geometry_f04",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的面积",
+        "question": "圆的半径 r = 5，面积大约是多少？（π 取 3.14）",
+        "answer": "78.50",
+        "accept": [
+          "78.50",
+          "78.5"
+        ],
+        "explain": "S = πr² ≈ 3.14 × 5² = 78.50。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      },
+      {
+        "id": "m9_geometry_f06",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的周长",
+        "question": "圆的半径 r = 5，周长大约是多少？（π 取 3.14）",
+        "answer": "31.40",
+        "accept": [
+          "31.40",
+          "31.4"
+        ],
+        "explain": "C = 2πr ≈ 2 × 3.14 × 5 = 31.40。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      },
+      {
+        "id": "m9_geometry_f07",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的周长",
+        "question": "圆的半径 r = 10，周长大约是多少？（π 取 3.14）",
+        "answer": "62.80",
+        "accept": [
+          "62.80",
+          "62.8"
+        ],
+        "explain": "C = 2πr ≈ 2 × 3.14 × 10 = 62.80。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      },
+      {
+        "id": "m9_geometry_f08",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的面积",
+        "question": "圆的半径 r = 6，面积大约是多少？（π 取 3.14）",
+        "answer": "113.04",
+        "accept": [
+          "113.04",
+          "113.04"
+        ],
+        "explain": "S = πr² ≈ 3.14 × 6² = 113.04。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      },
+      {
+        "id": "m9_geometry_f09",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "圆的周长",
+        "question": "圆的半径 r = 2，周长大约是多少？（π 取 3.14）",
+        "answer": "12.56",
+        "accept": [
+          "12.56",
+          "12.56"
+        ],
+        "explain": "C = 2πr ≈ 2 × 3.14 × 2 = 12.56。",
+        "figure": "<svg viewBox='0 0 100 100'><circle cx='50' cy='50' r='34' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><line x1='50' y1='50' x2='84' y2='50' stroke='#FF5B7A' stroke-width='3'/><text x='62' y='44' font-size='12' fill='#FF5B7A'>r</text></svg>"
+      }
+    ],
+    "stats": [
+      {
+        "id": "m9_stats_c01",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "概率",
+        "question": "袋子里有 4 个红球、1 个蓝球，任意摸一个，摸到红球的概率是？",
+        "options": [
+          "1/4",
+          "1/6",
+          "1/5",
+          "4/5"
+        ],
+        "answer": 2,
+        "explain": "红球 4 个，总数 5 个，概率 = 4/5 = 1/5。"
+      },
+      {
+        "id": "m9_stats_c02",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "概率",
+        "question": "袋子里有 1 个红球、3 个蓝球，任意摸一个，摸到红球的概率是？",
+        "options": [
+          "1/5",
+          "1/3",
+          "1/4",
+          "1/4"
+        ],
+        "answer": 2,
+        "explain": "红球 1 个，总数 4 个，概率 = 1/4 = 1/4。"
+      },
+      {
+        "id": "m9_stats_f03",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 8、4、5 的平均数是多少？",
+        "answer": "5.7",
+        "accept": [
+          "5.7"
+        ],
+        "explain": "平均数 = (8+4+5) ÷ 3 = 5.7。"
+      },
+      {
+        "id": "m9_stats_f04",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "众数",
+        "question": "数据 5、5、5、1、4、4 的众数是什么？",
+        "answer": "5",
+        "accept": [
+          "5"
+        ],
+        "explain": "出现次数最多的数是 5，所以众数是 5。"
+      },
+      {
+        "id": "m9_stats_f05",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "中位数",
+        "question": "数据 10、12、13、16、20 的中位数是多少？",
+        "answer": "13",
+        "accept": [
+          "13"
+        ],
+        "explain": "5个数从小到大排，第3个就是中位数：13。"
+      },
+      {
+        "id": "m9_stats_f06",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 9、10、9 的平均数是多少？",
+        "answer": "9.3",
+        "accept": [
+          "9.3"
+        ],
+        "explain": "平均数 = (9+10+9) ÷ 3 = 9.3。"
+      },
+      {
+        "id": "m9_stats_f07",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "众数",
+        "question": "数据 6、6、6、3、5、4 的众数是什么？",
+        "answer": "6",
+        "accept": [
+          "6"
+        ],
+        "explain": "出现次数最多的数是 6，所以众数是 6。"
+      },
+      {
+        "id": "m9_stats_f08",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 3、6、3、2、4 的平均数是多少？",
+        "answer": "3.6",
+        "accept": [
+          "3.6"
+        ],
+        "explain": "平均数 = (3+6+3+2+4) ÷ 5 = 3.6。"
+      },
+      {
+        "id": "m9_stats_c09",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "概率",
+        "question": "袋子里有 4 个红球、1 个蓝球，任意摸一个，摸到红球的概率是？",
+        "options": [
+          "1/6",
+          "1/5",
+          "4/5",
+          "1/4"
+        ],
+        "answer": 1,
+        "explain": "红球 4 个，总数 5 个，概率 = 4/5 = 1/5。"
+      },
+      {
+        "id": "m9_stats_f10",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "math",
+        "topic": "stats",
+        "point": "众数",
+        "question": "数据 1、1、1、1、1、5 的众数是什么？",
+        "answer": "1",
+        "accept": [
+          "1"
+        ],
+        "explain": "出现次数最多的数是 1，所以众数是 1。"
+      }
+    ]
+  }
+}

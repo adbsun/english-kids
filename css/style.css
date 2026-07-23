@@ -1083,3 +1083,213 @@ html, body {
   .ex-mode-grid { grid-template-columns: 1fr; }
 }
 
+/* ============ 学科大厅 + 数学学科模块（复用 :root token，新增 --math 主题色） ============ */
+:root {
+  --math: #FF5B7A;
+  --math-soft: #FFE9F0;
+  --math-deep: #E8415F;
+  --math-grad: linear-gradient(135deg, #FF7A96, #FF5B7A);
+}
+
+/* —— 学科大厅（#/ 落地页，无底部导航）—— */
+.subj-hall { padding-bottom: 32px; }
+.subj-topbar { background: var(--math-grad); }
+.subj-hero {
+  background: var(--math-grad);
+  border-radius: var(--radius-lg); padding: var(--pad); margin-bottom: var(--gap);
+  display: flex; flex-direction: column; gap: 6px; color: #fff;
+  box-shadow: 0 6px 18px rgba(255, 91, 122, .25);
+}
+.subj-hero .hello { font-size: 26px; font-weight: 800; }
+.subj-hero .subj-sub { color: rgba(255,255,255,.92); font-size: 16px; }
+.subj-grid { display: flex; flex-direction: column; gap: var(--gap); }
+.subj-card {
+  display: flex; align-items: center; gap: var(--gap-sm);
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg);
+  padding: var(--pad); cursor: pointer; min-height: 96px;
+  box-shadow: 0 6px 18px rgba(43,52,69,.07);
+  transition: transform .08s ease, box-shadow .15s ease;
+}
+.subj-card:active { transform: scale(.98); }
+.subj-ic {
+  flex: 0 0 auto; width: 60px; height: 60px; border-radius: var(--radius-md);
+  display: flex; align-items: center; justify-content: center; font-size: 32px;
+}
+.subj-body { flex: 1; min-width: 0; }
+.subj-title { font-size: 22px; font-weight: 800; }
+.subj-desc { color: var(--muted); font-size: 14px; }
+.subj-meta { color: var(--muted); font-size: 13px; white-space: nowrap; }
+.subj-go { color: var(--muted); font-size: 24px; }
+.subj-card.en .subj-ic { background: var(--blue-soft); }
+.subj-card.math .subj-ic { background: var(--math-soft); }
+.subj-card.math { border-color: var(--math-soft); }
+.subj-card.soon { opacity: .72; }
+.subj-card.soon .subj-ic { background: #EEF2F7; }
+
+/* —— 数学通用页面容器 —— */
+.mth-page { padding-bottom: 110px; }
+.mth-hero {
+  background: var(--math-grad);
+  border-radius: var(--radius-lg); padding: var(--pad); margin-bottom: var(--gap);
+  display: flex; flex-direction: column; gap: 6px; color: #fff;
+  box-shadow: 0 6px 18px rgba(255, 91, 122, .22);
+}
+.mth-hero .hello { font-size: 26px; font-weight: 800; }
+.mth-hero .sub { color: rgba(255,255,255,.92); font-size: 16px; }
+
+/* —— 模式卡片（闯关 / 错题）—— */
+.mth-mode-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap); margin-bottom: var(--gap); }
+.mth-mode {
+  display: flex; align-items: center; gap: var(--gap-sm);
+  background: #fff; border: 2px solid var(--line); border-radius: var(--radius-lg);
+  padding: var(--pad); cursor: pointer; min-height: 110px; box-shadow: 0 6px 18px rgba(43,52,69,.07);
+  transition: transform .08s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.mth-mode:active { transform: scale(.97); }
+.mth-mode.sel { border-color: var(--math); background: var(--math-soft); box-shadow: 0 0 0 3px var(--math-soft); }
+.mth-mode-ic { flex: 0 0 auto; width: 56px; height: 56px; border-radius: var(--radius-md); background: var(--math-soft); display: flex; align-items: center; justify-content: center; font-size: 30px; }
+.mth-mode.sel .mth-mode-ic { background: var(--math); }
+.mth-mode-body { flex: 1; min-width: 0; }
+.mth-mode-title { font-size: 21px; font-weight: 800; }
+.mth-mode-meta { color: var(--muted); font-size: 14px; }
+
+/* —— 选择 chips（年级 / 知识点）—— */
+.mth-pick-title { font-size: 18px; font-weight: 800; margin: var(--gap) 0 10px; display: flex; align-items: center; gap: 8px; }
+.mth-pick-title::before { content: ""; width: 5px; height: 18px; border-radius: 3px; background: var(--math); }
+.mth-chip-wrap { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: var(--gap); }
+.mth-chip {
+  border: 2px solid var(--line); background: #fff; color: var(--text);
+  border-radius: 999px; padding: 10px 18px; font-size: 18px; font-weight: 700; cursor: pointer;
+  min-height: 48px; transition: transform .08s ease, background .15s, border-color .15s, color .15s;
+}
+.mth-chip:active { transform: scale(.96); }
+.mth-chip.sel { background: var(--math); color: #fff; border-color: var(--math); }
+.mth-chip.grade { font-size: 17px; }
+
+/* —— 题目卡片 —— */
+.mth-qcard { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--pad); box-shadow: 0 6px 18px rgba(43,52,69,.07); }
+.mth-progress { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 15px; color: var(--muted); margin-bottom: 10px; }
+.mth-combo { color: var(--math); font-weight: 800; font-size: 16px; white-space: nowrap; }
+.mth-combo.hot { animation: game-pop .4s ease; }
+.mth-q { font-size: 22px; font-weight: 800; line-height: 1.5; margin-bottom: 14px; word-break: break-word; }
+.mth-play-row { margin-bottom: 12px; display: flex; gap: 8px; flex-wrap: wrap; }
+.mth-play {
+  display: inline-flex; align-items: center; gap: 6px; border: none; cursor: pointer;
+  background: var(--math-soft); color: var(--math-deep); border-radius: 999px;
+  padding: 8px 16px; font-size: 16px; font-weight: 700;
+}
+.mth-play.sm { padding: 6px 12px; font-size: 14px; }
+.mth-play:active { transform: scale(.96); }
+
+/* —— 选项 —— */
+.mth-opts { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--gap-sm); }
+.mth-opt {
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 60px;
+  border: 2px solid var(--line); background: #fff; border-radius: var(--radius-md);
+  font-size: 20px; font-weight: 700; cursor: pointer; padding: 10px 14px; text-align: center;
+  transition: transform .08s ease, border-color .15s, background .15s, color .15s;
+}
+.mth-opt:active { transform: scale(.98); }
+.mth-opt.correct { border-color: var(--ok); background: #E9FBF1; color: var(--ok); }
+.mth-opt.wrong { border-color: var(--err); background: #FDEEEE; color: var(--err); }
+.mth-opt:disabled { opacity: .65; cursor: default; }
+
+/* —— 填空题 —— */
+.mth-fill-input {
+  width: 100%; min-height: 56px; font-size: 22px; font-weight: 700; text-align: center;
+  border: 2px solid var(--line); border-radius: var(--radius-md); padding: 10px 14px;
+  color: var(--text); outline: none; background: #fff;
+}
+.mth-fill-input:focus { border-color: var(--math); }
+.mth-actions { display: flex; gap: var(--gap-sm); margin-top: 12px; }
+.mth-actions .btn { flex: 1; }
+
+/* —— 连线题 —— */
+.mth-match { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap-sm); }
+.mth-match-col { display: flex; flex-direction: column; gap: 10px; }
+.mth-match-item {
+  display: flex; align-items: center; gap: 8px; min-height: 56px;
+  border: 2px solid var(--line); background: #fff; border-radius: var(--radius-md);
+  padding: 8px 12px; font-size: 18px; font-weight: 700; cursor: pointer;
+  transition: transform .08s ease, border-color .15s, background .15s, color .15s;
+}
+.mth-match-item:active { transform: scale(.97); }
+.mth-match-item .mth-match-emoji { font-size: 26px; }
+.mth-match-item .mth-match-num { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: var(--math-soft); color: var(--math-deep); display: inline-flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 800; }
+.mth-match-item.sel { border-color: var(--math); background: var(--math-soft); }
+.mth-match-item.matched { border-color: var(--ok); background: #E9FBF1; color: var(--ok); cursor: default; }
+.mth-match-item.wrong { border-color: var(--err); background: #FDEEEE; color: var(--err); }
+
+/* —— 图形 figure 容器（内联 SVG，声明式、离线可用）—— */
+.mth-figure { display: flex; align-items: center; justify-content: center; margin: 8px 0 16px; }
+.mth-figure svg { width: 140px; height: 140px; max-width: 60%; }
+
+/* —— 限时计时条（setInterval 仅更新宽度，超时反馈纯视觉，不调用 TTS）—— */
+.mth-timer { height: 8px; border-radius: 999px; background: var(--line); overflow: hidden; margin-bottom: 12px; }
+.mth-timer-bar { height: 100%; width: 100%; background: var(--math); border-radius: 999px; transition: width .1s linear; }
+.mth-timer.low .mth-timer-bar { background: var(--err); }
+
+/* —— 解析 —— */
+.mth-explain { background: #FFF7FA; border: 1px solid var(--math-soft); border-radius: var(--radius-sm); padding: 10px 14px; font-size: 16px; color: var(--text); margin-top: 8px; line-height: 1.5; }
+
+/* —— 结果页 —— */
+.mth-result { display: flex; justify-content: center; padding: 8px 0 20px; }
+.mth-result-card { width: 100%; max-width: 480px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius-lg); padding: var(--pad); text-align: center; box-shadow: 0 8px 24px rgba(43,52,69,.1); }
+.mth-result-title { font-size: 28px; font-weight: 800; }
+.mth-result-stars { font-size: 40px; color: var(--yellow); letter-spacing: 4px; margin: 6px 0; }
+.mth-result-score { font-size: 48px; font-weight: 900; color: var(--math); line-height: 1.1; }
+.mth-result-score small { font-size: 20px; color: var(--muted); font-weight: 700; }
+.mth-result-row { font-size: 18px; color: var(--text); margin: 4px 0; }
+.mth-result-actions { display: flex; gap: var(--gap-sm); flex-wrap: wrap; justify-content: center; margin-top: 16px; }
+
+/* —— 错题本 —— */
+.mth-wrong-list { display: flex; flex-direction: column; gap: var(--gap-sm); }
+.mth-wrong-item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius-md); padding: 16px var(--pad); box-shadow: 0 4px 14px rgba(43,52,69,.06); }
+.mth-wrong-q { font-size: 19px; font-weight: 700; margin-bottom: 6px; }
+.mth-wrong-meta { font-size: 14px; color: var(--muted); margin-bottom: 6px; }
+.mth-wrong-ans { font-size: 16px; color: var(--ok); font-weight: 700; }
+.mth-wrong-explain { font-size: 14px; color: var(--text); margin-top: 4px; line-height: 1.5; }
+.mth-wrong-times { display: inline-block; font-size: 12px; color: var(--math-deep); background: var(--math-soft); border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+
+/* —— 降级空态 —— */
+.mth-empty { text-align: center; padding: 48px 16px; color: var(--muted); }
+.mth-empty-ic { font-size: 56px; margin-bottom: 10px; }
+
+/* —— 数学底部导航（独立 6 项，不改动全局 bottomnav）—— */
+.mth-nav {
+  flex: 0 0 auto; display: grid; grid-template-columns: repeat(6, 1fr);
+  background: #fff; border-top: 1px solid var(--line);
+  padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
+}
+.mth-nav button {
+  border: none; background: none; cursor: pointer;
+  display: flex; flex-direction: column; align-items: center; gap: 4px;
+  color: var(--muted); font-size: 12px; padding: 8px 0; min-height: var(--tap);
+}
+.mth-nav button .ic { font-size: 24px; line-height: 1; }
+.mth-nav button.active { color: var(--math); font-weight: 700; }
+
+/* —— 闯关关卡列表 —— */
+.mth-level-grid { display: flex; flex-direction: column; gap: var(--gap-sm); }
+.mth-grade-group { font-size: 14px; color: var(--muted); font-weight: 700; width: 100%; margin: 4px 0 -2px; }
+.mth-level {
+  display: flex; align-items: center; gap: var(--gap-sm);
+  background: #fff; border: 2px solid var(--line); border-radius: var(--radius-lg);
+  padding: var(--pad); cursor: pointer; min-height: 84px;
+  box-shadow: 0 6px 18px rgba(43,52,69,.07);
+  transition: transform .08s ease, box-shadow .15s ease;
+}
+.mth-level:active { transform: scale(.97); }
+.mth-level.lock { opacity: .55; cursor: default; filter: grayscale(.3); }
+.mth-level-ic { flex: 0 0 auto; width: 48px; height: 48px; border-radius: var(--radius-md); background: var(--math-soft); display: flex; align-items: center; justify-content: center; font-size: 26px; }
+.mth-level-body { flex: 1; min-width: 0; }
+.mth-level-title { font-size: 19px; font-weight: 800; }
+.mth-level-meta { color: var(--muted); font-size: 14px; }
+.mth-level-stars { color: var(--yellow); font-size: 16px; letter-spacing: 2px; }
+
+@media (max-width: 480px) {
+  .mth-opts { grid-template-columns: 1fr; }
+  .mth-mode-grid { grid-template-columns: 1fr; }
+}
+

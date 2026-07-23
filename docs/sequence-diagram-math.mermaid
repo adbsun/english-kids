@@ -1,0 +1,70 @@
+sequenceDiagram
+    actor U as 用户
+    participant V as #view
+    participant App as app.route / bindEvents
+    participant Hall as SubjectHall
+    participant M as Math
+    participant D as Data
+    participant B as MathBank(JSON)
+    participant TTS as TTS
+    participant MS as MathStore(localStorage)
+
+    Note over U,Hall: ① 进入学科大厅（新 #/ 落地页）
+    U->>V: 打开应用 / 点底部「首页」
+    App->>Hall: location.hash='#/' → renderSubjectHall(view)
+    Hall->>V: 渲染 英语/数学/语文 三张学科入口卡（无底部 nav）
+
+    Note over U,M: ② 选数学 → 数学首页
+    U->>V: 点「🔢 数学」卡 (data-act=nav data-hash=#/math)
+    App->>M: route '#/math' → Math.renderHome(view)
+    M->>V: 渲染 模式卡(闯关/错题) + 年级chips + 知识点chips
+
+    Note over U,M: ③ 选年级 + 知识点 → 开始刷题
+    U->>V: 选 小2 / 口算 → 点「开始练习」(mth-start)
+    V->>App: act='mth-start' → location.hash='#/math/practice/p2/arith'
+    App->>M: renderPractice(view,'p2','arith')
+    M->>D: mathExercises('p2')
+    D->>B: fetch data/math/p2.json（或 __DATA__ 内联兜底）
+    B-->>D: MathBank
+    D-->>M: MathBank
+    M->>M: 按 topic=arith 过滤 → 洗牌构建 queue
+    M->>V: 渲染第 1 题卡片（含 figure SVG / timer 倒计时条）
+
+    Note over U,TTS: ④ 读题发音（🔴 点击手势内【同步】，无 setTimeout/async）
+    U->>V: 点 🔊 读题 (data-act=mth-play)
+    V->>App: act.startsWith('mth-') → Math.onAct
+    App->>M: onAct('mth-play', t)
+    M->>TTS: TTS.speak(t.dataset.text)  %% 同步·手势内·禁止包裹定时器
+    TTS-->>U: 朗读 question 文本
+
+    Note over U,M: ⑤ 作答与判分（含 figure / timer，全部同步）
+    U->>V: 选选项(mth-opt) / 提交(mth-submit) / 连线(mth-match)
+    V->>M: onAct('mth-opt', t, i)
+    M->>M: clearInterval(timer)；judge(i) 同步判分
+    M->>V: 高亮正确/错误 + 解析 + 连击；渲染「下一题」(mth-next)
+
+    U->>V: 点「下一题」
+    V->>M: onAct('mth-next')
+    M->>M: next()；current()?
+    alt 还有题
+        M->>V: 渲染下一题（重新启动该题目的 timer 若有）
+    else 完成
+        M->>M: settle() → Summary（含星级/连击/用时）
+        M->>MS: recordSession('p2','arith', correct, total)
+        M->>V: renderResult(view) 得分/正确率/连击/错题
+    end
+
+    Note over U,MS: ⑥ 结果页 → 错题本 → 持久化
+    U->>V: 点「看错题」(mth-wrong)
+    M->>MS: listWrong()
+    MS-->>M: WrongItem[]
+    M->>V: renderWrong(view) 列表
+    U->>V: 点「重练错题」(mth-wrong-redo)
+    M->>M: 用 WrongItem[] 构建 queue → renderPractice
+
+    Note over U,M: ⑦ 限时口算超时（timer 仅用 setInterval，判分/发声不碰 async 红线）
+    M->>M: setInterval 每 100ms 更新 .mth-timer 进度条宽度
+    alt 用户未在 timer 内作答
+        M->>M: 超时 → clearInterval → 自动判错（纯视觉反馈，不调用 TTS）
+        M->>V: 显示正确答案 + 解析 + 「下一题」
+    end

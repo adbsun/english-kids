@@ -1,0 +1,848 @@
+{
+  "grade": "p2",
+  "subject": "math",
+  "topics": {
+    "arith": [
+      {
+        "id": "p2_arith_c01",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "100以内加法",
+        "question": "23 + 12 = ?",
+        "options": [
+          "37",
+          "34",
+          "35",
+          "36"
+        ],
+        "answer": 2,
+        "explain": "个位加个位、十位加十位：23 + 12 = 35。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c02",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "表内乘法",
+        "question": "5 × 4 = ?",
+        "options": [
+          "22",
+          "19",
+          "21",
+          "20"
+        ],
+        "answer": 3,
+        "explain": "5个4是20。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c03",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "表内乘法",
+        "question": "4 × 2 = ?",
+        "options": [
+          "10",
+          "7",
+          "9",
+          "8"
+        ],
+        "answer": 3,
+        "explain": "4个2是8。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c04",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "表内乘法",
+        "question": "3 × 3 = ?",
+        "options": [
+          "10",
+          "8",
+          "9",
+          "11"
+        ],
+        "answer": 2,
+        "explain": "3个3是9。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c05",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "100以内减法",
+        "question": "88 − 77 = ?",
+        "options": [
+          "12",
+          "11",
+          "13",
+          "10"
+        ],
+        "answer": 1,
+        "explain": "88 − 77 = 11。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c06",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "100以内加法",
+        "question": "28 + 38 = ?",
+        "options": [
+          "66",
+          "67",
+          "65",
+          "68"
+        ],
+        "answer": 0,
+        "explain": "个位加个位、十位加十位：28 + 38 = 66。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c07",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "100以内加法",
+        "question": "10 + 44 = ?",
+        "options": [
+          "56",
+          "53",
+          "55",
+          "54"
+        ],
+        "answer": 3,
+        "explain": "个位加个位、十位加十位：10 + 44 = 54。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c08",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "表内乘法",
+        "question": "4 × 4 = ?",
+        "options": [
+          "15",
+          "16",
+          "17",
+          "18"
+        ],
+        "answer": 1,
+        "explain": "4个4是16。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c09",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "表内乘法",
+        "question": "5 × 3 = ?",
+        "options": [
+          "16",
+          "17",
+          "14",
+          "15"
+        ],
+        "answer": 3,
+        "explain": "5个3是15。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_c10",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "100以内加法",
+        "question": "42 + 45 = ?",
+        "options": [
+          "88",
+          "89",
+          "86",
+          "87"
+        ],
+        "answer": 3,
+        "explain": "个位加个位、十位加十位：42 + 45 = 87。",
+        "timer": 10
+      },
+      {
+        "id": "p2_arith_m101",
+        "type": "match",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "算式—结果",
+        "question": "把左边算式和右边的结果连起来",
+        "pairs": [
+          {
+            "left": "6−4",
+            "right": "2",
+            "audio": "",
+            "leftEmoji": "🍎"
+          },
+          {
+            "left": "9+7",
+            "right": "16",
+            "audio": "",
+            "leftEmoji": "🍌"
+          },
+          {
+            "left": "8+7",
+            "right": "15",
+            "audio": "",
+            "leftEmoji": "⚽"
+          },
+          {
+            "left": "6−4",
+            "right": "2",
+            "audio": "",
+            "leftEmoji": "🌟"
+          }
+        ],
+        "explain": "6−4=2；9+7=16；8+7=15；6−4=2。"
+      },
+      {
+        "id": "p2_arith_m102",
+        "type": "match",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "算式—结果",
+        "question": "把左边算式和右边的结果连起来",
+        "pairs": [
+          {
+            "left": "7+8",
+            "right": "15",
+            "audio": "",
+            "leftEmoji": "🍎"
+          },
+          {
+            "left": "7−4",
+            "right": "3",
+            "audio": "",
+            "leftEmoji": "🍌"
+          },
+          {
+            "left": "9+6",
+            "right": "15",
+            "audio": "",
+            "leftEmoji": "⚽"
+          },
+          {
+            "left": "9−2",
+            "right": "7",
+            "audio": "",
+            "leftEmoji": "🌟"
+          }
+        ],
+        "explain": "7+8=15；7−4=3；9+6=15；9−2=7。"
+      },
+      {
+        "id": "p2_arith_m103",
+        "type": "match",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "算式—结果",
+        "question": "把左边算式和右边的结果连起来",
+        "pairs": [
+          {
+            "left": "5−2",
+            "right": "3",
+            "audio": "",
+            "leftEmoji": "🍎"
+          },
+          {
+            "left": "1+8",
+            "right": "9",
+            "audio": "",
+            "leftEmoji": "🍌"
+          },
+          {
+            "left": "2+4",
+            "right": "6",
+            "audio": "",
+            "leftEmoji": "⚽"
+          },
+          {
+            "left": "6+4",
+            "right": "10",
+            "audio": "",
+            "leftEmoji": "🌟"
+          }
+        ],
+        "explain": "5−2=3；1+8=9；2+4=6；6+4=10。"
+      },
+      {
+        "id": "p2_arith_m104",
+        "type": "match",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "arith",
+        "point": "算式—结果",
+        "question": "把左边算式和右边的结果连起来",
+        "pairs": [
+          {
+            "left": "3+3",
+            "right": "6",
+            "audio": "",
+            "leftEmoji": "🍎"
+          },
+          {
+            "left": "7−5",
+            "right": "2",
+            "audio": "",
+            "leftEmoji": "🍌"
+          },
+          {
+            "left": "9+1",
+            "right": "10",
+            "audio": "",
+            "leftEmoji": "⚽"
+          },
+          {
+            "left": "4+1",
+            "right": "5",
+            "audio": "",
+            "leftEmoji": "🌟"
+          }
+        ],
+        "explain": "3+3=6；7−5=2；9+1=10；4+1=5。"
+      }
+    ],
+    "number": [
+      {
+        "id": "p2_number_c01",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "13 □ 44",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 1,
+        "explain": "13 < 44，所以填 <。"
+      },
+      {
+        "id": "p2_number_c02",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "23 □ 88",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 1,
+        "explain": "23 < 88，所以填 <。"
+      },
+      {
+        "id": "p2_number_c03",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "70 □ 41",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 0,
+        "explain": "70 > 41，所以填 >。"
+      },
+      {
+        "id": "p2_number_c04",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "5 □ 6",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 1,
+        "explain": "5 < 6，所以填 <。"
+      },
+      {
+        "id": "p2_number_c05",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "53 □ 36",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 0,
+        "explain": "53 > 36，所以填 >。"
+      },
+      {
+        "id": "p2_number_c06",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "53 □ 24",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 0,
+        "explain": "53 > 24，所以填 >。"
+      },
+      {
+        "id": "p2_number_c07",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "45 □ 38",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 0,
+        "explain": "45 > 38，所以填 >。"
+      },
+      {
+        "id": "p2_number_c08",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "86 □ 5",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 0,
+        "explain": "86 > 5，所以填 >。"
+      },
+      {
+        "id": "p2_number_c09",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "65 □ 97",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 1,
+        "explain": "65 < 97，所以填 <。"
+      },
+      {
+        "id": "p2_number_c10",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "number",
+        "point": "比大小",
+        "question": "18 □ 4",
+        "options": [
+          ">",
+          "<",
+          "="
+        ],
+        "answer": 0,
+        "explain": "18 > 4，所以填 >。"
+      }
+    ],
+    "shape": [
+      {
+        "id": "p2_shape_c01",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "边数/角",
+        "question": "下面这个图形有几条边？",
+        "options": [
+          "8",
+          "5",
+          "6",
+          "3"
+        ],
+        "answer": 3,
+        "explain": "三角形有3条边（也就是3个角）。",
+        "figure": "<svg viewBox='0 0 100 100'><polygon points='50,12 88,84 12,84' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c02",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "图形认识",
+        "question": "下面哪个图形是长方形？",
+        "options": [
+          "三角形",
+          "长方形",
+          "正方形",
+          "圆形"
+        ],
+        "answer": 1,
+        "explain": "长方形有4条边、四个角都是直角（或对应特征），所以选“长方形”。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='8' y='28' width='84' height='44' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4' rx='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c03",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "边数/角",
+        "question": "下面这个图形有几条边？",
+        "options": [
+          "8",
+          "5",
+          "3",
+          "6"
+        ],
+        "answer": 2,
+        "explain": "三角形有3条边（也就是3个角）。",
+        "figure": "<svg viewBox='0 0 100 100'><polygon points='50,12 88,84 12,84' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c04",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "图形特征",
+        "question": "下面哪个图形四条边都相等、四个角都是直角？",
+        "options": [
+          "三角形",
+          "正方形",
+          "长方形",
+          "梯形"
+        ],
+        "answer": 1,
+        "explain": "正方形四条边相等、四个角都是直角。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4' rx='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c05",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "图形认识",
+        "question": "下面哪个图形是正方形？",
+        "options": [
+          "长方形",
+          "三角形",
+          "圆形",
+          "正方形"
+        ],
+        "answer": 3,
+        "explain": "正方形有4条边、四个角都是直角（或对应特征），所以选“正方形”。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4' rx='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c06",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "边数/角",
+        "question": "下面这个图形有几条边？",
+        "options": [
+          "5",
+          "3",
+          "4",
+          "6"
+        ],
+        "answer": 2,
+        "explain": "长方形有4条边（也就是4个角）。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='8' y='28' width='84' height='44' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4' rx='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c07",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "边数/角",
+        "question": "下面这个图形有几条边？",
+        "options": [
+          "8",
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 2,
+        "explain": "长方形有4条边（也就是4个角）。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='8' y='28' width='84' height='44' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4' rx='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c08",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "图形认识",
+        "question": "下面哪个图形是三角形？",
+        "options": [
+          "正方形",
+          "三角形",
+          "圆形",
+          "长方形"
+        ],
+        "answer": 1,
+        "explain": "三角形有3条边、四个角都是直角（或对应特征），所以选“三角形”。",
+        "figure": "<svg viewBox='0 0 100 100'><polygon points='50,12 88,84 12,84' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c09",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "图形特征",
+        "question": "下面哪个图形有三条边？",
+        "options": [
+          "长方形",
+          "三角形",
+          "圆形",
+          "正方形"
+        ],
+        "answer": 1,
+        "explain": "三角形有三条边、三个角。",
+        "figure": "<svg viewBox='0 0 100 100'><polygon points='50,12 88,84 12,84' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/></svg>"
+      },
+      {
+        "id": "p2_shape_c10",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "shape",
+        "point": "图形认识",
+        "question": "下面哪个图形是正方形？",
+        "options": [
+          "三角形",
+          "长方形",
+          "正方形",
+          "圆形"
+        ],
+        "answer": 2,
+        "explain": "正方形有4条边、四个角都是直角（或对应特征），所以选“正方形”。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='20' y='20' width='60' height='60' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4' rx='4'/></svg>"
+      }
+    ],
+    "word": [
+      {
+        "id": "p2_word_c01",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 4 支笔，6 盒一共有多少支？",
+        "options": [
+          "24",
+          "27",
+          "23",
+          "19"
+        ],
+        "answer": 0,
+        "explain": "4 × 6 = 24（支）。"
+      },
+      {
+        "id": "p2_word_c02",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "剩余问题",
+        "question": "小明有 15 颗糖，吃掉 7 颗，还剩几颗？",
+        "options": [
+          "9",
+          "8",
+          "6",
+          "12"
+        ],
+        "answer": 1,
+        "explain": "15 − 7 = 8（颗）。"
+      },
+      {
+        "id": "p2_word_c03",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 4 支笔，4 盒一共有多少支？",
+        "options": [
+          "19",
+          "11",
+          "16",
+          "17"
+        ],
+        "answer": 2,
+        "explain": "4 × 4 = 16（支）。"
+      },
+      {
+        "id": "p2_word_c04",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 7 支笔，5 盒一共有多少支？",
+        "options": [
+          "35",
+          "40",
+          "34",
+          "31"
+        ],
+        "answer": 0,
+        "explain": "7 × 5 = 35（支）。"
+      },
+      {
+        "id": "p2_word_c05",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 9 支笔，3 盒一共有多少支？",
+        "options": [
+          "30",
+          "23",
+          "27",
+          "25"
+        ],
+        "answer": 2,
+        "explain": "9 × 3 = 27（支）。"
+      },
+      {
+        "id": "p2_word_c06",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 3 支笔，3 盒一共有多少支？",
+        "options": [
+          "11",
+          "13",
+          "7",
+          "9"
+        ],
+        "answer": 3,
+        "explain": "3 × 3 = 9（支）。"
+      },
+      {
+        "id": "p2_word_c07",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求总数",
+        "question": "一班有 8 人，二班有 11 人，两个班一共有多少人？",
+        "options": [
+          "22",
+          "19",
+          "15",
+          "17"
+        ],
+        "answer": 1,
+        "explain": "8 + 11 = 19（人）。"
+      },
+      {
+        "id": "p2_word_c08",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 5 支笔，2 盒一共有多少支？",
+        "options": [
+          "8",
+          "12",
+          "10",
+          "5"
+        ],
+        "answer": 2,
+        "explain": "5 × 2 = 10（支）。"
+      },
+      {
+        "id": "p2_word_c09",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "剩余问题",
+        "question": "小明有 19 颗糖，吃掉 10 颗，还剩几颗？",
+        "options": [
+          "9",
+          "13",
+          "6",
+          "4"
+        ],
+        "answer": 0,
+        "explain": "19 − 10 = 9（颗）。"
+      },
+      {
+        "id": "p2_word_c10",
+        "type": "choose",
+        "grade": "p2",
+        "subject": "math",
+        "topic": "word",
+        "point": "求倍数",
+        "question": "一盒有 6 支笔，4 盒一共有多少支？",
+        "options": [
+          "24",
+          "28",
+          "19",
+          "25"
+        ],
+        "answer": 0,
+        "explain": "6 × 4 = 24（支）。"
+      }
+    ]
+  }
+}

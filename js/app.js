@@ -39,7 +39,7 @@ function speakSequence(list) {
 
 /* 单元内容缺失时的友好卡片（数据未就绪 / 仍在录制） */
 function missingUnitCard(book) {
-  return `${topbar({ title: '单元待补充', back: '#/book/' + book })}<div class="main center">
+  return `${topbar({ title: '单元待补充', back: '#/en/book/' + book })}<div class="main center">
     <div style="font-size:60px">🚧</div>
     <div class="h-title">这个单元还在录制中</div>
     <div class="h-sub">小老师正在努力补充内容，先去学其他单元吧～</div>
@@ -57,12 +57,12 @@ function topbar({ title = '', back = null } = {}) {
   </header>`;
 }
 const NAV = [
-  { id: 'home', ic: '🏠', label: '首页', hash: '#/' },
-  { id: 'books', ic: '📚', label: '课本', hash: '#/books' },
-  { id: 'basics', ic: '🔤', label: '基础', hash: '#/basics' },
-  { id: 'phrases', ic: '💬', label: '短句', hash: '#/phrases' },
-  { id: 'me', ic: '⭐', label: '我的', hash: '#/me' },
-  { id: 'exercises', ic: '📝', label: '练习', hash: '#/exercises' },
+  { id: 'home', ic: '🏠', label: '首页', hash: '#/en' },
+  { id: 'books', ic: '📚', label: '课本', hash: '#/en/books' },
+  { id: 'basics', ic: '🔤', label: '基础', hash: '#/en/basics' },
+  { id: 'phrases', ic: '💬', label: '短句', hash: '#/en/phrases' },
+  { id: 'me', ic: '⭐', label: '我的', hash: '#/en/me' },
+  { id: 'exercises', ic: '📝', label: '练习', hash: '#/en/exercises' },
 ];
 function bottomnav(active) {
   return `<nav class="bottomnav">${NAV.map((n) =>
@@ -70,10 +70,78 @@ function bottomnav(active) {
        <span class="ic">${n.ic}</span><span>${n.label}</span></button>`).join('')}</nav>`;
 }
 
-/* ---------- 路由 ---------- */
+/* ============ 学科大厅 + 路由迁移兼容层 ============ */
+/* 学科入口配置：英语（#/en）/ 数学（#/math）/ 语文（#/ch 预留空态）。 */
+const SUBJECTS = [
+  { id: 'en', ic: '🔤', title: '英语', desc: '单词·拼读·练习', meta: '已学多单元', hash: '#/en', cls: 'en' },
+  { id: 'math', ic: '🔢', title: '数学', desc: '口算·几何·方程', meta: '小学1-6/初中7-9', hash: '#/math', cls: 'math' },
+  { id: 'ch', ic: '📚', title: '语文', desc: '敬请期待', meta: '', hash: '#/ch', cls: 'soon' },
+];
+
+/* 兼容重定向层：旧英语根路径（无 #/en 前缀）一律改写为 #/en 前缀，
+   保证旧的收藏夹 / 已安装 PWA 缓存的 start_url 仍然可正常进入英语模块。
+   注意：#/（学科大厅）不在列表内，不会被命中。 */
+const LEGACY_EN = ['#/books', '#/basics', '#/phonics', '#/phonetics', '#/phrases',
+  '#/me', '#/game', '#/path', '#/exercises', '#/unit/', '#/flash/', '#/book/'];
+function legacyEnglishRedirect(h) {
+  if (LEGACY_EN.some((p) => h === p || h.startsWith(p))) {
+    location.hash = '#/en' + h.slice(1); // '#/books' -> '#/en/books'
+    return true;                          // 已改写，hashchange 会再次触发 route()
+  }
+  return false;
+}
+/* 去掉 #/en 前缀，恢复成“虚拟英语 hash”（#/en/books -> #/books；#/en -> #/）。 */
+function stripEn(h) {
+  const r = h.slice(4);
+  return r ? '#' + r : '#/';
+}
+
+/* ---------- 学科大厅（#/ 落地页，无底部导航） ---------- */
+function renderSubjectHall(view) {
+  const cards = SUBJECTS.map((s) => `
+    <div class="subj-card ${s.cls}" data-act="nav" data-hash="${esc(s.hash)}">
+      <div class="subj-ic">${s.ic}</div>
+      <div class="subj-body">
+        <div class="subj-title">${esc(s.title)}</div>
+        <div class="subj-desc">${esc(s.desc)}</div>
+      </div>
+      <div class="subj-meta">${esc(s.meta || '')}</div>
+      <div class="subj-go">›</div>
+    </div>`).join('');
+  view.innerHTML = `
+    <header class="topbar subj-topbar"><div class="topbar-title">🎓 学科乐园</div></header>
+    <div class="main subj-hall">
+      <div class="subj-hero">
+        <div class="hello">你好呀，小勇士！👋</div>
+        <div class="subj-sub">先选一个喜欢的学科开始吧～</div>
+      </div>
+      <div class="subj-grid">${cards}</div>
+    </div>`;
+}
+
+/* ---------- 语文预留空态（#/ch，无底部导航） ---------- */
+function renderChineseSoon(view) {
+  view.innerHTML = topbar({ title: '📚 语文' }) +
+    `<div class="main center"><div style="font-size:60px">🚧</div>
+      <div class="h-title">语文还在准备中</div>
+      <div class="h-sub">小老师正在努力备课，先去玩英语和数学吧～</div>
+      <button class="btn" data-act="nav" data-hash="#/">← 返回学科大厅</button></div>`;
+}
+
+/* ============ 路由 ============ */
 function route() {
   const h = location.hash || '#/';
   const view = document.getElementById('view');
+  if (h === '#/') return renderSubjectHall(view);                 // ① 学科大厅（新）
+  if (legacyEnglishRedirect(h)) return;                           // ② 兼容层：旧英语根路径 -> #/en 前缀
+  if (h.startsWith('#/en')) return dispatchEnglishCore(view, stripEn(h)); // ③ 英语（含 exercises/game/path）
+  if (h.startsWith('#/math')) return dispatchMath(view, h);        // ④ 数学
+  if (h.startsWith('#/ch')) return renderChineseSoon(view);        // ⑤ 语文预留
+  return renderSubjectHall(view);                                 // ⑥ 兜底 -> 大厅
+}
+
+/* 原 route() 内全部英语分支整体搬入；h 为去掉 #/en 前缀的“虚拟英语 hash”（#/ 表示英语首页）。 */
+function dispatchEnglishCore(view, h) {
   if (h.startsWith('#/unit/')) {
     const [, , book, unit] = h.split('/');
     return renderUnit(view, book, unit);
@@ -138,23 +206,39 @@ function route() {
   }
   if (h === '#/exercises/result') return Exercises.renderResult(view);
   if (h === '#/exercises/wrong') return Exercises.renderWrong(view);
-  return renderHome(view);
+  return renderHome(view); // 兜底（虚拟 #/）即英语首页
 }
 
-/* ============ 首页 ============ */
+/* 数学模块分支（#/math*）。 */
+function dispatchMath(view, h) {
+  if (h === '#/math') return Math.renderHome(view);
+  if (h.startsWith('#/math/practice/')) {
+    const p = h.split('/');
+    return Math.renderPractice(view, p[3], p[4]);
+  }
+  if (h.startsWith('#/math/challenge/')) {
+    const p = h.split('/');
+    return Math.renderChallenge(view, p[3], p[4]);
+  }
+  if (h === '#/math/result') return Math.renderResult(view);
+  if (h === '#/math/wrong') return Math.renderWrong(view);
+  return Math.renderHome(view);
+}
+
+/* ============ 首页（英语） ============ */
 async function renderHome(view) {
   const d = Store.all();
   const visited = Object.keys(d.units).length;
   const known = Object.values(d.words).filter((v) => v === 1).length;
   // 动态“继续学习”：指向 Store 记录的最后一个访问单元；否则默认 p3a/u1
-  let ctaHash = '#/unit/p3a/u1';
+  let ctaHash = '#/en/unit/p3a/u1';
   let ctaLabel = '三年级上册 U1';
   const unitKeys = Object.keys(d.units);
   if (unitKeys.length) {
     const lastKey = unitKeys[unitKeys.length - 1];
     const parts = lastKey.split('/');
     const bk = await findBook(parts[0] || '');
-    ctaHash = `#/unit/${parts[0]}/${parts[1]}`;
+    ctaHash = `#/en/unit/${parts[0]}/${parts[1]}`;
     ctaLabel = `${(bk && bk.name) || parts[0]} ${String(parts[1] || '').toUpperCase()}`;
   }
   const pathBanner = (window.Path && Path.homeBannerHTML) ? Path.homeBannerHTML() : '';
@@ -169,19 +253,19 @@ async function renderHome(view) {
       </div>
 
       <div class="home-grid">
-        <div class="home-tile" data-act="nav" data-hash="#/phonics">
+        <div class="home-tile" data-act="nav" data-hash="#/en/phonics">
           <div class="badge" style="background:#E6FBF7;color:var(--green)">🧩</div>
           <div><h3>自然拼读</h3><div class="meta">见词能读 · 听音拼词</div></div>
         </div>
-        <div class="home-tile" data-act="nav" data-hash="#/phonetics">
+        <div class="home-tile" data-act="nav" data-hash="#/en/phonetics">
           <div class="badge" style="background:#FFF3E6;color:var(--orange)">🔤</div>
           <div><h3>音标馆</h3><div class="meta">口型 · 例词 · 听辨</div></div>
         </div>
-        <div class="home-tile" data-act="nav" data-hash="#/books">
+        <div class="home-tile" data-act="nav" data-hash="#/en/books">
           <div class="badge" style="background:var(--blue-soft);color:var(--blue)">📚</div>
           <div><h3>课本学习</h3><div class="meta">8 册 · 跟着教材学</div></div>
         </div>
-        <div class="home-tile" data-act="nav" data-hash="#/me">
+        <div class="home-tile" data-act="nav" data-hash="#/en/me">
           <div class="badge" style="background:#F0E9FF;color:var(--purple)">⭐</div>
           <div><h3>我的进步</h3><div class="meta">已掌握 ${known} 词 · 学过 ${visited} 单元</div></div>
         </div>
@@ -193,7 +277,7 @@ async function renderHome(view) {
 
 /* ============ 课本选择 ============ */
 async function renderBooks(view) {
-  view.innerHTML = `${topbar({ title: '选择课本' })}<div class="main"><div class="h-title">选择课本</div><div class="h-sub">小学 8 册 + 初中 5 册 · 跟着教材学</div><div id="booklist" class="grid cols-2">加载中…</div></div>${bottomnav('books')}`;
+  view.innerHTML = `${topbar({ title: '选择课本', back: '#/en/books' })}<div class="main"><div class="h-title">选择课本</div><div class="h-sub">小学 8 册 + 初中 5 册 · 跟着教材学</div><div id="booklist" class="grid cols-2">加载中…</div></div>${bottomnav('books')}`;
   const books = await Data.books();
   const card = (b) => `
     <div class="card book-card" data-act="nav-book" data-id="${b.id}">
@@ -212,10 +296,10 @@ async function renderBooks(view) {
 async function renderUnits(view, bookId) {
   const book = await findBook(bookId);
   if (!book) {
-    view.innerHTML = `${topbar({ title: '找不到课本', back: '#/books' })}<div class="main center">📚 找不到这本课本</div>${bottomnav('books')}`;
+    view.innerHTML = `${topbar({ title: '找不到课本', back: '#/en/books' })}<div class="main center">📚 找不到这本课本</div>${bottomnav('books')}`;
     return;
   }
-  view.innerHTML = `${topbar({ title: book.name, back: '#/books' })}<div class="main">
+  view.innerHTML = `${topbar({ title: book.name, back: '#/en/books' })}<div class="main">
     <div class="h-title">${esc(book.name)}</div>
     <div class="h-sub">点击单元开始学习</div>
     <div class="grid cols-2" id="ulist"></div>
@@ -234,7 +318,7 @@ async function renderUnits(view, bookId) {
 /* ============ 单元学习（核心） ============ */
 async function renderUnit(view, book, unit) {
   if (!cur || cur.book !== book || cur.unit !== unit) {
-    view.innerHTML = `${topbar({ title: '正在打开课文…', back: '#/book/' + book })}<div class="main center">📖 正在打开课文…</div>${bottomnav('books')}`;
+    view.innerHTML = `${topbar({ title: '正在打开课文…', back: '#/en/book/' + book })}<div class="main center">📖 正在打开课文…</div>${bottomnav('books')}`;
     try {
       const data = await Data.unit(book, unit);
       if (!data || !Array.isArray(data.words)) throw new Error('bad unit data');
@@ -250,7 +334,7 @@ async function renderUnit(view, book, unit) {
   const bk = await findBook(book);
   const bookName = (bk && bk.name) || book;
   view.innerHTML = `
-    ${topbar({ title: d.title, back: '#/book/' + book })}
+    ${topbar({ title: d.title, back: '#/en/book/' + book })}
     <div class="main">
       <div class="h-title">${esc(d.title)}</div>
       <div class="h-sub">${esc(d.subtitle || '')}</div>
@@ -260,7 +344,7 @@ async function renderUnit(view, book, unit) {
         <button data-act="tab" data-tab="text">💬 课文</button>
         <button data-act="tab" data-tab="grammar">📐 语法</button>
         <button data-act="tab" data-tab="quiz">✏️ 练习</button>
-        <button class="btn orange" style="padding:0 18px;min-height:48px" data-act="nav" data-hash="#/flash/${book}/${unit}">🃏 闪卡</button>
+        <button class="btn orange" style="padding:0 18px;min-height:48px" data-act="nav" data-hash="#/en/flash/${book}/${unit}">🃏 闪卡</button>
       </div>
       <div id="tabbody"></div>
     </div>
@@ -318,7 +402,7 @@ function renderQuiz(body, idx) {
   const q = quiz[idx];
   if (!q) {
     body.innerHTML = `<div class="card center"><div style="font-size:48px">🎉</div><div class="h-title">做完啦！</div><div class="muted">你真棒，继续加油～</div>
-      <button class="btn green" data-act="nav" data-hash="#/unit/${cur.book}/${cur.unit}">返回单元</button></div>`;
+      <button class="btn green" data-act="nav" data-hash="#/en/unit/${cur.book}/${cur.unit}">返回单元</button></div>`;
     return;
   }
   let html = `<div class="quiz-q">第 ${idx + 1} 题 / 共 ${quiz.length} 题　${esc(q.question)}</div>`;
@@ -348,7 +432,7 @@ async function renderFlash(view, book, unit) {
   const bk = await findBook(book);
   const bookName = (bk && bk.name) || book;
   view.innerHTML = `
-    ${topbar({ title: '🃏 闪卡记忆', back: '#/unit/' + book + '/' + unit })}
+    ${topbar({ title: '🃏 闪卡记忆', back: '#/en/unit/' + book + '/' + unit })}
     <div class="main">
       <div class="h-title">🃏 闪卡记忆</div>
       <div class="h-sub">点卡片翻面看意思 · 点 ⭐ 标记已会</div>
@@ -388,22 +472,22 @@ function drawFlash() {
 
 /* ============ 基础入门 ============ */
 async function renderBasics(view) {
-  view.innerHTML = `${topbar({ title: '🔤 基础入门' })}<div class="main">
+  view.innerHTML = `${topbar({ title: '🔤 基础入门', back: '#/en/basics' })}<div class="main">
     <div class="h-title">🔤 基础入门</div>
     <div class="h-sub">零基础先来玩这些，打好底子！</div>
     <div class="grid cols-2">
-      <div class="card book-card" data-act="nav" data-hash="#/basics/letters"><div class="grade" style="background:#FFF3E6;color:var(--orange)">A</div><h3>字母 ABC</h3><div class="meta">26 个字母发音</div></div>
-      <div class="card book-card" data-act="nav" data-hash="#/basics/greetings"><div class="grade" style="background:#E6FBF7;color:var(--green)">嗨</div><h3>日常问候</h3><div class="meta">你好 / 谢谢 / 再见</div></div>
-      <div class="card book-card" data-act="nav" data-hash="#/basics/numbers"><div class="grade" style="background:#F0E9FF;color:var(--purple)">1</div><h3>数字 1-10</h3><div class="meta">数数我会啦</div></div>
-      <div class="card book-card" data-act="nav" data-hash="#/phonics"><div class="grade" style="background:#E6FBF7;color:var(--green)">拼</div><h3>自然拼读</h3><div class="meta">见词能读 · 听音拼词</div></div>
-      <div class="card book-card" data-act="nav" data-hash="#/phonetics"><div class="grade" style="background:#FFF3E6;color:var(--orange)">标</div><h3>音标馆</h3><div class="meta">口型 · 例词 · 听辨</div></div>
+      <div class="card book-card" data-act="nav" data-hash="#/en/basics/letters"><div class="grade" style="background:#FFF3E6;color:var(--orange)">A</div><h3>字母 ABC</h3><div class="meta">26 个字母发音</div></div>
+      <div class="card book-card" data-act="nav" data-hash="#/en/basics/greetings"><div class="grade" style="background:#E6FBF7;color:var(--green)">嗨</div><h3>日常问候</h3><div class="meta">你好 / 谢谢 / 再见</div></div>
+      <div class="card book-card" data-act="nav" data-hash="#/en/basics/numbers"><div class="grade" style="background:#F0E9FF;color:var(--purple)">1</div><h3>数字 1-10</h3><div class="meta">数数我会啦</div></div>
+      <div class="card book-card" data-act="nav" data-hash="#/en/phonics"><div class="grade" style="background:#E6FBF7;color:var(--green)">拼</div><h3>自然拼读</h3><div class="meta">见词能读 · 听音拼词</div></div>
+      <div class="card book-card" data-act="nav" data-hash="#/en/phonetics"><div class="grade" style="background:#FFF3E6;color:var(--orange)">标</div><h3>音标馆</h3><div class="meta">口型 · 例词 · 听辨</div></div>
     </div>
   </div>${bottomnav('basics')}`;
 }
 
 async function renderBasicsDetail(view, kind) {
   const map = { letters: '字母 ABC', greetings: '日常问候', numbers: '数字 1-10' };
-  view.innerHTML = `${topbar({ title: map[kind] || '基础', back: '#/basics' })}<div class="main">
+  view.innerHTML = `${topbar({ title: map[kind] || '基础', back: '#/en/basics' })}<div class="main">
     <div class="h-title">${map[kind] || '基础'}</div>
     <div class="h-sub">点任意一条听发音</div>
     <div id="blist"></div></div>${bottomnav('basics')}`;
@@ -455,13 +539,13 @@ function mouthSVG(type, showTongue) {
 /* ============ 自然拼读 ============ */
 async function renderPhonicsHome(view) {
   const d = await Data.phonics();
-  view.innerHTML = `${topbar({ title: '🧩 自然拼读', back: '#/basics' })}<div class="main">
+  view.innerHTML = `${topbar({ title: '🧩 自然拼读', back: '#/en/basics' })}<div class="main">
     <div class="h-title">🧩 自然拼读</div>
     <div class="h-sub">先练字母音，再学拼读规则，见词能读！</div>
     <div class="grid cols-2" id="lvlist"></div>
   </div>${bottomnav('basics')}`;
   document.getElementById('lvlist').innerHTML = d.levels.map((l) => `
-    <div class="card book-card" data-act="nav" data-hash="#/phonics/level/${l.id}">
+    <div class="card book-card" data-act="nav" data-hash="#/en/phonics/level/${l.id}">
       <div class="grade" style="background:#E6FBF7;color:var(--green)">${esc(l.id)}</div>
       <h3>${esc(l.name)}</h3>
       <div class="meta">${esc(l.desc)}</div>
@@ -472,13 +556,13 @@ async function renderPhonicsLevel(view, id) {
   const d = await Data.phonics();
   const level = d.levels.find((l) => l.id === id);
   if (!level) return renderPhonicsHome(view); // 非法 level id 降级，杜绝白屏
-  view.innerHTML = `${topbar({ title: level.name, back: '#/phonics' })}<div class="main">
+  view.innerHTML = `${topbar({ title: level.name, back: '#/en/phonics' })}<div class="main">
     <div class="h-title">${esc(level.name)}</div>
     <div class="h-sub">${esc(level.desc)}</div>
     <div class="grid cols-2" id="leslist"></div>
   </div>${bottomnav('basics')}`;
   document.getElementById('leslist').innerHTML = level.lessons.map((les) => `
-    <div class="card book-card" data-act="nav" data-hash="#/phonics/lesson/${level.id}/${les.id}">
+    <div class="card book-card" data-act="nav" data-hash="#/en/phonics/lesson/${level.id}/${les.id}">
       <div class="grade" style="background:#FFF3E6;color:var(--orange)">${esc(les.id)}</div>
       <h3>${esc(les.title)}</h3>
       <div class="meta">${les.words.length} 个词</div>
@@ -493,7 +577,7 @@ async function renderPhonicsLesson(view, lv, id) {
   if (!lesson) return renderPhonicsLevel(view, lv); // 非法 lesson id 降级
   pkLesson = lesson;
   pkState = null;
-  view.innerHTML = `${topbar({ title: lesson.title, back: '#/phonics/level/' + lv })}<div class="main phonics-lesson">
+  view.innerHTML = `${topbar({ title: lesson.title, back: '#/en/phonics/level/' + lv })}<div class="main phonics-lesson">
     <div class="title-row">
       <div class="h-title">${esc(lesson.title)}</div>
       <button class="btn orange listen-inline" data-act="pk-play-all">🔊 听全部单词</button>
@@ -566,7 +650,7 @@ function checkSpell() {
 /* ============ 音标馆 ============ */
 async function renderPhoneticsHome(view) {
   const d = await Data.phonetics();
-  view.innerHTML = `${topbar({ title: '🔤 音标馆', back: '#/basics' })}<div class="main">
+  view.innerHTML = `${topbar({ title: '🔤 音标馆', back: '#/en/basics' })}<div class="main">
     <div class="h-title">🔤 音标馆</div>
     <div class="h-sub">点音标看口型、听例词、玩听辨（共 ${d.vowels.length + d.consonants.length} 个）</div>
     <div class="section-title">🅰️ 元音（${d.vowels.length}）</div>
@@ -574,9 +658,9 @@ async function renderPhoneticsHome(view) {
     <div class="section-title">🅱️ 辅音（${d.consonants.length}）</div>
     <div class="ph-grid" id="cgrid"></div>
     <div class="section-title">📋 音标速查</div>
-    <button class="btn orange" data-act="nav" data-hash="#/phonetics-table" style="width:100%">📋 查看音标总表（48 个）</button>
+    <button class="btn orange" data-act="nav" data-hash="#/en/phonetics-table" style="width:100%">📋 查看音标总表（48 个）</button>
   </div>${bottomnav('basics')}`;
-  const tile = (g, i, p) => `<button class="ph-tile" data-act="nav" data-hash="#/phonetics/${g}/${i}">
+  const tile = (g, i, p) => `<button class="ph-tile" data-act="nav" data-hash="#/en/phonetics/${g}/${i}">
     <span class="ph-img">${esc(p.image || '')}</span>
     <span class="ph-sym">${esc(p.sym)}</span>
     <span class="ph-mnemon">${esc(p.mnemonic ? p.mnemonic.zh : '')}</span>
@@ -598,7 +682,7 @@ async function renderPhoneticsTable(view) {
     vowels: (d.vowels||[]).map((p)=>(p.words&&p.words[0])||'').filter(Boolean),
     consonants: (d.consonants||[]).map((p)=>(p.words&&p.words[0])||'').filter(Boolean),
   };
-  view.innerHTML = `${topbar({ title: '📋 音标总表', back: '#/phonetics' })}<div class="main">
+  view.innerHTML = `${topbar({ title: '📋 音标总表', back: '#/en/phonetics' })}<div class="main">
     <div class="h-title">📋 音标总表</div>
     <div class="h-sub">48 个国际音标速查：点单词听发音（元音 ${d.vowels.length} · 辅音 ${d.consonants.length}）</div>
     <div class="section-title">🅰️ 元音（${d.vowels.length}）<button class="btn orange listen-inline ipa-listen" data-act="ipa-play-all" data-group="vowels">🔊 读一遍</button></div>
@@ -639,7 +723,7 @@ async function renderPhoneticsDetail(view, group, idx) {
       <div id="phfb"></div>
     </div>`;
   }
-  view.innerHTML = `${topbar({ title: p.sym || p.name, back: '#/phonetics' })}<div class="main">
+  view.innerHTML = `${topbar({ title: p.sym || p.name, back: '#/en/phonetics' })}<div class="main">
     <div class="card ph-detail">
       <div class="ph-visual">
         <div class="ph-visual-cell ph-sound" data-act="play-phoneme" data-text="${esc(p.say || firstEx.en || p.sym)}">
@@ -682,7 +766,7 @@ async function renderMe(view) {
     <div class="card">学过的单元：<b>${units.length}</b> 个</div>
     <div class="section-title">⚙️ 设置</div>
     <button class="btn ghost" data-act="reset">🧹 清空我的进度</button>
-    <button class="game-hidden-entry" data-act="nav" data-hash="#/game">🎮 游戏乐园 · 你已获得 ★${window.GameStore ? window.GameStore.totalStars() : 0}</button>
+    <button class="game-hidden-entry" data-act="nav" data-hash="#/en/game">🎮 游戏乐园 · 你已获得 ★${window.GameStore ? window.GameStore.totalStars() : 0}</button>
   </div>${bottomnav('me')}`;
 }
 
@@ -694,8 +778,8 @@ function bindEvents() {
     if (!t) return;
     const act = t.dataset.act;
     if (act === 'nav') { location.hash = t.dataset.hash; }
-    else if (act === 'nav-book') { location.hash = '#/book/' + t.dataset.id; }
-    else if (act === 'nav-unit') { location.hash = '#/unit/' + t.dataset.book + '/' + t.dataset.unit; }
+    else if (act === 'nav-book') { location.hash = '#/en/book/' + t.dataset.id; }
+    else if (act === 'nav-unit') { location.hash = '#/en/unit/' + t.dataset.book + '/' + t.dataset.unit; }
     else if (act === 'play-word') { TTS.speak(t.dataset.text); }
     else if (act === 'play-phoneme') {
       TTS.speak(t.dataset.text);                       // 必须同步在手势内触发
@@ -796,13 +880,18 @@ function bindEvents() {
       if (confirm('确定清空所有学习进度吗？')) {
         Store.reset(); // 清空学习进度（ek_progress_v1 等）
         if (window.GameStore && window.GameStore.clearAll) window.GameStore.clearAll(); // 一并清空游戏进度 engame_*
-        toast('已清空'); location.hash = '#/me'; renderMe(view);
+        if (window.Math && window.Math.clearAll) window.Math.clearAll(); // 一并清空数学进度
+        toast('已清空'); location.hash = '#/en/me'; renderMe(view);
       }
     }
     else if (act.startsWith('game-')) { Game.onAct(act, t, e); }
     else if (act.startsWith('ex-')) {
       // 英语练习模块：ex-* 统一转发（与 game-/path- 范式一致）
       if (window.Exercises && Exercises.onAct) Exercises.onAct(act, t, e);
+    }
+    else if (act.startsWith('mth-')) {
+      // 数学学科模块：mth-* 统一转发（与 ex-/game-/path- 范式一致）
+      if (window.Math && Math.onAct) Math.onAct(act, t, e);
     }
   });
   // quiz 序号跟踪

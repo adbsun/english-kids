@@ -1,0 +1,666 @@
+{
+  "grade": "m7",
+  "subject": "math",
+  "topics": {
+    "expr": [
+      {
+        "id": "m7_expr_c01",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数减法",
+        "question": "6 − 8 = ?",
+        "options": [
+          "-10",
+          "1",
+          "-2",
+          "-1"
+        ],
+        "answer": 2,
+        "explain": "减去一个数等于加它的相反数：6 − 8 = -2。"
+      },
+      {
+        "id": "m7_expr_c02",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数除法",
+        "question": "(12) ÷ (4) = ?",
+        "options": [
+          "13",
+          "3",
+          "1",
+          "-6"
+        ],
+        "answer": 1,
+        "explain": "同号得正：12 ÷ 4 = 3。"
+      },
+      {
+        "id": "m7_expr_c03",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数除法",
+        "question": "(12) ÷ (2) = ?",
+        "options": [
+          "6",
+          "-3",
+          "3",
+          "2"
+        ],
+        "answer": 0,
+        "explain": "同号得正：12 ÷ 2 = 6。"
+      },
+      {
+        "id": "m7_expr_c04",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数加法",
+        "question": "(-3) + (4) = ?",
+        "options": [
+          "6",
+          "1",
+          "-6",
+          "-2"
+        ],
+        "answer": 1,
+        "explain": "异号相加取绝对值大的符号：-3 + 4 = 1。"
+      },
+      {
+        "id": "m7_expr_c05",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数除法",
+        "question": "(20) ÷ (4) = ?",
+        "options": [
+          "5",
+          "9",
+          "15",
+          "11"
+        ],
+        "answer": 0,
+        "explain": "同号得正：20 ÷ 4 = 5。"
+      },
+      {
+        "id": "m7_expr_c06",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数除法",
+        "question": "(12) ÷ (2) = ?",
+        "options": [
+          "8",
+          "6",
+          "11",
+          "3"
+        ],
+        "answer": 1,
+        "explain": "同号得正：12 ÷ 2 = 6。"
+      },
+      {
+        "id": "m7_expr_c07",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数除法",
+        "question": "(30) ÷ (5) = ?",
+        "options": [
+          "7",
+          "0",
+          "6",
+          "4"
+        ],
+        "answer": 2,
+        "explain": "同号得正：30 ÷ 5 = 6。"
+      },
+      {
+        "id": "m7_expr_c08",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数除法",
+        "question": "(8) ÷ (2) = ?",
+        "options": [
+          "8",
+          "-6",
+          "-2",
+          "4"
+        ],
+        "answer": 3,
+        "explain": "同号得正：8 ÷ 2 = 4。"
+      },
+      {
+        "id": "m7_expr_c09",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数乘法",
+        "question": "(6) × 6 = ?",
+        "options": [
+          "33",
+          "31",
+          "43",
+          "36"
+        ],
+        "answer": 3,
+        "explain": "异号得负：6 × 6 = 36。"
+      },
+      {
+        "id": "m7_expr_c10",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "expr",
+        "point": "有理数乘法",
+        "question": "(-3) × 3 = ?",
+        "options": [
+          "-9",
+          "-18",
+          "-5",
+          "-8"
+        ],
+        "answer": 0,
+        "explain": "异号得负：-3 × 3 = -9。"
+      }
+    ],
+    "equation": [
+      {
+        "id": "m7_equation_f01",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：5x + 5 = 10，x = ?",
+        "answer": "1",
+        "accept": [
+          "1",
+          "x=1",
+          "x = 1",
+          "1"
+        ],
+        "explain": "移项得 5x = 10 − 5 = 5，所以 x = 1。"
+      },
+      {
+        "id": "m7_equation_f02",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：3x + 1 = 28，x = ?",
+        "answer": "9",
+        "accept": [
+          "9",
+          "x=9",
+          "x = 9",
+          "9"
+        ],
+        "explain": "移项得 3x = 28 − 1 = 27，所以 x = 9。"
+      },
+      {
+        "id": "m7_equation_f03",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：6x + 5 = 11，x = ?",
+        "answer": "1",
+        "accept": [
+          "1",
+          "x=1",
+          "x = 1",
+          "1"
+        ],
+        "explain": "移项得 6x = 11 − 5 = 6，所以 x = 1。"
+      },
+      {
+        "id": "m7_equation_f04",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：3x + 6 = 21，x = ?",
+        "answer": "5",
+        "accept": [
+          "5",
+          "x=5",
+          "x = 5",
+          "5"
+        ],
+        "explain": "移项得 3x = 21 − 6 = 15，所以 x = 5。"
+      },
+      {
+        "id": "m7_equation_f05",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：6x + 6 = 42，x = ?",
+        "answer": "6",
+        "accept": [
+          "6",
+          "x=6",
+          "x = 6",
+          "6"
+        ],
+        "explain": "移项得 6x = 42 − 6 = 36，所以 x = 6。"
+      },
+      {
+        "id": "m7_equation_f06",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：3x + 8 = 29，x = ?",
+        "answer": "7",
+        "accept": [
+          "7",
+          "x=7",
+          "x = 7",
+          "7"
+        ],
+        "explain": "移项得 3x = 29 − 8 = 21，所以 x = 7。"
+      },
+      {
+        "id": "m7_equation_f07",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：4x + 2 = 30，x = ?",
+        "answer": "7",
+        "accept": [
+          "7",
+          "x=7",
+          "x = 7",
+          "7"
+        ],
+        "explain": "移项得 4x = 30 − 2 = 28，所以 x = 7。"
+      },
+      {
+        "id": "m7_equation_f08",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：2x + 6 = 12，x = ?",
+        "answer": "3",
+        "accept": [
+          "3",
+          "x=3",
+          "x = 3",
+          "3"
+        ],
+        "explain": "移项得 2x = 12 − 6 = 6，所以 x = 3。"
+      },
+      {
+        "id": "m7_equation_f09",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：3x + 3 = 6，x = ?",
+        "answer": "1",
+        "accept": [
+          "1",
+          "x=1",
+          "x = 1",
+          "1"
+        ],
+        "explain": "移项得 3x = 6 − 3 = 3，所以 x = 1。"
+      },
+      {
+        "id": "m7_equation_f10",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "一元一次方程",
+        "question": "解方程：6x + 7 = 61，x = ?",
+        "answer": "9",
+        "accept": [
+          "9",
+          "x=9",
+          "x = 9",
+          "9"
+        ],
+        "explain": "移项得 6x = 61 − 7 = 54，所以 x = 9。"
+      },
+      {
+        "id": "m7_equation_m101",
+        "type": "match",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "equation",
+        "point": "方程—解",
+        "question": "把左边的方程和右边的解连起来",
+        "pairs": [
+          {
+            "left": "x + 3 = 7",
+            "right": "x = 4",
+            "audio": "",
+            "leftEmoji": "📐"
+          },
+          {
+            "left": "2x = 10",
+            "right": "x = 5",
+            "audio": "",
+            "leftEmoji": "📏"
+          },
+          {
+            "left": "3x = 9",
+            "right": "x = 3",
+            "audio": "",
+            "leftEmoji": "➗"
+          },
+          {
+            "left": "x − 2 = 1",
+            "right": "x = 3",
+            "audio": "",
+            "leftEmoji": "✏️"
+          }
+        ],
+        "explain": "x + 3 = 7 → x = 4；2x = 10 → x = 5；3x = 9 → x = 3；x − 2 = 1 → x = 3。"
+      }
+    ],
+    "function": [
+      {
+        "id": "m7_function_c01",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "function",
+        "point": "常量与变量",
+        "question": "下面哪个量在圆的周长公式 C = 2πr 中是不变的（常量）？",
+        "options": [
+          "路程",
+          "速度",
+          "时间",
+          "π"
+        ],
+        "answer": 3,
+        "explain": "π 是固定不变的常数，路程、速度、时间会变化。"
+      }
+    ],
+    "geometry": [
+      {
+        "id": "m7_geometry_f01",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "线段中点",
+        "question": "线段 AB 长 10 cm，点 C 是它的中点，AC 长多少？",
+        "answer": "5",
+        "accept": [
+          "5",
+          "5cm"
+        ],
+        "explain": "中点把线段平分：AC = AB ÷ 2 = 10 ÷ 2 = 5 cm。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='15' y='30' width='70' height='44' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><text x='44' y='60' font-size='12' fill='#FF5B7A'>a</text></svg>"
+      },
+      {
+        "id": "m7_geometry_f02",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "线段中点",
+        "question": "线段 AB 长 8 cm，点 C 是它的中点，AC 长多少？",
+        "answer": "4",
+        "accept": [
+          "4",
+          "4cm"
+        ],
+        "explain": "中点把线段平分：AC = AB ÷ 2 = 8 ÷ 2 = 4 cm。",
+        "figure": "<svg viewBox='0 0 100 100'><rect x='15' y='30' width='70' height='44' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/><text x='44' y='60' font-size='12' fill='#FF5B7A'>a</text></svg>"
+      },
+      {
+        "id": "m7_geometry_f03",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "余角",
+        "question": "一个角是 61°，它的余角是几度？",
+        "answer": "29",
+        "accept": [
+          "29",
+          "29°"
+        ],
+        "explain": "互余两角和为 90°：90° − 61° = 29°。"
+      },
+      {
+        "id": "m7_geometry_f04",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "余角",
+        "question": "一个角是 64°，它的余角是几度？",
+        "answer": "26",
+        "accept": [
+          "26",
+          "26°"
+        ],
+        "explain": "互余两角和为 90°：90° − 64° = 26°。"
+      },
+      {
+        "id": "m7_geometry_f05",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "余角",
+        "question": "一个角是 32°，它的余角是几度？",
+        "answer": "58",
+        "accept": [
+          "58",
+          "58°"
+        ],
+        "explain": "互余两角和为 90°：90° − 32° = 58°。"
+      },
+      {
+        "id": "m7_geometry_f06",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "余角",
+        "question": "一个角是 40°，它的余角是几度？",
+        "answer": "50",
+        "accept": [
+          "50",
+          "50°"
+        ],
+        "explain": "互余两角和为 90°：90° − 40° = 50°。"
+      },
+      {
+        "id": "m7_geometry_f09",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "geometry",
+        "point": "三角形内角和",
+        "question": "三角形的内角和是多少度？",
+        "answer": "180",
+        "accept": [
+          "180",
+          "180°"
+        ],
+        "explain": "三角形三个内角的和等于 180°。",
+        "figure": "<svg viewBox='0 0 100 100'><polygon points='50,12 86,82 14,82' fill='#FFE9F0' stroke='#FF5B7A' stroke-width='4'/></svg>"
+      }
+    ],
+    "stats": [
+      {
+        "id": "m7_stats_f01",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "中位数",
+        "question": "数据 10、14、15、15、16 的中位数是多少？",
+        "answer": "15",
+        "accept": [
+          "15"
+        ],
+        "explain": "5个数从小到大排，第3个就是中位数：15。"
+      },
+      {
+        "id": "m7_stats_f02",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 7、7、8、6 的平均数是多少？",
+        "answer": "7",
+        "accept": [
+          "7"
+        ],
+        "explain": "平均数 = (7+7+8+6) ÷ 4 = 7。"
+      },
+      {
+        "id": "m7_stats_c03",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "概率",
+        "question": "袋子里有 2 个红球、4 个蓝球，任意摸一个，摸到红球的概率是？",
+        "options": [
+          "1/6",
+          "2/6",
+          "1/5",
+          "1/7"
+        ],
+        "answer": 0,
+        "explain": "红球 2 个，总数 6 个，概率 = 2/6 = 1/6。"
+      },
+      {
+        "id": "m7_stats_c04",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "概率",
+        "question": "袋子里有 2 个红球、1 个蓝球，任意摸一个，摸到红球的概率是？",
+        "options": [
+          "2/3",
+          "1/4",
+          "1/2",
+          "1/3"
+        ],
+        "answer": 3,
+        "explain": "红球 2 个，总数 3 个，概率 = 2/3 = 1/3。"
+      },
+      {
+        "id": "m7_stats_f05",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "众数",
+        "question": "数据 2、2、2、6、4、6 的众数是什么？",
+        "answer": "2",
+        "accept": [
+          "2"
+        ],
+        "explain": "出现次数最多的数是 2，所以众数是 2。"
+      },
+      {
+        "id": "m7_stats_f06",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 4、3、8 的平均数是多少？",
+        "answer": "5",
+        "accept": [
+          "5"
+        ],
+        "explain": "平均数 = (4+3+8) ÷ 3 = 5。"
+      },
+      {
+        "id": "m7_stats_f07",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 6、5、5、7、3 的平均数是多少？",
+        "answer": "5.2",
+        "accept": [
+          "5.2"
+        ],
+        "explain": "平均数 = (6+5+5+7+3) ÷ 5 = 5.2。"
+      },
+      {
+        "id": "m7_stats_f08",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "众数",
+        "question": "数据 3、3、3、6、5、1 的众数是什么？",
+        "answer": "3",
+        "accept": [
+          "3"
+        ],
+        "explain": "出现次数最多的数是 3，所以众数是 3。"
+      },
+      {
+        "id": "m7_stats_c09",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "概率",
+        "question": "袋子里有 1 个红球、2 个蓝球，任意摸一个，摸到红球的概率是？",
+        "options": [
+          "1/4",
+          "1/3",
+          "1/2",
+          "1/3"
+        ],
+        "answer": 1,
+        "explain": "红球 1 个，总数 3 个，概率 = 1/3 = 1/3。"
+      },
+      {
+        "id": "m7_stats_f10",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "math",
+        "topic": "stats",
+        "point": "平均数",
+        "question": "数据 4、7、8 的平均数是多少？",
+        "answer": "6.3",
+        "accept": [
+          "6.3"
+        ],
+        "explain": "平均数 = (4+7+8) ÷ 3 = 6.3。"
+      }
+    ]
+  }
+}

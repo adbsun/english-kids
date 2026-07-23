@@ -1,7 +1,7 @@
 // 小学英语零基础乐园 - Service Worker
 // 策略：network-first（优先取服务器最新，离线/失败才回退缓存），
 // 确保每次重新部署后用户都能拿到最新 JS/CSS/数据，不被旧缓存卡住。
-const CACHE = 'english-kids-v5';
+const CACHE = 'english-kids-v6';
 const SHELL = [
   '.',
   './index.html',
@@ -10,6 +10,7 @@ const SHELL = [
   './js/app.js',
   './js/game.js',
   './js/exercises.js',
+  './js/math.js',
   './js/tts.js',
   './js/store.js',
   './js/data.js',
@@ -35,7 +36,17 @@ const SHELL = [
   './data/exercises/m7.json',
   './data/exercises/m8.json',
   './data/exercises/m9.json',
-  './data/exercises_challenge.json'
+  './data/exercises_challenge.json',
+  './data/math/p1.json',
+  './data/math/p2.json',
+  './data/math/p3.json',
+  './data/math/p4.json',
+  './data/math/p5.json',
+  './data/math/p6.json',
+  './data/math/m7.json',
+  './data/math/m8.json',
+  './data/math/m9.json',
+  './data/math_challenge.json'
 ];
 
 self.addEventListener('install', (e) => {
