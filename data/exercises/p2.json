@@ -1,0 +1,48 @@
+{
+  "grade": "p2",
+  "topics": {
+    "vocab": [
+      { "id": "p2_vocab_c01", "type": "choose", "grade": "p2", "topic": "vocab", "point": "家人·爸爸", "question": "“爸爸”用英语怎么说？", "options": ["father", "mother", "brother", "sister"], "answer": 0, "audio": "father", "explain": "father 爸爸；mother 妈妈；brother 兄弟；sister 姐妹。" },
+      { "id": "p2_vocab_c02", "type": "choose", "grade": "p2", "topic": "vocab", "point": "家人·妈妈", "question": "“妈妈”用英语怎么说？", "options": ["father", "mother", "brother", "sister"], "answer": 1, "audio": "mother", "explain": "mother 妈妈；father 爸爸；brother 兄弟；sister 姐妹。" },
+      { "id": "p2_vocab_c03", "type": "choose", "grade": "p2", "topic": "vocab", "point": "家人·兄弟", "question": "“哥哥/弟弟”用英语怎么说？", "options": ["father", "mother", "brother", "sister"], "answer": 2, "audio": "brother", "explain": "brother 兄弟；sister 姐妹；father 爸爸；mother 妈妈。" },
+      { "id": "p2_vocab_c04", "type": "choose", "grade": "p2", "topic": "vocab", "point": "家人·姐妹", "question": "“姐姐/妹妹”用英语怎么说？", "options": ["father", "mother", "brother", "sister"], "answer": 3, "audio": "sister", "explain": "sister 姐妹；brother 兄弟；father 爸爸；mother 妈妈。" },
+      { "id": "p2_vocab_c05", "type": "choose", "grade": "p2", "topic": "vocab", "point": "学习用品·书", "question": "“书”用英语怎么说？", "options": ["book", "bag", "pen", "pencil"], "answer": 0, "audio": "book", "explain": "book 书；bag 书包；pen 钢笔；pencil 铅笔。" },
+      { "id": "p2_vocab_c06", "type": "choose", "grade": "p2", "topic": "vocab", "point": "学习用品·书包", "question": "“书包”用英语怎么说？", "options": ["book", "bag", "pen", "pencil"], "answer": 1, "audio": "bag", "explain": "bag 书包；book 书；pen 钢笔；pencil 铅笔。" },
+      { "id": "p2_vocab_c07", "type": "choose", "grade": "p2", "topic": "vocab", "point": "学习用品·钢笔", "question": "“钢笔”用英语怎么说？", "options": ["book", "bag", "pen", "pencil"], "answer": 2, "audio": "pen", "explain": "pen 钢笔；pencil 铅笔；book 书；bag 书包。" },
+      { "id": "p2_vocab_c08", "type": "choose", "grade": "p2", "topic": "vocab", "point": "学习用品·铅笔", "question": "“铅笔”用英语怎么说？", "options": ["book", "bag", "pen", "pencil"], "answer": 3, "audio": "pencil", "explain": "pencil 铅笔；pen 钢笔；book 书；bag 书包。" },
+      { "id": "p2_vocab_c09", "type": "choose", "grade": "p2", "topic": "vocab", "point": "身体·眼睛", "question": "“眼睛”用英语怎么说？", "options": ["eye", "ear", "nose", "mouth"], "answer": 0, "audio": "eye", "explain": "eye 眼睛；ear 耳朵；nose 鼻子；mouth 嘴巴。" },
+      { "id": "p2_vocab_c10", "type": "choose", "grade": "p2", "topic": "vocab", "point": "身体·耳朵", "question": "“耳朵”用英语怎么说？", "options": ["eye", "ear", "nose", "mouth"], "answer": 1, "audio": "ear", "explain": "ear 耳朵；eye 眼睛；nose 鼻子；mouth 嘴巴。" },
+      { "id": "p2_vocab_c11", "type": "choose", "grade": "p2", "topic": "vocab", "point": "食物·鸡蛋", "question": "“鸡蛋”用英语怎么说？", "options": ["egg", "bread", "milk", "rice"], "answer": 0, "audio": "egg", "explain": "egg 鸡蛋；bread 面包；milk 牛奶；rice 米饭。" },
+      { "id": "p2_vocab_c12", "type": "choose", "grade": "p2", "topic": "vocab", "point": "食物·牛奶", "question": "“牛奶”用英语怎么说？", "options": ["egg", "bread", "milk", "rice"], "answer": 2, "audio": "milk", "explain": "milk 牛奶；egg 鸡蛋；bread 面包；rice 米饭。" },
+      { "id": "p2_vocab_m01", "type": "match", "grade": "p2", "topic": "vocab", "point": "词图配对·家人", "question": "把家庭成员单词和中文连起来", "pairs": [ { "left": "father", "right": "爸爸", "audio": "father", "leftEmoji": "👨" }, { "left": "mother", "right": "妈妈", "audio": "mother", "leftEmoji": "👩" }, { "left": "brother", "right": "兄弟", "audio": "brother", "leftEmoji": "👦" }, { "left": "sister", "right": "姐妹", "audio": "sister", "leftEmoji": "👧" } ], "explain": "father=爸爸，mother=妈妈，brother=兄弟，sister=姐妹。" },
+      { "id": "p2_vocab_m02", "type": "match", "grade": "p2", "topic": "vocab", "point": "词图配对·学习用品", "question": "把学习用品单词和中文连起来", "pairs": [ { "left": "book", "right": "书", "audio": "book", "leftEmoji": "📖" }, { "left": "bag", "right": "书包", "audio": "bag", "leftEmoji": "🎒" }, { "left": "pen", "right": "钢笔", "audio": "pen", "leftEmoji": "🖊️" }, { "left": "pencil", "right": "铅笔", "audio": "pencil", "leftEmoji": "✏️" } ], "explain": "book=书，bag=书包，pen=钢笔，pencil=铅笔。" }
+    ],
+    "grammar": [
+      { "id": "p2_grammar_f01", "type": "fill", "grade": "p2", "topic": "grammar", "point": "be动词·is", "question": "He ___ (be) my brother.", "answer": "is", "accept": ["is"], "audio": "He is my brother.", "explain": "he 是单数，后用 is：他是我的兄弟。" },
+      { "id": "p2_grammar_f02", "type": "fill", "grade": "p2", "topic": "grammar", "point": "be动词·is", "question": "She ___ (be) a teacher.", "answer": "is", "accept": ["is"], "audio": "She is a teacher.", "explain": "she 是单数，后用 is：她是一位老师。" },
+      { "id": "p2_grammar_f03", "type": "fill", "grade": "p2", "topic": "grammar", "point": "be动词·are", "question": "They ___ (be) my friends.", "answer": "are", "accept": ["are"], "audio": "They are my friends.", "explain": "they 后用 are：他们是我的朋友。" },
+      { "id": "p2_grammar_f04", "type": "fill", "grade": "p2", "topic": "grammar", "point": "实义动词·like", "question": "I ___ (like) apples.", "answer": "like", "accept": ["like"], "audio": "I like apples.", "explain": "I 后用动词原形 like：我喜欢苹果。" },
+      { "id": "p2_grammar_f05", "type": "fill", "grade": "p2", "topic": "grammar", "point": "助动词·have", "question": "Do you ___ (have) a pen?", "answer": "have", "accept": ["have"], "audio": "Do you have a pen?", "explain": "助动词 do 后用动词原形 have：你有钢笔吗？" },
+      { "id": "p2_grammar_f06", "type": "fill", "grade": "p2", "topic": "grammar", "point": "名词复数", "question": "Three ___ (book).", "answer": "books", "accept": ["books"], "audio": "Three books.", "explain": "book 变复数加 -s：三本书。" },
+      { "id": "p2_grammar_f07", "type": "fill", "grade": "p2", "topic": "grammar", "point": "物主代词·my", "question": "This is ___ (I) book.", "answer": "my", "accept": ["my"], "audio": "This is my book.", "explain": "I 的形容词性物主代词是 my：这是我的书。" },
+      { "id": "p2_grammar_f08", "type": "fill", "grade": "p2", "topic": "grammar", "point": "be动词·Is", "question": "___ (be) she your mother?", "answer": "Is", "accept": ["is", "Is"], "audio": "Is she your mother?", "explain": "she 后用 is，句首大写 Is：她是你的妈妈吗？" },
+      { "id": "p2_grammar_f09", "type": "fill", "grade": "p2", "topic": "grammar", "point": "be动词·are", "question": "We ___ (be) students.", "answer": "are", "accept": ["are"], "audio": "We are students.", "explain": "we 后用 are：我们是学生。" },
+      { "id": "p2_grammar_f10", "type": "fill", "grade": "p2", "topic": "grammar", "point": "名词复数·eye", "question": "I have two ___ (eye).", "answer": "eyes", "accept": ["eyes"], "audio": "I have two eyes.", "explain": "eye 变复数加 -s：我有两只眼睛。" },
+      { "id": "p2_grammar_f11", "type": "fill", "grade": "p2", "topic": "grammar", "point": "三单·likes", "question": "He ___ (like) milk.", "answer": "likes", "accept": ["likes"], "audio": "He likes milk.", "explain": "he 是第三人称单数，like 加 -s：他喜欢牛奶。" },
+      { "id": "p2_grammar_f12", "type": "fill", "grade": "p2", "topic": "grammar", "point": "be动词·is", "question": "What ___ (be) your name?", "answer": "is", "accept": ["is"], "audio": "What is your name?", "explain": "your name 是单数，用 is：你叫什么名字？" }
+    ],
+    "listening": [
+      { "id": "p2_listening_l01", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨家人", "question": "🔊 听一听，选出你听到的家人", "audio": "father", "options": ["father", "mother", "brother", "sister"], "answer": 0, "explain": "你听到的是 father（爸爸）。" },
+      { "id": "p2_listening_l02", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨家人", "question": "🔊 听一听，选出你听到的家人", "audio": "mother", "options": ["father", "mother", "brother", "sister"], "answer": 1, "explain": "你听到的是 mother（妈妈）。" },
+      { "id": "p2_listening_l03", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨用品", "question": "🔊 听一听，选出你听到的学习用品", "audio": "book", "options": ["book", "bag", "pen", "pencil"], "answer": 0, "explain": "你听到的是 book（书）。" },
+      { "id": "p2_listening_l04", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨用品", "question": "🔊 听一听，选出你听到的学习用品", "audio": "pencil", "options": ["book", "bag", "pen", "pencil"], "answer": 3, "explain": "你听到的是 pencil（铅笔）。" },
+      { "id": "p2_listening_l05", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨身体", "question": "🔊 听一听，选出你听到的身体部位", "audio": "eye", "options": ["eye", "ear", "nose", "mouth"], "answer": 0, "explain": "你听到的是 eye（眼睛）。" },
+      { "id": "p2_listening_l06", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨身体", "question": "🔊 听一听，选出你听到的身体部位", "audio": "nose", "options": ["eye", "ear", "nose", "mouth"], "answer": 2, "explain": "你听到的是 nose（鼻子）。" },
+      { "id": "p2_listening_l07", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨食物", "question": "🔊 听一听，选出你听到的食物", "audio": "egg", "options": ["egg", "bread", "milk", "rice"], "answer": 0, "explain": "你听到的是 egg（鸡蛋）。" },
+      { "id": "p2_listening_l08", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨食物", "question": "🔊 听一听，选出你听到的食物", "audio": "milk", "options": ["egg", "bread", "milk", "rice"], "answer": 2, "explain": "你听到的是 milk（牛奶）。" },
+      { "id": "p2_listening_l09", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨身体", "question": "🔊 听一听，选出你听到的身体部位", "audio": "ear", "options": ["eye", "ear", "nose", "mouth"], "answer": 1, "explain": "你听到的是 ear（耳朵）。" },
+      { "id": "p2_listening_l10", "type": "listen", "grade": "p2", "topic": "listening", "point": "听音辨用品", "question": "🔊 听一听，选出你听到的学习用品", "audio": "bag", "options": ["book", "bag", "pen", "pencil"], "answer": 1, "explain": "你听到的是 bag（书包）。" }
+    ],
+    "reading": []
+  }
+}

@@ -62,6 +62,7 @@ const NAV = [
   { id: 'basics', ic: '🔤', label: '基础', hash: '#/basics' },
   { id: 'phrases', ic: '💬', label: '短句', hash: '#/phrases' },
   { id: 'me', ic: '⭐', label: '我的', hash: '#/me' },
+  { id: 'exercises', ic: '📝', label: '练习', hash: '#/exercises' },
 ];
 function bottomnav(active) {
   return `<nav class="bottomnav">${NAV.map((n) =>
@@ -125,6 +126,18 @@ function route() {
     const n = parseInt(h.split('/')[3], 10) || 1;
     return Path.renderPathDay(view, n);
   }
+  /* —— 英语练习模块 exercises —— */
+  if (h === '#/exercises') return Exercises.renderHome(view);
+  if (h.startsWith('#/exercises/practice/')) {
+    const parts = h.split('/');
+    return Exercises.renderPractice(view, parts[3], parts[4]);
+  }
+  if (h.startsWith('#/exercises/challenge/')) {
+    const parts = h.split('/');
+    return Exercises.renderChallenge(view, parts[3], parts[4]);
+  }
+  if (h === '#/exercises/result') return Exercises.renderResult(view);
+  if (h === '#/exercises/wrong') return Exercises.renderWrong(view);
   return renderHome(view);
 }
 
@@ -787,6 +800,10 @@ function bindEvents() {
       }
     }
     else if (act.startsWith('game-')) { Game.onAct(act, t, e); }
+    else if (act.startsWith('ex-')) {
+      // 英语练习模块：ex-* 统一转发（与 game-/path- 范式一致）
+      if (window.Exercises && Exercises.onAct) Exercises.onAct(act, t, e);
+    }
   });
   // quiz 序号跟踪
   const origRenderQuiz = renderQuiz;

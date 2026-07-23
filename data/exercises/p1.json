@@ -1,0 +1,48 @@
+{
+  "grade": "p1",
+  "topics": {
+    "vocab": [
+      { "id": "p1_vocab_c01", "type": "choose", "grade": "p1", "topic": "vocab", "point": "颜色·红", "question": "“红色”用英语怎么说？", "options": ["red", "blue", "green", "yellow"], "answer": 0, "audio": "red", "explain": "red 红色；blue 蓝色；green 绿色；yellow 黄色。" },
+      { "id": "p1_vocab_c02", "type": "choose", "grade": "p1", "topic": "vocab", "point": "颜色·蓝", "question": "“蓝色”用英语怎么说？", "options": ["red", "blue", "green", "yellow"], "answer": 1, "audio": "blue", "explain": "blue 蓝色；red 红色；green 绿色；yellow 黄色。" },
+      { "id": "p1_vocab_c03", "type": "choose", "grade": "p1", "topic": "vocab", "point": "动物·猫", "question": "“猫”用英语怎么说？", "options": ["cat", "dog", "duck", "pig"], "answer": 0, "audio": "cat", "explain": "cat 猫；dog 狗；duck 鸭子；pig 猪。" },
+      { "id": "p1_vocab_c04", "type": "choose", "grade": "p1", "topic": "vocab", "point": "动物·狗", "question": "“狗”用英语怎么说？", "options": ["cat", "dog", "duck", "pig"], "answer": 1, "audio": "dog", "explain": "dog 狗；cat 猫；duck 鸭子；pig 猪。" },
+      { "id": "p1_vocab_c05", "type": "choose", "grade": "p1", "topic": "vocab", "point": "水果·苹果", "question": "“苹果”用英语怎么说？", "options": ["apple", "banana", "orange", "pear"], "answer": 0, "audio": "apple", "explain": "apple 苹果；banana 香蕉；orange 橙子；pear 梨。" },
+      { "id": "p1_vocab_c06", "type": "choose", "grade": "p1", "topic": "vocab", "point": "水果·香蕉", "question": "“香蕉”用英语怎么说？", "options": ["apple", "banana", "orange", "pear"], "answer": 1, "audio": "banana", "explain": "banana 香蕉；apple 苹果；orange 橙子；pear 梨。" },
+      { "id": "p1_vocab_c07", "type": "choose", "grade": "p1", "topic": "vocab", "point": "数字·3", "question": "数字“三”用英语怎么说？", "options": ["one", "two", "three", "four"], "answer": 2, "audio": "three", "explain": "three 三；one 一；two 二；four 四。" },
+      { "id": "p1_vocab_c08", "type": "choose", "grade": "p1", "topic": "vocab", "point": "数字·5", "question": "数字“五”用英语怎么说？", "options": ["one", "two", "three", "five"], "answer": 3, "audio": "five", "explain": "five 五；one 一；two 二；three 三。" },
+      { "id": "p1_vocab_c09", "type": "choose", "grade": "p1", "topic": "vocab", "point": "问候·你好", "question": "“你好”用英语怎么说？", "options": ["hello", "bye", "thanks", "yes"], "answer": 0, "audio": "hello", "explain": "hello 你好；bye 再见；thanks 谢谢；yes 是的。" },
+      { "id": "p1_vocab_c10", "type": "choose", "grade": "p1", "topic": "vocab", "point": "问候·再见", "question": "“再见”用英语怎么说？", "options": ["hello", "bye", "thanks", "sorry"], "answer": 1, "audio": "bye", "explain": "bye 再见；hello 你好；thanks 谢谢；sorry 对不起。" },
+      { "id": "p1_vocab_c11", "type": "choose", "grade": "p1", "topic": "vocab", "point": "颜色·绿", "question": "“绿色”用英语怎么说？", "options": ["red", "blue", "green", "yellow"], "answer": 2, "audio": "green", "explain": "green 绿色；red 红色；blue 蓝色；yellow 黄色。" },
+      { "id": "p1_vocab_c12", "type": "choose", "grade": "p1", "topic": "vocab", "point": "颜色·黄", "question": "“黄色”用英语怎么说？", "options": ["red", "blue", "green", "yellow"], "answer": 3, "audio": "yellow", "explain": "yellow 黄色；red 红色；blue 蓝色；green 绿色。" },
+      { "id": "p1_vocab_m01", "type": "match", "grade": "p1", "topic": "vocab", "point": "词图配对·动物", "question": "把英文单词和中文意思连起来", "pairs": [ { "left": "cat", "right": "猫", "audio": "cat", "leftEmoji": "🐱" }, { "left": "dog", "right": "狗", "audio": "dog", "leftEmoji": "🐶" }, { "left": "apple", "right": "苹果", "audio": "apple", "leftEmoji": "🍎" }, { "left": "banana", "right": "香蕉", "audio": "banana", "leftEmoji": "🍌" } ], "explain": "cat=猫，dog=狗，apple=苹果，banana=香蕉。" },
+      { "id": "p1_vocab_m02", "type": "match", "grade": "p1", "topic": "vocab", "point": "词图配对·颜色", "question": "把颜色单词和中文意思连起来", "pairs": [ { "left": "red", "right": "红色", "audio": "red", "leftEmoji": "🔴" }, { "left": "blue", "right": "蓝色", "audio": "blue", "leftEmoji": "🔵" }, { "left": "yellow", "right": "黄色", "audio": "yellow", "leftEmoji": "🟡" }, { "left": "green", "right": "绿色", "audio": "green", "leftEmoji": "🟢" } ], "explain": "red=红色，blue=蓝色，yellow=黄色，green=绿色。" }
+    ],
+    "grammar": [
+      { "id": "p1_grammar_f01", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·am", "question": "I ___ (be) a boy.", "answer": "am", "accept": ["am"], "audio": "I am a boy.", "explain": "主语 I 后用 am：I am 我是。" },
+      { "id": "p1_grammar_f02", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·is", "question": "This ___ (be) a cat.", "answer": "is", "accept": ["is"], "audio": "This is a cat.", "explain": "单数 this 后用 is：This is 这是。" },
+      { "id": "p1_grammar_f03", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·is", "question": "It ___ (be) red.", "answer": "is", "accept": ["is"], "audio": "It is red.", "explain": "it 是单数，后用 is：It is 它是。" },
+      { "id": "p1_grammar_f04", "type": "fill", "grade": "p1", "topic": "grammar", "point": "a/an用法", "question": "I have ___ (a/an) apple.", "answer": "an", "accept": ["an"], "audio": "I have an apple.", "explain": "apple 以元音音素开头，用 an。" },
+      { "id": "p1_grammar_f05", "type": "fill", "grade": "p1", "topic": "grammar", "point": "a/an用法", "question": "I have ___ (a/an) dog.", "answer": "a", "accept": ["a"], "audio": "I have a dog.", "explain": "dog 以辅音音素开头，用 a。" },
+      { "id": "p1_grammar_f06", "type": "fill", "grade": "p1", "topic": "grammar", "point": "名词复数", "question": "Two ___ (cat).", "answer": "cats", "accept": ["cats"], "audio": "Two cats.", "explain": "cat 变复数加 -s：cats 两只猫。" },
+      { "id": "p1_grammar_f07", "type": "fill", "grade": "p1", "topic": "grammar", "point": "名词复数", "question": "Three ___ (book).", "answer": "books", "accept": ["books"], "audio": "Three books.", "explain": "book 变复数加 -s：books 三本书。" },
+      { "id": "p1_grammar_f08", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·are", "question": "___ (be) you a student?", "answer": "Are", "accept": ["are", "Are"], "audio": "Are you a student?", "explain": "you 后用 are，句首大写 Are。" },
+      { "id": "p1_grammar_f09", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·is", "question": "What ___ (be) this?", "answer": "is", "accept": ["is"], "audio": "What is this?", "explain": "this 是单数，用 is：What is 这是什么？" },
+      { "id": "p1_grammar_f10", "type": "fill", "grade": "p1", "topic": "grammar", "point": "实义动词·like", "question": "I ___ (like) apples.", "answer": "like", "accept": ["like"], "audio": "I like apples.", "explain": "I 后用动词原形 like：我喜欢苹果。" },
+      { "id": "p1_grammar_f11", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·is", "question": "She ___ (be) my friend.", "answer": "is", "accept": ["is"], "audio": "She is my friend.", "explain": "she 是单数，后用 is：她是我的朋友。" },
+      { "id": "p1_grammar_f12", "type": "fill", "grade": "p1", "topic": "grammar", "point": "be动词·are", "question": "We ___ (be) happy.", "answer": "are", "accept": ["are"], "audio": "We are happy.", "explain": "we 后用 are：我们很开心。" }
+    ],
+    "listening": [
+      { "id": "p1_listening_l01", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨动物", "question": "🔊 听一听，选出你听到的动物", "audio": "cat", "options": ["cat", "dog", "duck", "pig"], "answer": 0, "explain": "你听到的是 cat（猫）。" },
+      { "id": "p1_listening_l02", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨动物", "question": "🔊 听一听，选出你听到的动物", "audio": "dog", "options": ["cat", "dog", "duck", "pig"], "answer": 1, "explain": "你听到的是 dog（狗）。" },
+      { "id": "p1_listening_l03", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨颜色", "question": "🔊 听一听，选出你听到的颜色", "audio": "red", "options": ["red", "blue", "green", "yellow"], "answer": 0, "explain": "你听到的是 red（红色）。" },
+      { "id": "p1_listening_l04", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨颜色", "question": "🔊 听一听，选出你听到的颜色", "audio": "blue", "options": ["red", "blue", "green", "yellow"], "answer": 1, "explain": "你听到的是 blue（蓝色）。" },
+      { "id": "p1_listening_l05", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨水果", "question": "🔊 听一听，选出你听到的水果", "audio": "apple", "options": ["apple", "banana", "orange", "pear"], "answer": 0, "explain": "你听到的是 apple（苹果）。" },
+      { "id": "p1_listening_l06", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨水果", "question": "🔊 听一听，选出你听到的水果", "audio": "banana", "options": ["apple", "banana", "orange", "pear"], "answer": 1, "explain": "你听到的是 banana（香蕉）。" },
+      { "id": "p1_listening_l07", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨数字", "question": "🔊 听一听，选出你听到的数字", "audio": "one", "options": ["one", "two", "three", "four"], "answer": 0, "explain": "你听到的是 one（一）。" },
+      { "id": "p1_listening_l08", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨数字", "question": "🔊 听一听，选出你听到的数字", "audio": "three", "options": ["one", "two", "three", "four"], "answer": 2, "explain": "你听到的是 three（三）。" },
+      { "id": "p1_listening_l09", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨问候", "question": "🔊 听一听，选出你听到的问候语", "audio": "hello", "options": ["hello", "bye", "thanks", "sorry"], "answer": 0, "explain": "你听到的是 hello（你好）。" },
+      { "id": "p1_listening_l10", "type": "listen", "grade": "p1", "topic": "listening", "point": "听音辨问候", "question": "🔊 听一听，选出你听到的问候语", "audio": "bye", "options": ["hello", "bye", "thanks", "sorry"], "answer": 1, "explain": "你听到的是 bye（再见）。" }
+    ],
+    "reading": []
+  }
+}

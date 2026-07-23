@@ -1,0 +1,91 @@
+{
+  "grade": "m7",
+  "topics": {
+    "vocab": [
+      { "id": "m7_vocab_c01", "type": "choose", "grade": "m7", "topic": "vocab", "point": "家庭·父母", "question": "“parents”是什么意思？", "options": ["父母", "祖父母", "兄弟", "姐妹"], "answer": 0, "audio": "parents", "explain": "parents 父母（父亲和母亲）；grandparents 祖父母；brother 兄弟；sister 姐妹。" },
+      { "id": "m7_vocab_c02", "type": "choose", "grade": "m7", "topic": "vocab", "point": "家庭·祖父母", "question": "“grandparents”是什么意思？", "options": ["父母", "祖父母", "兄弟", "姐妹"], "answer": 1, "audio": "grandparents", "explain": "grandparents 祖父母；parents 父母；brother 兄弟；sister 姐妹。" },
+      { "id": "m7_vocab_c03", "type": "choose", "grade": "m7", "topic": "vocab", "point": "学校·科目", "question": "“subject”是什么意思？", "options": ["科目", "运动", "食物", "颜色"], "answer": 0, "audio": "subject", "explain": "subject 科目；sport 运动；food 食物；color 颜色。" },
+      { "id": "m7_vocab_c04", "type": "choose", "grade": "m7", "topic": "vocab", "point": "学校·科学", "question": "“science”是什么意思？", "options": ["科学", "历史", "音乐", "数学"], "answer": 0, "audio": "science", "explain": "science 科学；history 历史；music 音乐；math 数学。" },
+      { "id": "m7_vocab_c05", "type": "choose", "grade": "m7", "topic": "vocab", "point": "运动·篮球", "question": "“basketball”是什么意思？", "options": ["篮球", "足球", "网球", "排球"], "answer": 0, "audio": "basketball", "explain": "basketball 篮球；soccer/football 足球；tennis 网球；volleyball 排球。" },
+      { "id": "m7_vocab_c06", "type": "choose", "grade": "m7", "topic": "vocab", "point": "运动·网球", "question": "“tennis”是什么意思？", "options": ["篮球", "足球", "网球", "排球"], "answer": 2, "audio": "tennis", "explain": "tennis 网球；basketball 篮球；soccer 足球；volleyball 排球。" },
+      { "id": "m7_vocab_c07", "type": "choose", "grade": "m7", "topic": "vocab", "point": "食物·汉堡", "question": "“hamburger”是什么意思？", "options": ["汉堡", "西红柿", "草莓", "沙拉"], "answer": 0, "audio": "hamburger", "explain": "hamburger 汉堡包；tomato 西红柿；strawberry 草莓；salad 沙拉。" },
+      { "id": "m7_vocab_c08", "type": "choose", "grade": "m7", "topic": "vocab", "point": "食物·草莓", "question": "“strawberry”是什么意思？", "options": ["汉堡", "西红柿", "草莓", "沙拉"], "answer": 2, "audio": "strawberry", "explain": "strawberry 草莓；hamburger 汉堡；tomato 西红柿；salad 沙拉。" },
+      { "id": "m7_vocab_f01", "type": "fill", "grade": "m7", "topic": "vocab", "point": "拼写·科学", "question": "写出“科学”的英文单词：______", "answer": "science", "accept": ["science"], "audio": "science", "explain": "science 科学。" },
+      { "id": "m7_vocab_f02", "type": "fill", "grade": "m7", "topic": "vocab", "point": "拼写·篮球", "question": "写出“篮球”的英文单词：______", "answer": "basketball", "accept": ["basketball"], "audio": "basketball", "explain": "basketball 篮球。" },
+      { "id": "m7_vocab_m01", "type": "match", "grade": "m7", "topic": "vocab", "point": "词图配对·家庭", "question": "把家庭成员单词和中文连起来", "pairs": [ { "left": "parents", "right": "父母", "audio": "parents", "leftEmoji": "👨‍👩‍👧" }, { "left": "grandparents", "right": "祖父母", "audio": "grandparents", "leftEmoji": "👴👵" }, { "left": "brother", "right": "兄弟", "audio": "brother", "leftEmoji": "👦" }, { "left": "sister", "right": "姐妹", "audio": "sister", "leftEmoji": "👧" } ], "explain": "parents=父母，grandparents=祖父母，brother=兄弟，sister=姐妹。" },
+      { "id": "m7_vocab_m02", "type": "match", "grade": "m7", "topic": "vocab", "point": "词图配对·科目", "question": "把科目单词和中文连起来", "pairs": [ { "left": "science", "right": "科学", "audio": "science", "leftEmoji": "🔬" }, { "left": "history", "right": "历史", "audio": "history", "leftEmoji": "📜" }, { "left": "music", "right": "音乐", "audio": "music", "leftEmoji": "🎵" }, { "left": "P.E.", "right": "体育", "audio": "P.E.", "leftEmoji": "🏃" } ], "explain": "science=科学，history=历史，music=音乐，P.E.=体育。" }
+    ],
+    "grammar": [
+      { "id": "m7_grammar_f01", "type": "fill", "grade": "m7", "topic": "grammar", "point": "be动词·am", "question": "I ___ (be) a student.", "answer": "am", "accept": ["am"], "audio": "I am a student.", "explain": "I 后用 am：我是一名学生。" },
+      { "id": "m7_grammar_f02", "type": "fill", "grade": "m7", "topic": "grammar", "point": "三单·has", "question": "He ___ (have) a soccer ball.", "answer": "has", "accept": ["has"], "audio": "He has a soccer ball.", "explain": "he 第三人称单数，have 变 has：他有一个足球。" },
+      { "id": "m7_grammar_f03", "type": "fill", "grade": "m7", "topic": "grammar", "point": "助动词·Do", "question": "—___ (do) you like bananas? —Yes, I do.", "answer": "Do", "accept": ["do", "Do"], "audio": "Do you like bananas?", "explain": "you 用助动词 Do，句首大写。" },
+      { "id": "m7_grammar_f04", "type": "fill", "grade": "m7", "topic": "grammar", "point": "物主代词·my", "question": "This is ___ (I) book.", "answer": "my", "accept": ["my"], "audio": "This is my book.", "explain": "I 的形容词性物主代词是 my：这是我的书。" },
+      { "id": "m7_grammar_f05", "type": "fill", "grade": "m7", "topic": "grammar", "point": "There be·is", "question": "There ___ (be) some milk in the cup.", "answer": "is", "accept": ["is"], "audio": "There is some milk in the cup.", "explain": "milk 不可数用 is：杯子里有一些牛奶。" },
+      { "id": "m7_grammar_f06", "type": "fill", "grade": "m7", "topic": "grammar", "point": "be动词·are", "question": "—Where ___ (be) the books? —On the desk.", "answer": "are", "accept": ["are"], "audio": "Where are the books?", "explain": "the books 复数用 are：书在哪里？" },
+      { "id": "m7_grammar_f07", "type": "fill", "grade": "m7", "topic": "grammar", "point": "三单·goes", "question": "She ___ (go) to school at 7:00.", "answer": "goes", "accept": ["goes"], "audio": "She goes to school at seven.", "explain": "she 第三人称单数，go 变 goes：她七点去上学。" },
+      { "id": "m7_grammar_f08", "type": "fill", "grade": "m7", "topic": "grammar", "point": "情态动词·play", "question": "—Can he ___ (play) tennis? —Yes, he can.", "answer": "play", "accept": ["play"], "audio": "Can he play tennis?", "explain": "情态动词 can 后用动词原形 play：他会打网球吗？" },
+      { "id": "m7_grammar_f09", "type": "fill", "grade": "m7", "topic": "grammar", "point": "be动词·are", "question": "They ___ (be) my cousins.", "answer": "are", "accept": ["are"], "audio": "They are my cousins.", "explain": "they 后用 are：他们是我的表兄弟姐妹。" },
+      { "id": "m7_grammar_f10", "type": "fill", "grade": "m7", "topic": "grammar", "point": "be动词·is", "question": "—What ___ (be) this? —It's a pen.", "answer": "is", "accept": ["is"], "audio": "What is this?", "explain": "this 单数用 is：这是什么？" },
+      { "id": "m7_grammar_f11", "type": "fill", "grade": "m7", "topic": "grammar", "point": "实义动词·like", "question": "We ___ (like) English.", "answer": "like", "accept": ["like"], "audio": "We like English.", "explain": "we 后用动词原形 like：我们喜欢英语。" },
+      { "id": "m7_grammar_f12", "type": "fill", "grade": "m7", "topic": "grammar", "point": "助动词·have", "question": "—Does she ___ (have) a dictionary? —Yes, she does.", "answer": "have", "accept": ["have"], "audio": "Does she have a dictionary?", "explain": "助动词 does 后用动词原形 have：她有词典吗？" }
+    ],
+    "listening": [
+      { "id": "m7_listening_l01", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨科目", "question": "🔊 听一听，选出你听到的科目", "audio": "science", "options": ["science", "history", "music", "P.E."], "answer": 0, "explain": "你听到的是 science（科学）。" },
+      { "id": "m7_listening_l02", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨科目", "question": "🔊 听一听，选出你听到的科目", "audio": "history", "options": ["science", "history", "music", "P.E."], "answer": 1, "explain": "你听到的是 history（历史）。" },
+      { "id": "m7_listening_l03", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨运动", "question": "🔊 听一听，选出你听到的运动", "audio": "basketball", "options": ["basketball", "soccer", "tennis", "volleyball"], "answer": 0, "explain": "你听到的是 basketball（篮球）。" },
+      { "id": "m7_listening_l04", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨运动", "question": "🔊 听一听，选出你听到的运动", "audio": "tennis", "options": ["basketball", "soccer", "tennis", "volleyball"], "answer": 2, "explain": "你听到的是 tennis（网球）。" },
+      { "id": "m7_listening_l05", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨食物", "question": "🔊 听一听，选出你听到的食物", "audio": "hamburger", "options": ["hamburger", "tomato", "strawberry", "salad"], "answer": 0, "explain": "你听到的是 hamburger（汉堡）。" },
+      { "id": "m7_listening_l06", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨食物", "question": "🔊 听一听，选出你听到的食物", "audio": "strawberry", "options": ["hamburger", "tomato", "strawberry", "salad"], "answer": 2, "explain": "你听到的是 strawberry（草莓）。" },
+      { "id": "m7_listening_l07", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨家庭", "question": "🔊 听一听，选出你听到的词", "audio": "parents", "options": ["parents", "grandparents", "brother", "sister"], "answer": 0, "explain": "你听到的是 parents（父母）。" },
+      { "id": "m7_listening_l08", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨家庭", "question": "🔊 听一听，选出你听到的词", "audio": "grandparents", "options": ["parents", "grandparents", "brother", "sister"], "answer": 1, "explain": "你听到的是 grandparents（祖父母）。" },
+      { "id": "m7_listening_l09", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨科目", "question": "🔊 听一听，选出你听到的科目", "audio": "music", "options": ["science", "history", "music", "P.E."], "answer": 2, "explain": "你听到的是 music（音乐）。" },
+      { "id": "m7_listening_l10", "type": "listen", "grade": "m7", "topic": "listening", "point": "听音辨运动", "question": "🔊 听一听，选出你听到的运动", "audio": "soccer", "options": ["basketball", "soccer", "tennis", "volleyball"], "answer": 1, "explain": "你听到的是 soccer（足球）。" }
+    ],
+    "reading": [
+      {
+        "id": "m7_reading_r01", "type": "reading", "grade": "m7", "topic": "reading", "point": "细节理解·校园生活",
+        "passage": "Tom is a student in Grade 7. He has English, math, science and P.E. on Monday. His favorite subject is science because it is interesting. He doesn't like math because it is difficult.",
+        "audio": "Tom is a student in Grade 7. He has English, math, science and P.E. on Monday. His favorite subject is science because it is interesting. He doesn't like math because it is difficult.",
+        "questions": [
+          { "question": "What grade is Tom in?", "options": ["Grade 6", "Grade 7", "Grade 8", "Grade 9"], "answer": 1, "explain": "文中第一句说 He is a student in Grade 7." },
+          { "question": "What is Tom's favorite subject?", "options": ["English", "Math", "Science", "P.E."], "answer": 2, "explain": "文中说 His favorite subject is science." },
+          { "question": "Why doesn't Tom like math?", "options": ["It is boring", "It is difficult", "It is easy", "It is interesting"], "answer": 1, "explain": "文中说 He doesn't like math because it is difficult." },
+          { "question": "How many subjects does Tom have on Monday?", "options": ["Two", "Three", "Four", "Five"], "answer": 2, "explain": "文中提到 English, math, science and P.E. 共四门。" }
+        ]
+      },
+      {
+        "id": "m7_reading_r02", "type": "reading", "grade": "m7", "topic": "reading", "point": "细节理解·家庭",
+        "passage": "Lucy has a big family. Her grandparents live with them. She has a brother and a sister. Her father is a doctor and her mother is a teacher. They are a happy family.",
+        "audio": "Lucy has a big family. Her grandparents live with them. She has a brother and a sister. Her father is a doctor and her mother is a teacher. They are a happy family.",
+        "questions": [
+          { "question": "How many people are in Lucy's family? (include grandparents, parents, brother, sister and Lucy)", "options": ["Six", "Seven", "Eight", "Nine"], "answer": 1, "explain": "祖父母2人 + 父母2人 + 哥哥 + 姐姐 + Lucy = 7人。" },
+          { "question": "What does Lucy's father do?", "options": ["A doctor", "A teacher", "A worker", "A farmer"], "answer": 0, "explain": "文中说 Her father is a doctor." },
+          { "question": "What does Lucy's mother do?", "options": ["A doctor", "A teacher", "A worker", "A farmer"], "answer": 1, "explain": "文中说 Her mother is a teacher." },
+          { "question": "Where do Lucy's grandparents live?", "options": ["In another city", "With Lucy's family", "In a hospital", "At school"], "answer": 1, "explain": "文中说 Her grandparents live with them." }
+        ]
+      },
+      {
+        "id": "m7_reading_r03", "type": "reading", "grade": "m7", "topic": "reading", "point": "细节理解·运动",
+        "passage": "My name is Lisa. I like sports. I can play basketball and tennis. I play basketball with my friends after school. Basketball is my favorite sport. I want to be a basketball player.",
+        "audio": "My name is Lisa. I like sports. I can play basketball and tennis. I play basketball with my friends after school. Basketball is my favorite sport. I want to be a basketball player.",
+        "questions": [
+          { "question": "What sports can Lisa play?", "options": ["Basketball and tennis", "Soccer and volleyball", "Ping-pong and baseball", "Swimming and running"], "answer": 0, "explain": "文中说 I can play basketball and tennis." },
+          { "question": "When does Lisa play basketball?", "options": ["Before school", "After school", "On weekends", "At night"], "answer": 1, "explain": "文中说 I play basketball with my friends after school." },
+          { "question": "What does Lisa want to be?", "options": ["A teacher", "A doctor", "A basketball player", "A singer"], "answer": 2, "explain": "文中说 I want to be a basketball player." },
+          { "question": "What is Lisa's favorite sport?", "options": ["Tennis", "Volleyball", "Basketball", "Soccer"], "answer": 2, "explain": "文中说 Basketball is my favorite sport." }
+        ]
+      },
+      {
+        "id": "m7_reading_r04", "type": "reading", "grade": "m7", "topic": "reading", "point": "细节理解·健康饮食",
+        "passage": "Healthy food is good for us. We should eat more vegetables and fruit. Hamburgers and ice-cream are not healthy. Milk and eggs help us grow. Apples are my favorite fruit.",
+        "audio": "Healthy food is good for us. We should eat more vegetables and fruit. Hamburgers and ice-cream are not healthy. Milk and eggs help us grow. Apples are my favorite fruit.",
+        "questions": [
+          { "question": "Which food is healthy?", "options": ["Hamburgers", "Ice-cream", "Vegetables", "Candy"], "answer": 2, "explain": "文中说应多吃 vegetables and fruit，它们是健康的。" },
+          { "question": "Which food is NOT healthy?", "options": ["Milk", "Eggs", "Apples", "Hamburgers"], "answer": 3, "explain": "文中说 Hamburgers and ice-cream are not healthy." },
+          { "question": "What helps us grow?", "options": ["Milk and eggs", "Hamburgers", "Ice-cream", "Candy"], "answer": 0, "explain": "文中说 Milk and eggs help us grow." },
+          { "question": "What is the writer's favorite fruit?", "options": ["Bananas", "Apples", "Oranges", "Pears"], "answer": 1, "explain": "文中说 Apples are my favorite fruit." }
+        ]
+      }
+    ]
+  }
+}

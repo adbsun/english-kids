@@ -1,0 +1,166 @@
+classDiagram
+    class Data {
+        <<existing singleton>>
+        + books()
+        + unit(book, unit)
+        + exercises(grade) Promise~ExerciseBank~
+        + challengeLevels() Promise~ChallengeCfg~
+    }
+    class Question {
+        <<abstract>>
+        + String id
+        + String type
+        + String grade
+        + String topic
+        + String point
+        + String question
+        + String audio
+        + String explain
+    }
+    class ChooseQ {
+        + String[] options
+        + int answer
+    }
+    class ListenQ {
+        + String[] options
+        + int answer
+    }
+    class FillQ {
+        + String answer
+        + String[] accept
+    }
+    class MatchQ {
+        + Pair[] pairs
+    }
+    class Pair {
+        + String left
+        + String right
+        + String audio
+        + String leftEmoji
+    }
+    class ExerciseBank {
+        + String grade
+        + map~String,Question[]~ topics
+    }
+    class ChallengeCfg {
+        + ChallengeLevel[] levels
+    }
+    class ChallengeLevel {
+        + String id
+        + String grade
+        + int level
+        + String title
+        + String[] topics
+        + String[] types
+        + int count
+        + StarRule starRule
+    }
+    class StarRule {
+        + float three
+        + float two
+        + float one
+    }
+    class ExerciseSession {
+        + String mode
+        + String grade
+        + String topic
+        + Question[] queue
+        + int qidx
+        + int score
+        + int combo
+        + int maxCombo
+        + String[] wrongIds
+        + long startTime
+        + load(bank, topic, types)
+        + current() Question
+        + judge(answer) Result
+        + next() bool
+        + settle() Summary
+    }
+    class ChallengeSession {
+        + String levelId
+        + int stars
+        + int comboBonus
+        + settleWithBonus() Summary
+    }
+    class Result {
+        + bool correct
+        + Question q
+    }
+    class Summary {
+        + int total
+        + int correct
+        + float acc
+        + int stars
+        + int maxCombo
+    }
+    class WrongItem {
+        + String qid
+        + String type
+        + String grade
+        + String topic
+        + String point
+        + String question
+        + String[] options
+        + Pair[] pairs
+        + String answer
+        + String audio
+        + String explain
+        + String wrongAt
+        + int times
+    }
+    class ExStore {
+        + KEY_WRONG = 'wrongbook_exercises'
+        + KEY_PROGRESS = 'ex_progress'
+        + KEY_CHALLENGE = 'ex_challenge'
+        + addWrong(q) void
+        + listWrong() WrongItem[]
+        + removeWrong(qid) void
+        + saveProgress(grade, topic, Summary) void
+        + getProgress(grade, topic) ProgressRecord
+        + setChallengeStars(id, stars, acc) void
+        + unlockNext(id) void
+        + getChallenge(id) ChallengeState
+    }
+    class ProgressRecord {
+        + float lastAcc
+        + float bestAcc
+        + int doneCount
+        + String lastAt
+    }
+    class ChallengeState {
+        + int stars
+        + float bestAcc
+        + bool unlocked
+        + String lastAt
+    }
+    class Exercises {
+        <<controller singleton>>
+        + renderHome(view) Promise~void~
+        + renderPractice(view, grade, topic) Promise~void~
+        + renderChallenge(view, grade, level) Promise~void~
+        + renderResult(view, summary) void
+        + renderWrong(view) void
+        + onAct(act, t, e) void
+    }
+
+    Question <|-- ChooseQ
+    Question <|-- ListenQ
+    Question <|-- FillQ
+    Question <|-- MatchQ
+    MatchQ *-- Pair
+    ExerciseBank o-- Question
+    ChallengeCfg o-- ChallengeLevel
+    ChallengeLevel *-- StarRule
+    ExerciseSession --> Question : queue
+    ChallengeSession --|> ExerciseSession
+    ExerciseSession ..> Result
+    ExerciseSession ..> Summary
+    Exercises ..> ExerciseSession : creates
+    Exercises ..> ChallengeSession : creates
+    Exercises ..> ExStore : persists
+    Data ..> ExerciseBank
+    Data ..> ChallengeCfg
+    ExStore o-- WrongItem
+    ExStore o-- ProgressRecord
+    ExStore o-- ChallengeState

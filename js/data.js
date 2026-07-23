@@ -23,5 +23,8 @@ const Data = (() => {
     phonics: () => get('./data/phonics.json'),
     phrases: () => get('./data/phrases.json'),
     gameLevels: () => get('./data/game_levels.json'),
+    // —— 英语练习模块：按年级取题库 / 取闯关关卡配置 ——
+    exercises: (grade) => get(`./data/exercises/${grade}.json`),
+    challenge: () => get('./data/exercises_challenge.json'),
   };
 })();

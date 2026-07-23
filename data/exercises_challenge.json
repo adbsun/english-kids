@@ -1,0 +1,39 @@
+{
+  "levels": [
+    { "id": "p1-l1", "grade": "p1", "level": 1, "title": "小一·词汇启蒙 第1关", "topics": ["vocab"], "types": ["choose", "match"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p1-l2", "grade": "p1", "level": 2, "title": "小一·基础语法 第2关", "topics": ["grammar"], "types": ["fill"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p1-l3", "grade": "p1", "level": 3, "title": "小一·听力乐园 第3关", "topics": ["listening"], "types": ["listen"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "p2-l1", "grade": "p2", "level": 1, "title": "小二·词汇启蒙 第1关", "topics": ["vocab"], "types": ["choose", "match"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p2-l2", "grade": "p2", "level": 2, "title": "小二·基础语法 第2关", "topics": ["grammar"], "types": ["fill"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p2-l3", "grade": "p2", "level": 3, "title": "小二·听力乐园 第3关", "topics": ["listening"], "types": ["listen"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "p3-l1", "grade": "p3", "level": 1, "title": "小三·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "match"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p3-l2", "grade": "p3", "level": 2, "title": "小三·基础语法 第2关", "topics": ["grammar"], "types": ["fill"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p3-l3", "grade": "p3", "level": 3, "title": "小三·听力乐园 第3关", "topics": ["listening"], "types": ["listen"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "p4-l1", "grade": "p4", "level": 1, "title": "小四·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "match"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p4-l2", "grade": "p4", "level": 2, "title": "小四·基础语法 第2关", "topics": ["grammar"], "types": ["fill"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p4-l3", "grade": "p4", "level": 3, "title": "小四·听力乐园 第3关", "topics": ["listening"], "types": ["listen"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "p5-l1", "grade": "p5", "level": 1, "title": "小五·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "match"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p5-l2", "grade": "p5", "level": 2, "title": "小五·基础语法 第2关", "topics": ["grammar"], "types": ["fill"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p5-l3", "grade": "p5", "level": 3, "title": "小五·听力乐园 第3关", "topics": ["listening"], "types": ["listen"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "p6-l1", "grade": "p6", "level": 1, "title": "小六·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "match"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p6-l2", "grade": "p6", "level": 2, "title": "小六·基础语法 第2关", "topics": ["grammar"], "types": ["fill"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "p6-l3", "grade": "p6", "level": 3, "title": "小六·听力乐园 第3关", "topics": ["listening"], "types": ["listen"], "count": 8, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "m7-l1", "grade": "m7", "level": 1, "title": "初一·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "fill", "match"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "m7-l2", "grade": "m7", "level": 2, "title": "初一·语法闯关 第2关", "topics": ["grammar"], "types": ["fill"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "m7-l3", "grade": "m7", "level": 3, "title": "初一·阅读听力 第3关", "topics": ["reading", "listening"], "types": ["reading", "listen"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "m8-l1", "grade": "m8", "level": 1, "title": "初二·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "fill", "match"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "m8-l2", "grade": "m8", "level": 2, "title": "初二·语法闯关 第2关", "topics": ["grammar"], "types": ["fill"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "m8-l3", "grade": "m8", "level": 3, "title": "初二·阅读听力 第3关", "topics": ["reading", "listening"], "types": ["reading", "listen"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+
+    { "id": "m9-l1", "grade": "m9", "level": 1, "title": "初三·词汇闯关 第1关", "topics": ["vocab"], "types": ["choose", "fill", "match"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "m9-l2", "grade": "m9", "level": 2, "title": "初三·语法闯关 第2关", "topics": ["grammar"], "types": ["fill"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } },
+    { "id": "m9-l3", "grade": "m9", "level": 3, "title": "初三·阅读听力 第3关", "topics": ["reading", "listening"], "types": ["reading", "listen"], "count": 10, "starRule": { "three": 1.0, "two": 0.7, "one": 0.5 } }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "grade": "m8",
+  "topics": {
+    "vocab": [
+      { "id": "m8_vocab_c01", "type": "choose", "grade": "m8", "topic": "vocab", "point": "频率·周末", "question": "“weekend”是什么意思？", "options": ["周末", "工作日", "星期", "月份"], "answer": 0, "audio": "weekend", "explain": "weekend 周末；weekday 工作日。" },
+      { "id": "m8_vocab_c02", "type": "choose", "grade": "m8", "topic": "vocab", "point": "活动·锻炼", "question": "“exercise”是什么意思？", "options": ["锻炼", "作业", "考试", "旅行"], "answer": 0, "audio": "exercise", "explain": "exercise 锻炼；homework 作业；exam 考试；trip 旅行。" },
+      { "id": "m8_vocab_c03", "type": "choose", "grade": "m8", "topic": "vocab", "point": "频率·通常", "question": "“usually”是什么意思？", "options": ["通常", "有时", "从不", "总是"], "answer": 0, "audio": "usually", "explain": "usually 通常；sometimes 有时；never 从不；always 总是。" },
+      { "id": "m8_vocab_c04", "type": "choose", "grade": "m8", "topic": "vocab", "point": "频率·几乎不", "question": "“hardly ever”是什么意思？", "options": ["通常", "有时", "经常", "几乎不"], "answer": 3, "audio": "hardly ever", "explain": "hardly ever 几乎不；usually 通常；often 经常；sometimes 有时。" },
+      { "id": "m8_vocab_c05", "type": "choose", "grade": "m8", "topic": "vocab", "point": "比较级·更高", "question": "“taller”是什么意思？", "options": ["更高的", "更矮的", "更有趣的", "更外向的"], "answer": 0, "audio": "taller", "explain": "taller 更高的（tall 的比较级）；shorter 更矮的。" },
+      { "id": "m8_vocab_c06", "type": "choose", "grade": "m8", "topic": "vocab", "point": "比较级·更有趣", "question": "“funnier”是什么意思？", "options": ["更高的", "更矮的", "更有趣的", "更安静的"], "answer": 2, "audio": "funnier", "explain": "funnier 更有趣的（funny 的比较级）。" },
+      { "id": "m8_vocab_c07", "type": "choose", "grade": "m8", "topic": "vocab", "point": "健康·生病", "question": "“sick”是什么意思？", "options": ["生病的", "健康的", "累的", "饿的"], "answer": 0, "audio": "sick", "explain": "sick 生病的；healthy 健康的；tired 累的；hungry 饿的。" },
+      { "id": "m8_vocab_c08", "type": "choose", "grade": "m8", "topic": "vocab", "point": "情态·应该", "question": "“should”是什么意思？", "options": ["应该", "可以", "必须", "将要"], "answer": 0, "audio": "should", "explain": "should 应该；can 可以；must 必须；will 将要。" },
+      { "id": "m8_vocab_f01", "type": "fill", "grade": "m8", "topic": "vocab", "point": "拼写·锻炼", "question": "写出“锻炼”的英文单词：______", "answer": "exercise", "accept": ["exercise"], "audio": "exercise", "explain": "exercise 锻炼。" },
+      { "id": "m8_vocab_f02", "type": "fill", "grade": "m8", "topic": "vocab", "point": "拼写·通常", "question": "写出“通常”的英文单词：______", "answer": "usually", "accept": ["usually"], "audio": "usually", "explain": "usually 通常。" },
+      { "id": "m8_vocab_m01", "type": "match", "grade": "m8", "topic": "vocab", "point": "词图配对·频率", "question": "把频率副词和中文连起来", "pairs": [ { "left": "usually", "right": "通常", "audio": "usually", "leftEmoji": "🔁" }, { "left": "often", "right": "经常", "audio": "often", "leftEmoji": "⏰" }, { "left": "sometimes", "right": "有时", "audio": "sometimes", "leftEmoji": "🌗" }, { "left": "never", "right": "从不", "audio": "never", "leftEmoji": "🚫" } ], "explain": "usually=通常，often=经常，sometimes=有时，never=从不。" },
+      { "id": "m8_vocab_m02", "type": "match", "grade": "m8", "topic": "vocab", "point": "词图配对·比较级", "question": "把比较级单词和中文连起来", "pairs": [ { "left": "taller", "right": "更高的", "audio": "taller", "leftEmoji": "📏" }, { "left": "shorter", "right": "更矮的", "audio": "shorter", "leftEmoji": "🔻" }, { "left": "funnier", "right": "更有趣的", "audio": "funnier", "leftEmoji": "😄" }, { "left": "quieter", "right": "更安静的", "audio": "quieter", "leftEmoji": "🤫" } ], "explain": "taller=更高的，shorter=更矮的，funnier=更有趣的，quieter=更安静的。" }
+    ],
+    "grammar": [
+      { "id": "m8_grammar_f01", "type": "fill", "grade": "m8", "topic": "grammar", "point": "一般过去时·went", "question": "I ___ (go) to the mountains yesterday.", "answer": "went", "accept": ["went"], "audio": "I went to the mountains yesterday.", "explain": "yesterday 用过去时，go 的过去式是 went。" },
+      { "id": "m8_grammar_f02", "type": "fill", "grade": "m8", "topic": "grammar", "point": "比较级·taller", "question": "He is ___ (tall) than me.", "answer": "taller", "accept": ["taller"], "audio": "He is taller than me.", "explain": "than 前用比较级，tall 变 taller：他比我高。" },
+      { "id": "m8_grammar_f03", "type": "fill", "grade": "m8", "topic": "grammar", "point": "一般过去时·do", "question": "—What did you ___ (do) last weekend? —I watched TV.", "answer": "do", "accept": ["do"], "audio": "What did you do last weekend?", "explain": "助动词 did 后用动词原形 do。" },
+      { "id": "m8_grammar_f04", "type": "fill", "grade": "m8", "topic": "grammar", "point": "情态动词·should", "question": "You ___ (should) eat more vegetables.", "answer": "should", "accept": ["should"], "audio": "You should eat more vegetables.", "explain": "should 应该：你应该多吃蔬菜。" },
+      { "id": "m8_grammar_f05", "type": "fill", "grade": "m8", "topic": "grammar", "point": "祈使句否定", "question": "___ (not) run in the hallways.", "answer": "Don't", "accept": ["Don't", "Do not"], "audio": "Don't run in the hallways.", "explain": "祈使句否定用 Don't + 动词原形：别在走廊跑。" },
+      { "id": "m8_grammar_f06", "type": "fill", "grade": "m8", "topic": "grammar", "point": "一般过去时·was", "question": "She ___ (be) at home yesterday.", "answer": "was", "accept": ["was"], "audio": "She was at home yesterday.", "explain": "she 单数过去时用 was：她昨天在家。" },
+      { "id": "m8_grammar_f07", "type": "fill", "grade": "m8", "topic": "grammar", "point": "一般过去时·played", "question": "They ___ (play) soccer an hour ago.", "answer": "played", "accept": ["played"], "audio": "They played soccer an hour ago.", "explain": "an hour ago 用过去时，play 加 -ed。" },
+      { "id": "m8_grammar_f08", "type": "fill", "grade": "m8", "topic": "grammar", "point": "be going to", "question": "I'm ___ (go) to visit my grandparents.", "answer": "going", "accept": ["going"], "audio": "I am going to visit my grandparents.", "explain": "be going to 打算：我打算去看望祖父母。" },
+      { "id": "m8_grammar_f09", "type": "fill", "grade": "m8", "topic": "grammar", "point": "三单·studies", "question": "He ___ (study) harder than before.", "answer": "studies", "accept": ["studies"], "audio": "He studies harder than before.", "explain": "he 第三人称单数，study 变 studies（辅音+y 变 ies）。" },
+      { "id": "m8_grammar_f10", "type": "fill", "grade": "m8", "topic": "grammar", "point": "一般过去时·was", "question": "—How ___ (be) the weather? —It was sunny.", "answer": "was", "accept": ["was"], "audio": "How was the weather?", "explain": "问过去天气用 was：天气怎么样？" },
+      { "id": "m8_grammar_f11", "type": "fill", "grade": "m8", "topic": "grammar", "point": "一般过去时·had", "question": "We ___ (have) a party last night.", "answer": "had", "accept": ["had"], "audio": "We had a party last night.", "explain": "last night 用过去时，have 的过去式是 had。" },
+      { "id": "m8_grammar_f12", "type": "fill", "grade": "m8", "topic": "grammar", "point": "情态动词·come", "question": "—Can you ___ (come) to my party? —Sure.", "answer": "come", "accept": ["come"], "audio": "Can you come to my party?", "explain": "情态动词 can 后用动词原形 come：你能来我的派对吗？" }
+    ],
+    "listening": [
+      { "id": "m8_listening_l01", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨频率", "question": "🔊 听一听，选出你听到的频率副词", "audio": "usually", "options": ["usually", "often", "sometimes", "never"], "answer": 0, "explain": "你听到的是 usually（通常）。" },
+      { "id": "m8_listening_l02", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨频率", "question": "🔊 听一听，选出你听到的频率副词", "audio": "never", "options": ["usually", "often", "sometimes", "never"], "answer": 3, "explain": "你听到的是 never（从不）。" },
+      { "id": "m8_listening_l03", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨活动", "question": "🔊 听一听，选出你听到的活动", "audio": "exercise", "options": ["exercise", "homework", "exam", "trip"], "answer": 0, "explain": "你听到的是 exercise（锻炼）。" },
+      { "id": "m8_listening_l04", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨活动", "question": "🔊 听一听，选出你听到的活动", "audio": "homework", "options": ["exercise", "homework", "exam", "trip"], "answer": 1, "explain": "你听到的是 homework（作业）。" },
+      { "id": "m8_listening_l05", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨比较", "question": "🔊 听一听，选出你听到的词", "audio": "taller", "options": ["taller", "shorter", "funnier", "quieter"], "answer": 0, "explain": "你听到的是 taller（更高的）。" },
+      { "id": "m8_listening_l06", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨比较", "question": "🔊 听一听，选出你听到的词", "audio": "funnier", "options": ["taller", "shorter", "funnier", "quieter"], "answer": 2, "explain": "你听到的是 funnier（更有趣的）。" },
+      { "id": "m8_listening_l07", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨健康", "question": "🔊 听一听，选出你听到的词", "audio": "sick", "options": ["sick", "healthy", "tired", "hungry"], "answer": 0, "explain": "你听到的是 sick（生病的）。" },
+      { "id": "m8_listening_l08", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨健康", "question": "🔊 听一听，选出你听到的词", "audio": "should", "options": ["should", "can", "must", "will"], "answer": 0, "explain": "你听到的是 should（应该）。" },
+      { "id": "m8_listening_l09", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨频率", "question": "🔊 听一听，选出你听到的频率副词", "audio": "sometimes", "options": ["usually", "often", "sometimes", "never"], "answer": 2, "explain": "你听到的是 sometimes（有时）。" },
+      { "id": "m8_listening_l10", "type": "listen", "grade": "m8", "topic": "listening", "point": "听音辨比较", "question": "🔊 听一听，选出你听到的词", "audio": "shorter", "options": ["taller", "shorter", "funnier", "quieter"], "answer": 1, "explain": "你听到的是 shorter（更矮的）。" }
+    ],
+    "reading": [
+      {
+        "id": "m8_reading_r01", "type": "reading", "grade": "m8", "topic": "reading", "point": "细节理解·周末活动",
+        "passage": "Last weekend, I was busy. On Saturday morning, I cleaned my room. In the afternoon, I did my homework. On Sunday, I visited my grandparents and watched a movie with them. I was tired but happy.",
+        "audio": "Last weekend, I was busy. On Saturday morning, I cleaned my room. In the afternoon, I did my homework. On Sunday, I visited my grandparents and watched a movie with them. I was tired but happy.",
+        "questions": [
+          { "question": "What did he do on Saturday morning?", "options": ["Cleaned his room", "Did homework", "Visited grandparents", "Watched a movie"], "answer": 0, "explain": "文中说 On Saturday morning, I cleaned my room." },
+          { "question": "When did he do his homework?", "options": ["Saturday morning", "Saturday afternoon", "Sunday morning", "Sunday afternoon"], "answer": 1, "explain": "文中说 In the afternoon, I did my homework（周六下午）。" },
+          { "question": "Who did he visit on Sunday?", "options": ["His friends", "His grandparents", "His teacher", "His cousins"], "answer": 1, "explain": "文中说 I visited my grandparents." },
+          { "question": "How did he feel?", "options": ["Tired but happy", "Angry", "Bored", "Sad"], "answer": 0, "explain": "文中说 I was tired but happy." }
+        ]
+      },
+      {
+        "id": "m8_reading_r02", "type": "reading", "grade": "m8", "topic": "reading", "point": "细节理解·假期旅行",
+        "passage": "My family went to Beijing on vacation. We visited the Great Wall and took many photos. The food was delicious. We bought some gifts for our friends. It was a wonderful trip.",
+        "audio": "My family went to Beijing on vacation. We visited the Great Wall and took many photos. The food was delicious. We bought some gifts for our friends. It was a wonderful trip.",
+        "questions": [
+          { "question": "Where did the family go on vacation?", "options": ["Shanghai", "Beijing", "Guangzhou", "Shenzhen"], "answer": 1, "explain": "文中第一句说 went to Beijing." },
+          { "question": "What did they visit?", "options": ["The Great Wall", "The museum", "The park", "The zoo"], "answer": 0, "explain": "文中说 We visited the Great Wall." },
+          { "question": "How was the food?", "options": ["Terrible", "Expensive", "Delicious", "Spicy"], "answer": 2, "explain": "文中说 The food was delicious." },
+          { "question": "What did they buy?", "options": ["Clothes", "Gifts for friends", "Books", "Toys"], "answer": 1, "explain": "文中说 We bought some gifts for our friends." }
+        ]
+      },
+      {
+        "id": "m8_reading_r03", "type": "reading", "grade": "m8", "topic": "reading", "point": "细节理解·健康",
+        "passage": "To keep healthy, we should eat well and exercise often. We shouldn't eat too much junk food. Drinking milk every day is good. We also need enough sleep. An apple a day keeps the doctor away.",
+        "audio": "To keep healthy, we should eat well and exercise often. We shouldn't eat too much junk food. Drinking milk every day is good. We also need enough sleep. An apple a day keeps the doctor away.",
+        "questions": [
+          { "question": "What should we do to keep healthy?", "options": ["Eat junk food", "Exercise often", "Sleep little", "Drink soda"], "answer": 1, "explain": "文中说 we should eat well and exercise often." },
+          { "question": "What shouldn't we do?", "options": ["Eat vegetables", "Exercise", "Eat too much junk food", "Drink milk"], "answer": 2, "explain": "文中说 We shouldn't eat too much junk food." },
+          { "question": "What is good to drink every day?", "options": ["Cola", "Milk", "Coffee", "Juice"], "answer": 1, "explain": "文中说 Drinking milk every day is good." },
+          { "question": "What does 'An apple a day keeps the doctor away' mean?", "options": ["Apples are bad", "Apples keep you healthy", "Doctors like apples", "Apples are expensive"], "answer": 1, "explain": "谚语意为每天吃苹果有助于保持健康。" }
+        ]
+      },
+      {
+        "id": "m8_reading_r04", "type": "reading", "grade": "m8", "topic": "reading", "point": "细节理解·人物比较",
+        "passage": "Tom and Jim are good friends. Tom is taller than Jim, but Jim is stronger than Tom. Tom studies harder, so he gets better grades. Jim is funnier and has more friends. They are both great.",
+        "audio": "Tom and Jim are good friends. Tom is taller than Jim, but Jim is stronger than Tom. Tom studies harder, so he gets better grades. Jim is funnier and has more friends. They are both great.",
+        "questions": [
+          { "question": "Who is taller?", "options": ["Tom", "Jim", "They are same", "Nobody"], "answer": 0, "explain": "文中说 Tom is taller than Jim." },
+          { "question": "Who is stronger?", "options": ["Tom", "Jim", "They are same", "Nobody"], "answer": 1, "explain": "文中说 Jim is stronger than Tom." },
+          { "question": "Who gets better grades?", "options": ["Tom", "Jim", "They are same", "Nobody"], "answer": 0, "explain": "文中说 Tom studies harder, so he gets better grades." },
+          { "question": "Who has more friends?", "options": ["Tom", "Jim", "They are same", "Nobody"], "answer": 1, "explain": "文中说 Jim is funnier and has more friends." }
+        ]
+      }
+    ]
+  }
+}

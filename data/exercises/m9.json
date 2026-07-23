@@ -1,0 +1,91 @@
+{
+  "grade": "m9",
+  "topics": {
+    "vocab": [
+      { "id": "m9_vocab_c01", "type": "choose", "grade": "m9", "topic": "vocab", "point": "创造·发明", "question": "“invent”是什么意思？", "options": ["发明", "发现", "创造", "设计"], "answer": 0, "audio": "invent", "explain": "invent 发明（创造出新事物）；discover 发现；create 创造；design 设计。" },
+      { "id": "m9_vocab_c02", "type": "choose", "grade": "m9", "topic": "vocab", "point": "环境·环境", "question": "“environment”是什么意思？", "options": ["环境", "政府", "社区", "国家"], "answer": 0, "audio": "environment", "explain": "environment 环境；government 政府；community 社区；country 国家。" },
+      { "id": "m9_vocab_c03", "type": "choose", "grade": "m9", "topic": "vocab", "point": "文化·节日", "question": "“festival”是什么意思？", "options": ["节日", "电影", "会议", "比赛"], "answer": 0, "audio": "festival", "explain": "festival 节日；movie 电影；meeting 会议；match 比赛。" },
+      { "id": "m9_vocab_c04", "type": "choose", "grade": "m9", "topic": "vocab", "point": "环境·污染", "question": "“pollution”是什么意思？", "options": ["污染", "人口", "资源", "能源"], "answer": 0, "audio": "pollution", "explain": "pollution 污染；population 人口；resource 资源；energy 能源。" },
+      { "id": "m9_vocab_c05", "type": "choose", "grade": "m9", "topic": "vocab", "point": "行动·保护", "question": "“protect”是什么意思？", "options": ["保护", "破坏", "浪费", "使用"], "answer": 0, "audio": "protect", "explain": "protect 保护；destroy 破坏；waste 浪费；use 使用。" },
+      { "id": "m9_vocab_c06", "type": "choose", "grade": "m9", "topic": "vocab", "point": "学习·知识", "question": "“knowledge”是什么意思？", "options": ["知识", "勇气", "力量", "智慧"], "answer": 0, "audio": "knowledge", "explain": "knowledge 知识；courage 勇气；power 力量；wisdom 智慧。" },
+      { "id": "m9_vocab_c07", "type": "choose", "grade": "m9", "topic": "vocab", "point": "创造·发现", "question": "“discover”是什么意思？", "options": ["发明", "发现", "创造", "设计"], "answer": 1, "audio": "discover", "explain": "discover 发现（找到已存在的事物）；invent 发明。" },
+      { "id": "m9_vocab_c08", "type": "choose", "grade": "m9", "topic": "vocab", "point": "环保·回收", "question": "“recycle”是什么意思？", "options": ["回收", "减少", "重用", "污染"], "answer": 0, "audio": "recycle", "explain": "recycle 回收利用；reduce 减少；reuse 重用；pollute 污染。" },
+      { "id": "m9_vocab_f01", "type": "fill", "grade": "m9", "topic": "vocab", "point": "拼写·环境", "question": "写出“环境”的英文单词：______", "answer": "environment", "accept": ["environment"], "audio": "environment", "explain": "environment 环境。" },
+      { "id": "m9_vocab_f02", "type": "fill", "grade": "m9", "topic": "vocab", "point": "拼写·保护", "question": "写出“保护”的英文单词：______", "answer": "protect", "accept": ["protect"], "audio": "protect", "explain": "protect 保护。" },
+      { "id": "m9_vocab_m01", "type": "match", "grade": "m9", "topic": "vocab", "point": "词图配对·创造", "question": "把创造类单词和中文连起来", "pairs": [ { "left": "invent", "right": "发明", "audio": "invent", "leftEmoji": "💡" }, { "left": "discover", "right": "发现", "audio": "discover", "leftEmoji": "🔭" }, { "left": "create", "right": "创造", "audio": "create", "leftEmoji": "🎨" }, { "left": "design", "right": "设计", "audio": "design", "leftEmoji": "📐" } ], "explain": "invent=发明，discover=发现，create=创造，design=设计。" },
+      { "id": "m9_vocab_m02", "type": "match", "grade": "m9", "topic": "vocab", "point": "词图配对·环保", "question": "把环保单词和中文连起来", "pairs": [ { "left": "protect", "right": "保护", "audio": "protect", "leftEmoji": "🛡️" }, { "left": "pollution", "right": "污染", "audio": "pollution", "leftEmoji": "🏭" }, { "left": "recycle", "right": "回收", "audio": "recycle", "leftEmoji": "♻️" }, { "left": "environment", "right": "环境", "audio": "environment", "leftEmoji": "🌍" } ], "explain": "protect=保护，pollution=污染，recycle=回收，environment=环境。" }
+    ],
+    "grammar": [
+      { "id": "m9_grammar_f01", "type": "fill", "grade": "m9", "topic": "grammar", "point": "现在完成时", "question": "I ___ (learn) English for three years.", "answer": "have learned", "accept": ["have learned", "have learnt"], "audio": "I have learned English for three years.", "explain": "for three years 用现在完成时，learn 的过去分词 learned/learnt。" },
+      { "id": "m9_grammar_f02", "type": "fill", "grade": "m9", "topic": "grammar", "point": "被动语态·一般过去", "question": "The book ___ (write) by Lu Xun.", "answer": "was written", "accept": ["was written"], "audio": "The book was written by Lu Xun.", "explain": "书被写，被动语态 was written。" },
+      { "id": "m9_grammar_f03", "type": "fill", "grade": "m9", "topic": "grammar", "point": "现在完成时·have been", "question": "—Where ___ you ___ (be)? —I have been to Beijing.", "answer": "have", "accept": ["have"], "audio": "Where have you been?", "explain": "问“去过哪里”用现在完成时 have been。" },
+      { "id": "m9_grammar_f04", "type": "fill", "grade": "m9", "topic": "grammar", "point": "used to", "question": "He used to ___ (be) short.", "answer": "be", "accept": ["be"], "audio": "He used to be short.", "explain": "used to 后接动词原形 be：他过去很矮。" },
+      { "id": "m9_grammar_f05", "type": "fill", "grade": "m9", "topic": "grammar", "point": "定语从句", "question": "The man ___ (who/that) is standing there is my teacher.", "answer": "who", "accept": ["who", "that"], "audio": "The man who is standing there is my teacher.", "explain": "定语从句先行词指人用 who 或 that。" },
+      { "id": "m9_grammar_f06", "type": "fill", "grade": "m9", "topic": "grammar", "point": "宾语从句", "question": "—Could you tell me ___ the post office is? —Sorry, I don't know.", "answer": "where", "accept": ["where"], "audio": "Could you tell me where the post office is?", "explain": "宾语从句用陈述语序，缺地点用 where。" },
+      { "id": "m9_grammar_f07", "type": "fill", "grade": "m9", "topic": "grammar", "point": "虚拟语气", "question": "If I ___ (be) you, I would study hard.", "answer": "were", "accept": ["were"], "audio": "If I were you, I would study hard.", "explain": "虚拟语气中 be 用 were：如果我是你。" },
+      { "id": "m9_grammar_f08", "type": "fill", "grade": "m9", "topic": "grammar", "point": "被动语态·过去", "question": "The windows ___ (clean) yesterday.", "answer": "were cleaned", "accept": ["were cleaned"], "audio": "The windows were cleaned yesterday.", "explain": "窗户被擦，被动语态 were cleaned。" },
+      { "id": "m9_grammar_f09", "type": "fill", "grade": "m9", "topic": "grammar", "point": "现在完成时", "question": "She has ___ (finish) her homework.", "answer": "finished", "accept": ["finished"], "audio": "She has finished her homework.", "explain": "现在完成时，finish 的过去分词 finished。" },
+      { "id": "m9_grammar_f10", "type": "fill", "grade": "m9", "topic": "grammar", "point": "现在完成时", "question": "—Have you ever ___ (see) the film? —No, never.", "answer": "seen", "accept": ["seen"], "audio": "Have you ever seen the film?", "explain": "see 的过去分词是 seen。" },
+      { "id": "m9_grammar_f11", "type": "fill", "grade": "m9", "topic": "grammar", "point": "被动语态·一般现在", "question": "English ___ (speak) in many countries.", "answer": "is spoken", "accept": ["is spoken"], "audio": "English is spoken in many countries.", "explain": "英语被说，被动语态 is spoken。" },
+      { "id": "m9_grammar_f12", "type": "fill", "grade": "m9", "topic": "grammar", "point": "宾语从句", "question": "He asked me ___ I liked the book.", "answer": "if", "accept": ["if", "whether"], "audio": "He asked me if I liked the book.", "explain": "宾语从句“是否”用 if 或 whether。" }
+    ],
+    "listening": [
+      { "id": "m9_listening_l01", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨创造", "question": "🔊 听一听，选出你听到的词", "audio": "invent", "options": ["invent", "discover", "create", "design"], "answer": 0, "explain": "你听到的是 invent（发明）。" },
+      { "id": "m9_listening_l02", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨创造", "question": "🔊 听一听，选出你听到的词", "audio": "discover", "options": ["invent", "discover", "create", "design"], "answer": 1, "explain": "你听到的是 discover（发现）。" },
+      { "id": "m9_listening_l03", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨环境", "question": "🔊 听一听，选出你听到的词", "audio": "environment", "options": ["environment", "government", "community", "country"], "answer": 0, "explain": "你听到的是 environment（环境）。" },
+      { "id": "m9_listening_l04", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨环境", "question": "🔊 听一听，选出你听到的词", "audio": "pollution", "options": ["pollution", "population", "resource", "energy"], "answer": 0, "explain": "你听到的是 pollution（污染）。" },
+      { "id": "m9_listening_l05", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨行动", "question": "🔊 听一听，选出你听到的词", "audio": "protect", "options": ["protect", "destroy", "waste", "use"], "answer": 0, "explain": "你听到的是 protect（保护）。" },
+      { "id": "m9_listening_l06", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨行动", "question": "🔊 听一听，选出你听到的词", "audio": "recycle", "options": ["recycle", "reduce", "reuse", "pollute"], "answer": 0, "explain": "你听到的是 recycle（回收）。" },
+      { "id": "m9_listening_l07", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨文化", "question": "🔊 听一听，选出你听到的词", "audio": "festival", "options": ["festival", "movie", "meeting", "match"], "answer": 0, "explain": "你听到的是 festival（节日）。" },
+      { "id": "m9_listening_l08", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨学习", "question": "🔊 听一听，选出你听到的词", "audio": "knowledge", "options": ["knowledge", "courage", "power", "wisdom"], "answer": 0, "explain": "你听到的是 knowledge（知识）。" },
+      { "id": "m9_listening_l09", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨环境", "question": "🔊 听一听，选出你听到的词", "audio": "recycle", "options": ["recycle", "reduce", "reuse", "pollute"], "answer": 0, "explain": "你听到的是 recycle（回收）。" },
+      { "id": "m9_listening_l10", "type": "listen", "grade": "m9", "topic": "listening", "point": "听音辨创造", "question": "🔊 听一听，选出你听到的词", "audio": "create", "options": ["invent", "discover", "create", "design"], "answer": 2, "explain": "你听到的是 create（创造）。" }
+    ],
+    "reading": [
+      {
+        "id": "m9_reading_r01", "type": "reading", "grade": "m9", "topic": "reading", "point": "细节理解·发明",
+        "passage": "The computer is one of the most important inventions. It was invented in the 20th century. With computers, we can work, study and communicate easily. The Internet makes the world smaller. Life has become more convenient.",
+        "audio": "The computer is one of the most important inventions. It was invented in the 20th century. With computers, we can work, study and communicate easily. The Internet makes the world smaller. Life has become more convenient.",
+        "questions": [
+          { "question": "When was the computer invented?", "options": ["19th century", "20th century", "21st century", "18th century"], "answer": 1, "explain": "文中说 It was invented in the 20th century." },
+          { "question": "What can we do with computers?", "options": ["Only work", "Work, study and communicate", "Only play games", "Nothing useful"], "answer": 1, "explain": "文中说 we can work, study and communicate easily." },
+          { "question": "What makes the world smaller?", "options": ["The computer", "The Internet", "The phone", "The TV"], "answer": 1, "explain": "文中说 The Internet makes the world smaller." },
+          { "question": "How has life become?", "options": ["More difficult", "More convenient", "More boring", "More expensive"], "answer": 1, "explain": "文中说 Life has become more convenient." }
+        ]
+      },
+      {
+        "id": "m9_reading_r02", "type": "reading", "grade": "m9", "topic": "reading", "point": "细节理解·环保",
+        "passage": "Our earth is in danger. The air and water are polluted. We should protect the environment. We can ride bikes instead of driving cars. Planting trees and recycling waste are good ways. Everyone should do something for our planet.",
+        "audio": "Our earth is in danger. The air and water are polluted. We should protect the environment. We can ride bikes instead of driving cars. Planting trees and recycling waste are good ways. Everyone should do something for our planet.",
+        "questions": [
+          { "question": "What is polluted?", "options": ["Only the air", "The air and water", "Only the water", "Nothing"], "answer": 1, "explain": "文中说 The air and water are polluted." },
+          { "question": "What should we do to protect the earth?", "options": ["Drive more cars", "Ride bikes", "Cut more trees", "Burn waste"], "answer": 1, "explain": "文中说 We can ride bikes instead of driving cars." },
+          { "question": "Which is a good way to help the earth?", "options": ["Planting trees", "Driving cars", "Wasting water", "Burning trash"], "answer": 0, "explain": "文中说 Planting trees and recycling waste are good ways." },
+          { "question": "Who should do something for our planet?", "options": ["Only scientists", "Only the government", "Everyone", "Nobody"], "answer": 2, "explain": "文中说 Everyone should do something for our planet." }
+        ]
+      },
+      {
+        "id": "m9_reading_r03", "type": "reading", "grade": "m9", "topic": "reading", "point": "细节理解·节日",
+        "passage": "The Spring Festival is the most important festival in China. Families get together and have a big dinner. Children get red packets with money. People visit relatives and say 'Happy New Year'. It is a time of joy and hope.",
+        "audio": "The Spring Festival is the most important festival in China. Families get together and have a big dinner. Children get red packets with money. People visit relatives and say 'Happy New Year'. It is a time of joy and hope.",
+        "questions": [
+          { "question": "What is the most important festival in China?", "options": ["Mid-Autumn", "Spring Festival", "Dragon Boat", "National Day"], "answer": 1, "explain": "文中第一句说 The Spring Festival is the most important festival in China." },
+          { "question": "What do children get?", "options": ["Gifts", "Red packets with money", "Toys", "Books"], "answer": 1, "explain": "文中说 Children get red packets with money." },
+          { "question": "What do people say to each other?", "options": ["Happy Birthday", "Happy New Year", "Merry Christmas", "Congratulations"], "answer": 1, "explain": "文中说 People visit relatives and say 'Happy New Year'." },
+          { "question": "What is the Spring Festival a time of?", "options": ["Sadness", "Joy and hope", "Anger", "Fear"], "answer": 1, "explain": "文中说 It is a time of joy and hope." }
+        ]
+      },
+      {
+        "id": "m9_reading_r04", "type": "reading", "grade": "m9", "topic": "reading", "point": "细节理解·学习英语",
+        "passage": "English is useful in the world. The best way to learn English is by using it. We should read English books and watch English movies. Don't be afraid of making mistakes. Practice makes perfect.",
+        "audio": "English is useful in the world. The best way to learn English is by using it. We should read English books and watch English movies. Don't be afraid of making mistakes. Practice makes perfect.",
+        "questions": [
+          { "question": "What is the best way to learn English?", "options": ["By using it", "By sleeping", "By eating", "By playing"], "answer": 0, "explain": "文中说 The best way to learn English is by using it." },
+          { "question": "What should we read?", "options": ["Chinese books", "English books", "Comics", "Newspapers only"], "answer": 1, "explain": "文中说 We should read English books." },
+          { "question": "What should we NOT be afraid of?", "options": ["Speaking", "Making mistakes", "Reading", "Writing"], "answer": 1, "explain": "文中说 Don't be afraid of making mistakes." },
+          { "question": "What does 'Practice makes perfect' mean?", "options": ["Practice is useless", "Practice leads to success", "Never practice", "Mistakes are bad"], "answer": 1, "explain": "谚语意为熟能生巧，练习通向成功。" }
+        ]
+      }
+    ]
+  }
+}
