@@ -1,0 +1,1382 @@
+{
+  "vowels": [
+    {
+      "sym": "/iː/",
+      "name": "长元音 i",
+      "type": "长元音",
+      "mouth": "wide",
+      "tip": "嘴角向两边拉开像微笑，舌尖抵下齿，声音拉长。",
+      "examples": [
+        {
+          "en": "sheep",
+          "zh": "绵羊"
+        },
+        {
+          "en": "tree",
+          "zh": "树"
+        },
+        {
+          "en": "see",
+          "zh": "看见"
+        }
+      ],
+      "pair": {
+        "words": [
+          "ship",
+          "sheep"
+        ],
+        "answer": 1,
+        "q": "哪个读 /iː/？"
+      },
+      "mnemonic": {
+        "zh": "衣",
+        "chant": "微笑衣，长又清"
+      },
+      "image": "🐝",
+      "lip": "spread",
+      "say": "ee"
+    },
+    {
+      "sym": "/ɪ/",
+      "name": "短元音 i",
+      "type": "短元音",
+      "mouth": "wide",
+      "tip": "嘴微张，比 /iː/ 放松，声音短促。",
+      "examples": [
+        {
+          "en": "sit",
+          "zh": "坐"
+        },
+        {
+          "en": "big",
+          "zh": "大的"
+        },
+        {
+          "en": "fish",
+          "zh": "鱼"
+        }
+      ],
+      "pair": {
+        "words": [
+          "sit",
+          "seat"
+        ],
+        "answer": 0,
+        "q": "哪个含 /ɪ/？"
+      },
+      "mnemonic": {
+        "zh": "衣(短)",
+        "chant": "短衣音，快又轻"
+      },
+      "image": "🐟",
+      "lip": "spread",
+      "say": "ih"
+    },
+    {
+      "sym": "/e/",
+      "name": "短元音 e",
+      "type": "短元音",
+      "mouth": "spread",
+      "tip": "嘴略向两边咧，舌头平放，类似“哎”的短音。",
+      "examples": [
+        {
+          "en": "bed",
+          "zh": "床"
+        },
+        {
+          "en": "pen",
+          "zh": "钢笔"
+        },
+        {
+          "en": "red",
+          "zh": "红色"
+        }
+      ],
+      "pair": {
+        "words": [
+          "bed",
+          "bad"
+        ],
+        "answer": 0,
+        "q": "哪个含 /e/？"
+      },
+      "mnemonic": {
+        "zh": "哎",
+        "chant": "半开唉，短又快"
+      },
+      "image": "🛏️",
+      "lip": "spread",
+      "say": "eh"
+    },
+    {
+      "sym": "/æ/",
+      "name": "短元音 a",
+      "type": "短元音",
+      "mouth": "open",
+      "tip": "嘴巴张大，舌尖抵下齿，像惊讶“啊”。",
+      "examples": [
+        {
+          "en": "cat",
+          "zh": "猫"
+        },
+        {
+          "en": "apple",
+          "zh": "苹果"
+        },
+        {
+          "en": "black",
+          "zh": "黑色"
+        }
+      ],
+      "pair": {
+        "words": [
+          "cap",
+          "cup"
+        ],
+        "answer": 0,
+        "q": "哪个含 /æ/？"
+      },
+      "mnemonic": {
+        "zh": "哎(大)",
+        "chant": "大开口，哎哎哎"
+      },
+      "image": "🐱",
+      "lip": "open",
+      "say": "at"
+    },
+    {
+      "sym": "/ɑː/",
+      "name": "长元音 a",
+      "type": "长元音",
+      "mouth": "open",
+      "tip": "嘴巴张大，舌头放低，声音拉长。",
+      "examples": [
+        {
+          "en": "car",
+          "zh": "汽车"
+        },
+        {
+          "en": "star",
+          "zh": "星星"
+        },
+        {
+          "en": "father",
+          "zh": "爸爸"
+        }
+      ],
+      "mnemonic": {
+        "zh": "啊",
+        "chant": "大啊音，长悠悠"
+      },
+      "image": "🚗",
+      "lip": "open",
+      "say": "ah"
+    },
+    {
+      "sym": "/ɒ/",
+      "name": "短元音 o",
+      "type": "短元音",
+      "mouth": "round",
+      "tip": "双唇收圆略突，舌头后缩，短音。",
+      "examples": [
+        {
+          "en": "dog",
+          "zh": "狗"
+        },
+        {
+          "en": "box",
+          "zh": "盒子"
+        },
+        {
+          "en": "hot",
+          "zh": "热的"
+        }
+      ],
+      "pair": {
+        "words": [
+          "hot",
+          "hat"
+        ],
+        "answer": 0,
+        "q": "哪个含 /ɒ/？"
+      },
+      "mnemonic": {
+        "zh": "哦",
+        "chant": "圆口哦，短又促"
+      },
+      "image": "🐶",
+      "lip": "round",
+      "say": "aw"
+    },
+    {
+      "sym": "/ɔː/",
+      "name": "长元音 o",
+      "type": "长元音",
+      "mouth": "round",
+      "tip": "双唇更圆更突，舌头后缩，声音拉长。",
+      "examples": [
+        {
+          "en": "door",
+          "zh": "门"
+        },
+        {
+          "en": "horse",
+          "zh": "马"
+        },
+        {
+          "en": "ball",
+          "zh": "球"
+        }
+      ],
+      "mnemonic": {
+        "zh": "哦(长)",
+        "chant": "圆口哦，拉长音"
+      },
+      "image": "🚪",
+      "lip": "round",
+      "say": "or"
+    },
+    {
+      "sym": "/ʊ/",
+      "name": "短元音 u",
+      "type": "短元音",
+      "mouth": "round",
+      "tip": "双唇收圆，舌头后缩，短促。",
+      "examples": [
+        {
+          "en": "book",
+          "zh": "书"
+        },
+        {
+          "en": "good",
+          "zh": "好的"
+        },
+        {
+          "en": "put",
+          "zh": "放"
+        }
+      ],
+      "pair": {
+        "words": [
+          "book",
+          "boot"
+        ],
+        "answer": 0,
+        "q": "哪个含 /ʊ/？"
+      },
+      "mnemonic": {
+        "zh": "乌(短)",
+        "chant": "短乌音，口略松"
+      },
+      "image": "📖",
+      "lip": "round",
+      "say": "ook"
+    },
+    {
+      "sym": "/uː/",
+      "name": "长元音 u",
+      "type": "长元音",
+      "mouth": "round",
+      "tip": "双唇收圆突出，舌头后缩抬高，声音拉长。",
+      "examples": [
+        {
+          "en": "food",
+          "zh": "食物"
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色"
+        },
+        {
+          "en": "zoo",
+          "zh": "动物园"
+        }
+      ],
+      "pair": {
+        "words": [
+          "full",
+          "fool"
+        ],
+        "answer": 1,
+        "q": "哪个含 /uː/？"
+      },
+      "mnemonic": {
+        "zh": "乌",
+        "chant": "吹烛乌，长且纯"
+      },
+      "image": "🦁",
+      "lip": "round",
+      "say": "oo"
+    },
+    {
+      "sym": "/ʌ/",
+      "name": "短元音 a(弱)",
+      "type": "短元音",
+      "mouth": "open",
+      "tip": "嘴微张放松，舌头居中，短音。",
+      "examples": [
+        {
+          "en": "cup",
+          "zh": "杯子"
+        },
+        {
+          "en": "sun",
+          "zh": "太阳"
+        },
+        {
+          "en": "bus",
+          "zh": "公交车"
+        }
+      ],
+      "pair": {
+        "words": [
+          "cup",
+          "cap"
+        ],
+        "answer": 0,
+        "q": "哪个含 /ʌ/？"
+      },
+      "mnemonic": {
+        "zh": "啊(短)",
+        "chant": "短啊音，口半开"
+      },
+      "image": "☕",
+      "lip": "open",
+      "say": "uh"
+    },
+    {
+      "sym": "/ɜː/",
+      "name": "长元音 er",
+      "type": "长元音",
+      "mouth": "spread",
+      "tip": "双唇放松，舌头中部抬高，声音拉长。",
+      "examples": [
+        {
+          "en": "bird",
+          "zh": "鸟"
+        },
+        {
+          "en": "girl",
+          "zh": "女孩"
+        },
+        {
+          "en": "nurse",
+          "zh": "护士"
+        }
+      ],
+      "mnemonic": {
+        "zh": "饿",
+        "chant": "长饿音，舌居中"
+      },
+      "image": "🐦",
+      "lip": "spread",
+      "say": "er"
+    },
+    {
+      "sym": "/ə/",
+      "name": "弱读 schwa",
+      "type": "弱元音",
+      "mouth": "neutral",
+      "tip": "最放松的轻声，嘴自然微张，许多词里的轻音。",
+      "examples": [
+        {
+          "en": "about",
+          "zh": "关于"
+        },
+        {
+          "en": "banana",
+          "zh": "香蕉"
+        },
+        {
+          "en": "teacher",
+          "zh": "老师"
+        }
+      ],
+      "mnemonic": {
+        "zh": "饿(轻)",
+        "chant": "短饿音，轻又松"
+      },
+      "image": "🍌",
+      "lip": "neutral",
+      "say": "uh"
+    },
+    {
+      "sym": "/eɪ/",
+      "name": "双元音 ei",
+      "type": "双元音",
+      "mouth": "spread",
+      "tip": "从 /e/ 滑向 /ɪ/，口型由咧到微合。",
+      "examples": [
+        {
+          "en": "cake",
+          "zh": "蛋糕"
+        },
+        {
+          "en": "name",
+          "zh": "名字"
+        },
+        {
+          "en": "day",
+          "zh": "白天"
+        }
+      ],
+      "mnemonic": {
+        "zh": "诶",
+        "chant": "诶—衣滑行"
+      },
+      "image": "🎂",
+      "lip": "spread",
+      "say": "ay"
+    },
+    {
+      "sym": "/aɪ/",
+      "name": "双元音 ai",
+      "type": "双元音",
+      "mouth": "open",
+      "tip": "从 /a/ 滑向 /ɪ/，口型由大到小。",
+      "examples": [
+        {
+          "en": "bike",
+          "zh": "自行车"
+        },
+        {
+          "en": "ice",
+          "zh": "冰"
+        },
+        {
+          "en": "fly",
+          "zh": "飞"
+        }
+      ],
+      "mnemonic": {
+        "zh": "爱",
+        "chant": "啊—衣大滑"
+      },
+      "image": "🚲",
+      "lip": "open",
+      "say": "eye"
+    },
+    {
+      "sym": "/ɔɪ/",
+      "name": "双元音 oi",
+      "type": "双元音",
+      "mouth": "round",
+      "tip": "从 /ɔ/ 滑向 /ɪ/，口型由圆到微合。",
+      "examples": [
+        {
+          "en": "boy",
+          "zh": "男孩"
+        },
+        {
+          "en": "toy",
+          "zh": "玩具"
+        },
+        {
+          "en": "oil",
+          "zh": "油"
+        }
+      ],
+      "mnemonic": {
+        "zh": "噢衣",
+        "chant": "哦—衣滑行"
+      },
+      "image": "🧒",
+      "lip": "round",
+      "say": "oy"
+    },
+    {
+      "sym": "/aʊ/",
+      "name": "双元音 ou",
+      "type": "双元音",
+      "mouth": "open",
+      "tip": "从 /a/ 滑向 /ʊ/，口型由大圆到小圆。",
+      "examples": [
+        {
+          "en": "cow",
+          "zh": "奶牛"
+        },
+        {
+          "en": "house",
+          "zh": "房子"
+        },
+        {
+          "en": "mouth",
+          "zh": "嘴"
+        }
+      ],
+      "mnemonic": {
+        "zh": "傲",
+        "chant": "啊—乌收圆"
+      },
+      "image": "🐄",
+      "lip": "open",
+      "say": "ow"
+    },
+    {
+      "sym": "/əʊ/",
+      "name": "双元音 ou",
+      "type": "双元音",
+      "mouth": "round",
+      "tip": "从 /ə/ 滑向 /ʊ/，口型由松到圆。",
+      "examples": [
+        {
+          "en": "boat",
+          "zh": "小船"
+        },
+        {
+          "en": "nose",
+          "zh": "鼻子"
+        },
+        {
+          "en": "go",
+          "zh": "去"
+        }
+      ],
+      "mnemonic": {
+        "zh": "欧",
+        "chant": "饿—乌收圆"
+      },
+      "image": "⛵",
+      "lip": "round",
+      "say": "oh"
+    },
+    {
+      "sym": "/ɪə/",
+      "name": "双元音 ear",
+      "type": "双元音",
+      "mouth": "wide",
+      "tip": "从 /ɪ/ 滑向 /ə/，口型由微合到放松。",
+      "examples": [
+        {
+          "en": "ear",
+          "zh": "耳朵"
+        },
+        {
+          "en": "hear",
+          "zh": "听见"
+        },
+        {
+          "en": "near",
+          "zh": "附近"
+        }
+      ],
+      "mnemonic": {
+        "zh": "衣尔",
+        "chant": "衣—饿轻滑"
+      },
+      "image": "👂",
+      "lip": "wide",
+      "say": "ear"
+    },
+    {
+      "sym": "/eə/",
+      "name": "双元音 air",
+      "type": "双元音",
+      "mouth": "spread",
+      "tip": "从 /e/ 滑向 /ə/，口型由咧到放松。",
+      "examples": [
+        {
+          "en": "air",
+          "zh": "空气"
+        },
+        {
+          "en": "chair",
+          "zh": "椅子"
+        },
+        {
+          "en": "bear",
+          "zh": "熊"
+        }
+      ],
+      "mnemonic": {
+        "zh": "爱尔",
+        "chant": "唉—饿轻滑"
+      },
+      "image": "🪑",
+      "lip": "spread",
+      "say": "air"
+    },
+    {
+      "sym": "/ʊə/",
+      "name": "双元音 ure",
+      "type": "双元音",
+      "mouth": "round",
+      "tip": "从 /ʊ/ 滑向 /ə/，口型由圆到放松。",
+      "examples": [
+        {
+          "en": "sure",
+          "zh": "当然"
+        },
+        {
+          "en": "tour",
+          "zh": "旅行"
+        },
+        {
+          "en": "poor",
+          "zh": "贫穷的"
+        }
+      ],
+      "mnemonic": {
+        "zh": "乌尔",
+        "chant": "乌—饿轻滑"
+      },
+      "image": "🗺️",
+      "lip": "round",
+      "say": "oor"
+    }
+  ],
+  "consonants": [
+    {
+      "sym": "/p/",
+      "name": "清辅音 p",
+      "type": "爆破音",
+      "mouth": "closed",
+      "tip": "双唇紧闭再突然打开，不振动声带（手放喉部无震动）。",
+      "examples": [
+        {
+          "en": "pen",
+          "zh": "钢笔"
+        },
+        {
+          "en": "apple",
+          "zh": "苹果"
+        },
+        {
+          "en": "cup",
+          "zh": "杯子"
+        }
+      ],
+      "pair": {
+        "words": [
+          "pin",
+          "bin"
+        ],
+        "answer": 0,
+        "q": "哪个含 /p/？"
+      },
+      "mnemonic": {
+        "zh": "泼(气)",
+        "chant": "双唇闭，砰一声"
+      },
+      "image": "🖊️",
+      "lip": "closed",
+      "say": "puh"
+    },
+    {
+      "sym": "/b/",
+      "name": "浊辅音 b",
+      "type": "爆破音",
+      "mouth": "closed",
+      "tip": "双唇紧闭再打开，振动声带（手放喉部有震动）。",
+      "examples": [
+        {
+          "en": "book",
+          "zh": "书"
+        },
+        {
+          "en": "boy",
+          "zh": "男孩"
+        },
+        {
+          "en": "ball",
+          "zh": "球"
+        }
+      ],
+      "mnemonic": {
+        "zh": "波",
+        "chant": "双唇闭，砰带震"
+      },
+      "image": "📖",
+      "lip": "closed",
+      "say": "buh"
+    },
+    {
+      "sym": "/t/",
+      "name": "清辅音 t",
+      "type": "爆破音",
+      "mouth": "closed",
+      "tip": "舌尖抵上齿龈，突然放开，不振动声带。",
+      "examples": [
+        {
+          "en": "tea",
+          "zh": "茶"
+        },
+        {
+          "en": "cat",
+          "zh": "猫"
+        },
+        {
+          "en": "two",
+          "zh": "二"
+        }
+      ],
+      "pair": {
+        "words": [
+          "tie",
+          "die"
+        ],
+        "answer": 0,
+        "q": "哪个含 /t/？"
+      },
+      "mnemonic": {
+        "zh": "特",
+        "chant": "舌尖弹，嗒一下"
+      },
+      "image": "🍵",
+      "lip": "closed",
+      "say": "tuh"
+    },
+    {
+      "sym": "/d/",
+      "name": "浊辅音 d",
+      "type": "爆破音",
+      "mouth": "closed",
+      "tip": "舌尖抵上齿龈，突然放开，振动声带。",
+      "examples": [
+        {
+          "en": "dog",
+          "zh": "狗"
+        },
+        {
+          "en": "red",
+          "zh": "红色"
+        },
+        {
+          "en": "door",
+          "zh": "门"
+        }
+      ],
+      "mnemonic": {
+        "zh": "得",
+        "chant": "舌尖弹，带震动"
+      },
+      "image": "🐶",
+      "lip": "closed",
+      "say": "duh"
+    },
+    {
+      "sym": "/k/",
+      "name": "清辅音 k",
+      "type": "爆破音",
+      "mouth": "closed",
+      "tip": "舌后抵软腭，突然放开，不振动声带。",
+      "examples": [
+        {
+          "en": "cat",
+          "zh": "猫"
+        },
+        {
+          "en": "book",
+          "zh": "书"
+        },
+        {
+          "en": "key",
+          "zh": "钥匙"
+        }
+      ],
+      "pair": {
+        "words": [
+          "cold",
+          "gold"
+        ],
+        "answer": 0,
+        "q": "哪个含 /k/？"
+      },
+      "mnemonic": {
+        "zh": "克",
+        "chant": "舌后磕，咯一声"
+      },
+      "image": "🐱",
+      "lip": "closed",
+      "say": "kuh"
+    },
+    {
+      "sym": "/ɡ/",
+      "name": "浊辅音 g",
+      "type": "爆破音",
+      "mouth": "closed",
+      "tip": "舌后抵软腭，突然放开，振动声带。",
+      "examples": [
+        {
+          "en": "go",
+          "zh": "去"
+        },
+        {
+          "en": "dog",
+          "zh": "狗"
+        },
+        {
+          "en": "bag",
+          "zh": "书包"
+        }
+      ],
+      "mnemonic": {
+        "zh": "哥",
+        "chant": "舌后磕，带震动"
+      },
+      "image": "➡️",
+      "lip": "closed",
+      "say": "guh"
+    },
+    {
+      "sym": "/f/",
+      "name": "清辅音 f",
+      "type": "摩擦音",
+      "mouth": "wide",
+      "tip": "上齿轻咬下唇，气流摩擦而出，不振动声带。",
+      "examples": [
+        {
+          "en": "fish",
+          "zh": "鱼"
+        },
+        {
+          "en": "coffee",
+          "zh": "咖啡"
+        },
+        {
+          "en": "leaf",
+          "zh": "叶子"
+        }
+      ],
+      "pair": {
+        "words": [
+          "fan",
+          "van"
+        ],
+        "answer": 0,
+        "q": "哪个含 /f/？"
+      },
+      "mnemonic": {
+        "zh": "夫",
+        "chant": "上齿咬唇呼呼风"
+      },
+      "image": "🐟",
+      "lip": "wide",
+      "say": "fuh"
+    },
+    {
+      "sym": "/v/",
+      "name": "浊辅音 v",
+      "type": "摩擦音",
+      "mouth": "wide",
+      "tip": "上齿轻咬下唇，气流摩擦，振动声带。",
+      "examples": [
+        {
+          "en": "van",
+          "zh": "面包车"
+        },
+        {
+          "en": "love",
+          "zh": "爱"
+        },
+        {
+          "en": "five",
+          "zh": "五"
+        }
+      ],
+      "mnemonic": {
+        "zh": "呜(咬唇)",
+        "chant": "上齿咬唇带震"
+      },
+      "image": "🚐",
+      "lip": "wide",
+      "say": "vuh"
+    },
+    {
+      "sym": "/θ/",
+      "name": "清辅音 th(清)",
+      "type": "摩擦音",
+      "mouth": "spread",
+      "tip": "舌尖轻触上齿间，气流从缝中出，不振动声带。",
+      "examples": [
+        {
+          "en": "think",
+          "zh": "想"
+        },
+        {
+          "en": "three",
+          "zh": "三"
+        },
+        {
+          "en": "mouth",
+          "zh": "嘴"
+        }
+      ],
+      "pair": {
+        "words": [
+          "think",
+          "sink"
+        ],
+        "answer": 0,
+        "q": "哪个含 /θ/？"
+      },
+      "mnemonic": {
+        "zh": "斯(咬舌)",
+        "chant": "咬舌尖，嘶嘶轻"
+      },
+      "image": "🤔",
+      "lip": "spread",
+      "say": "thing"
+    },
+    {
+      "sym": "/ð/",
+      "name": "浊辅音 th(浊)",
+      "type": "摩擦音",
+      "mouth": "spread",
+      "tip": "舌尖轻触上齿间，气流从缝中出，振动声带。",
+      "examples": [
+        {
+          "en": "this",
+          "zh": "这个"
+        },
+        {
+          "en": "that",
+          "zh": "那个"
+        },
+        {
+          "en": "mother",
+          "zh": "妈妈"
+        }
+      ],
+      "pair": {
+        "words": [
+          "this",
+          "sis"
+        ],
+        "answer": 0,
+        "q": "哪个含 /ð/？"
+      },
+      "mnemonic": {
+        "zh": "兹(咬舌)",
+        "chant": "咬舌尖，带震动"
+      },
+      "image": "👆",
+      "lip": "spread",
+      "say": "thee"
+    },
+    {
+      "sym": "/s/",
+      "name": "清辅音 s",
+      "type": "摩擦音",
+      "mouth": "wide",
+      "tip": "舌尖近上齿龈，气流摩擦，不振动声带。",
+      "examples": [
+        {
+          "en": "sun",
+          "zh": "太阳"
+        },
+        {
+          "en": "bus",
+          "zh": "公交车"
+        },
+        {
+          "en": "see",
+          "zh": "看见"
+        }
+      ],
+      "mnemonic": {
+        "zh": "丝",
+        "chant": "舌尖嘶，丝丝声"
+      },
+      "image": "☀️",
+      "lip": "wide",
+      "say": "suh"
+    },
+    {
+      "sym": "/z/",
+      "name": "浊辅音 z",
+      "type": "摩擦音",
+      "mouth": "wide",
+      "tip": "舌尖近上齿龈，气流摩擦，振动声带。",
+      "examples": [
+        {
+          "en": "zoo",
+          "zh": "动物园"
+        },
+        {
+          "en": "nose",
+          "zh": "鼻子"
+        },
+        {
+          "en": "please",
+          "zh": "请"
+        }
+      ],
+      "pair": {
+        "words": [
+          "zoo",
+          "sue"
+        ],
+        "answer": 0,
+        "q": "哪个含 /z/？"
+      },
+      "mnemonic": {
+        "zh": "兹",
+        "chant": "舌尖嘶，带震动"
+      },
+      "image": "🦁",
+      "lip": "wide",
+      "say": "zoo"
+    },
+    {
+      "sym": "/ʃ/",
+      "name": "清辅音 sh",
+      "type": "摩擦音",
+      "mouth": "round",
+      "tip": "双唇收圆突出，舌尖抬近硬腭，不振动声带。",
+      "examples": [
+        {
+          "en": "she",
+          "zh": "她"
+        },
+        {
+          "en": "fish",
+          "zh": "鱼"
+        },
+        {
+          "en": "ship",
+          "zh": "船"
+        }
+      ],
+      "pair": {
+        "words": [
+          "she",
+          "see"
+        ],
+        "answer": 0,
+        "q": "哪个含 /ʃ/？"
+      },
+      "mnemonic": {
+        "zh": "嘘",
+        "chant": "圆唇嘘，悄悄声"
+      },
+      "image": "👧",
+      "lip": "round",
+      "say": "she"
+    },
+    {
+      "sym": "/ʒ/",
+      "name": "浊辅音 zh",
+      "type": "摩擦音",
+      "mouth": "round",
+      "tip": "双唇收圆，舌尖抬近硬腭，振动声带。",
+      "examples": [
+        {
+          "en": "vision",
+          "zh": "视力"
+        },
+        {
+          "en": "television",
+          "zh": "电视"
+        },
+        {
+          "en": "measure",
+          "zh": "测量"
+        }
+      ],
+      "mnemonic": {
+        "zh": "日",
+        "chant": "圆唇日，带震动"
+      },
+      "image": "📺",
+      "lip": "round",
+      "say": "vision"
+    },
+    {
+      "sym": "/h/",
+      "name": "清辅音 h",
+      "type": "摩擦音",
+      "mouth": "open",
+      "tip": "口微张，气流从喉咙轻出，像轻轻哈气。",
+      "examples": [
+        {
+          "en": "hat",
+          "zh": "帽子"
+        },
+        {
+          "en": "hello",
+          "zh": "你好"
+        },
+        {
+          "en": "horse",
+          "zh": "马"
+        }
+      ],
+      "mnemonic": {
+        "zh": "喝(气)",
+        "chant": "轻轻哈，一口气"
+      },
+      "image": "🎩",
+      "lip": "open",
+      "say": "hat"
+    },
+    {
+      "sym": "/tʃ/",
+      "name": "清辅音 ch",
+      "type": "破擦音",
+      "mouth": "closed",
+      "tip": "舌尖抵上齿龈后，先堵后摩擦放出，不振动声带。",
+      "examples": [
+        {
+          "en": "chair",
+          "zh": "椅子"
+        },
+        {
+          "en": "watch",
+          "zh": "手表"
+        },
+        {
+          "en": "teacher",
+          "zh": "老师"
+        }
+      ],
+      "pair": {
+        "words": [
+          "chair",
+          "share"
+        ],
+        "answer": 0,
+        "q": "哪个含 /tʃ/？"
+      },
+      "mnemonic": {
+        "zh": "吃",
+        "chant": "先堵后放吃一声"
+      },
+      "image": "🪑",
+      "lip": "closed",
+      "say": "chip"
+    },
+    {
+      "sym": "/dʒ/",
+      "name": "浊辅音 j",
+      "type": "破擦音",
+      "mouth": "closed",
+      "tip": "舌尖抵上齿龈后，先堵后摩擦放出，振动声带。",
+      "examples": [
+        {
+          "en": "jump",
+          "zh": "跳"
+        },
+        {
+          "en": "orange",
+          "zh": "橙子"
+        },
+        {
+          "en": "giraffe",
+          "zh": "长颈鹿"
+        }
+      ],
+      "mnemonic": {
+        "zh": "知",
+        "chant": "先堵后放带震动"
+      },
+      "image": "🦘",
+      "lip": "closed",
+      "say": "jump"
+    },
+    {
+      "sym": "/m/",
+      "name": "鼻音 m",
+      "type": "鼻音",
+      "mouth": "closed",
+      "tip": "双唇紧闭，气流从鼻子出，振动声带。",
+      "examples": [
+        {
+          "en": "man",
+          "zh": "男人"
+        },
+        {
+          "en": "mum",
+          "zh": "妈妈"
+        },
+        {
+          "en": "name",
+          "zh": "名字"
+        }
+      ],
+      "mnemonic": {
+        "zh": "嗯",
+        "chant": "双唇闭，鼻哼哼"
+      },
+      "image": "👨",
+      "lip": "closed",
+      "say": "muh"
+    },
+    {
+      "sym": "/n/",
+      "name": "鼻音 n",
+      "type": "鼻音",
+      "mouth": "closed",
+      "tip": "舌尖抵上齿龈，气流从鼻子出，振动声带。",
+      "examples": [
+        {
+          "en": "no",
+          "zh": "不"
+        },
+        {
+          "en": "sun",
+          "zh": "太阳"
+        },
+        {
+          "en": "nose",
+          "zh": "鼻子"
+        }
+      ],
+      "mnemonic": {
+        "zh": "嗯(舌)",
+        "chant": "舌尖顶，鼻哼哼"
+      },
+      "image": "🚫",
+      "lip": "closed",
+      "say": "nuh"
+    },
+    {
+      "sym": "/ŋ/",
+      "name": "鼻音 ng",
+      "type": "鼻音",
+      "mouth": "closed",
+      "tip": "舌后抵软腭，气流从鼻子出，振动声带。",
+      "examples": [
+        {
+          "en": "sing",
+          "zh": "唱歌"
+        },
+        {
+          "en": "ring",
+          "zh": "戒指"
+        },
+        {
+          "en": "morning",
+          "zh": "早晨"
+        }
+      ],
+      "pair": {
+        "words": [
+          "sin",
+          "sing"
+        ],
+        "answer": 1,
+        "q": "哪个含 /ŋ/？"
+      },
+      "mnemonic": {
+        "zh": "嗯(后)",
+        "chant": "舌后顶，鼻哼哼"
+      },
+      "image": "🎤",
+      "lip": "closed",
+      "say": "sing"
+    },
+    {
+      "sym": "/l/",
+      "name": "边音 l",
+      "type": "边音",
+      "mouth": "spread",
+      "tip": "舌尖抵上齿龈，气流从舌头两侧出，振动声带。",
+      "examples": [
+        {
+          "en": "leg",
+          "zh": "腿"
+        },
+        {
+          "en": "apple",
+          "zh": "苹果"
+        },
+        {
+          "en": "blue",
+          "zh": "蓝色"
+        }
+      ],
+      "mnemonic": {
+        "zh": "了",
+        "chant": "舌尖顶，舌侧出"
+      },
+      "image": "🦵",
+      "lip": "spread",
+      "say": "leg"
+    },
+    {
+      "sym": "/r/",
+      "name": "辅音 r",
+      "type": "近音",
+      "mouth": "round",
+      "tip": "双唇收圆略突，舌尖卷起不接触，振动声带。",
+      "examples": [
+        {
+          "en": "red",
+          "zh": "红色"
+        },
+        {
+          "en": "rabbit",
+          "zh": "兔子"
+        },
+        {
+          "en": "tree",
+          "zh": "树"
+        }
+      ],
+      "mnemonic": {
+        "zh": "如",
+        "chant": "圆唇卷，弹舌头"
+      },
+      "image": "🔴",
+      "lip": "round",
+      "say": "red"
+    },
+    {
+      "sym": "/w/",
+      "name": "半元音 w",
+      "type": "近音",
+      "mouth": "round",
+      "tip": "双唇收圆突出，像发“乌”的起始，振动声带。",
+      "examples": [
+        {
+          "en": "water",
+          "zh": "水"
+        },
+        {
+          "en": "window",
+          "zh": "窗户"
+        },
+        {
+          "en": "we",
+          "zh": "我们"
+        }
+      ],
+      "mnemonic": {
+        "zh": "屋",
+        "chant": "圆唇乌，吹口哨"
+      },
+      "image": "💧",
+      "lip": "round",
+      "say": "we"
+    },
+    {
+      "sym": "/j/",
+      "name": "半元音 y",
+      "type": "近音",
+      "mouth": "spread",
+      "tip": "舌面抬近硬腭，像发“衣”的起始，振动声带。",
+      "examples": [
+        {
+          "en": "yes",
+          "zh": "是的"
+        },
+        {
+          "en": "yellow",
+          "zh": "黄色"
+        },
+        {
+          "en": "you",
+          "zh": "你"
+        }
+      ],
+      "mnemonic": {
+        "zh": "衣(半)",
+        "chant": "舌抬硬腭发衣起"
+      },
+      "image": "✅",
+      "lip": "spread",
+      "say": "yes"
+    }
+  ]
+}

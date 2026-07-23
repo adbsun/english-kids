@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u8",
+  "title": "Unit 8 Have you read Treasure Island yet?",
+  "subtitle": "现在完成时 · 阅读经历",
+  "words": [
+    {
+      "en": "treasure",
+      "zh": "宝藏；财富",
+      "ph": "/ˈtreʒər/",
+      "phonics": "trea-sure",
+      "ex": "They found the treasure.",
+      "exzh": "他们找到了宝藏。"
+    },
+    {
+      "en": "island",
+      "zh": "岛",
+      "ph": "/ˈaɪlənd/",
+      "phonics": "i-s-land",
+      "ex": "Treasure Island is a famous book.",
+      "exzh": "《金银岛》是一本名著。"
+    },
+    {
+      "en": "classic",
+      "zh": "经典的；名著",
+      "ph": "/ˈklæsɪk/",
+      "phonics": "clas-sic",
+      "ex": "It is a classic novel.",
+      "exzh": "这是一部经典小说。"
+    },
+    {
+      "en": "page",
+      "zh": "页",
+      "ph": "/peɪdʒ/",
+      "phonics": "p-a-ge",
+      "ex": "I read 20 pages today.",
+      "exzh": "我今天读了 20 页。"
+    },
+    {
+      "en": "hurry",
+      "zh": "匆忙",
+      "ph": "/ˈhɜːri/",
+      "phonics": "hu-rry",
+      "ex": "He left in a hurry.",
+      "exzh": "他匆匆离开了。"
+    },
+    {
+      "en": "ship",
+      "zh": "船",
+      "ph": "/ʃɪp/",
+      "phonics": "sh-i-p",
+      "ex": "The ship sailed to the island.",
+      "exzh": "船驶向小岛。"
+    },
+    {
+      "en": "tool",
+      "zh": "工具",
+      "ph": "/tuːl/",
+      "phonics": "t-oo-l",
+      "ex": "He used a tool to dig.",
+      "exzh": "他用工具挖掘。"
+    },
+    {
+      "en": "gun",
+      "zh": "枪",
+      "ph": "/ɡʌn/",
+      "phonics": "g-u-n",
+      "ex": "The pirate had a gun.",
+      "exzh": "海盗有一把枪。"
+    },
+    {
+      "en": "mark",
+      "zh": "标记",
+      "ph": "/mɑːrk/",
+      "phonics": "m-a-r-k",
+      "ex": "He made a mark on the map.",
+      "exzh": "他在地图上做了标记。"
+    },
+    {
+      "en": "sand",
+      "zh": "沙子",
+      "ph": "/sænd/",
+      "phonics": "s-a-nd",
+      "ex": "The island is full of sand.",
+      "exzh": "岛上全是沙子。"
+    },
+    {
+      "en": "fiction",
+      "zh": "小说；虚构",
+      "ph": "/ˈfɪkʃn/",
+      "phonics": "fic-tion",
+      "ex": "I like science fiction.",
+      "exzh": "我喜欢科幻小说。"
+    },
+    {
+      "en": "technology",
+      "zh": "科技",
+      "ph": "/tekˈnɑːlədʒi/",
+      "phonics": "tech-no-lo-gy",
+      "ex": "Technology changes our life.",
+      "exzh": "科技改变生活。"
+    },
+    {
+      "en": "success",
+      "zh": "成功",
+      "ph": "/səkˈses/",
+      "phonics": "suc-cess",
+      "ex": "The book is a big success.",
+      "exzh": "这本书大获成功。"
+    },
+    {
+      "en": "band",
+      "zh": "乐队",
+      "ph": "/bænd/",
+      "phonics": "b-a-nd",
+      "ex": "He joined a rock band.",
+      "exzh": "他加入了一支摇滚乐队。"
+    },
+    {
+      "en": "modern",
+      "zh": "现代的",
+      "ph": "/ˈmɑːdərn/",
+      "phonics": "mo-dern",
+      "ex": "It is a modern novel.",
+      "exzh": "这是一部现代小说。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Have you read Treasure Island yet?",
+      "zh": "你读过《金银岛》了吗？"
+    },
+    {
+      "en": "No, I haven't. What's it like?",
+      "zh": "不，还没。它怎么样？"
+    },
+    {
+      "en": "It's a classic novel about a treasure.",
+      "zh": "它是关于宝藏的经典小说。"
+    },
+    {
+      "en": "Have you finished the last page?",
+      "zh": "你读完最后一页了吗？"
+    },
+    {
+      "en": "Not yet. I'm still on page 50.",
+      "zh": "还没，我才读到第 50 页。"
+    },
+    {
+      "en": "Hurry up, or you'll miss the ship!",
+      "zh": "快点，不然赶不上船了！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "现在完成时结构",
+      "desc": "用 have/has + 过去分词 表示过去的动作与现在有关。",
+      "ex": "I have read the book."
+    },
+    {
+      "point": "already 与 yet",
+      "desc": "already 用于肯定句（句中），yet 用于否定/疑问句（句末）。",
+      "ex": "Have you finished yet?"
+    },
+    {
+      "point": "ever 与 never",
+      "desc": "ever 表“曾经”，never 表“从未”，常用于疑问句/否定句。",
+      "ex": "Have you ever been there?"
+    },
+    {
+      "point": "read / finish 的过去分词",
+      "desc": "read 的过去分词仍为 read（发音/red/），finish→finished。",
+      "ex": "I have read 50 pages."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Have you read Treasure Island yet?",
+      "question": "听到的是？",
+      "options": [
+        "你读过《金银岛》了吗？",
+        "你读完最后一页了吗？",
+        "它是一本经典小说。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "宝藏",
+      "question": "“宝藏”的英文是？",
+      "options": [
+        "treasure",
+        "island",
+        "sand"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "工具",
+      "question": "“工具”的英文是？",
+      "options": [
+        "tool",
+        "gun",
+        "ship"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I have read 50 pages of the book.",
+      "question": "听到的是？",
+      "options": [
+        "我已经读了这本书的50页。",
+        "船驶向小岛。",
+        "他在地图上做了标记。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "经典的",
+      "question": "“经典的”的英文是？",
+      "options": [
+        "classic",
+        "hurry",
+        "mark"
+      ],
+      "answer": 0
+    }
+  ]
+}

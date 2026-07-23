@@ -1,0 +1,209 @@
+{
+  "book": "p6b",
+  "unit": "u2",
+  "title": "Unit 2 Last weekend",
+  "subtitle": "过去式 · 周末 · 活动",
+  "words": [
+    {
+      "en": "cleaned",
+      "zh": "打扫",
+      "ph": "/kliːnd/",
+      "phonics": "c-lee-ned",
+      "ex": "I cleaned my room.",
+      "exzh": "我打扫了房间。"
+    },
+    {
+      "en": "stayed",
+      "zh": "停留",
+      "ph": "/steɪd/",
+      "phonics": "st-a-yed",
+      "ex": "I stayed at home.",
+      "exzh": "我待在家里。"
+    },
+    {
+      "en": "washed",
+      "zh": "洗",
+      "ph": "/wɒʃt/",
+      "phonics": "w-a-shed",
+      "ex": "I washed my clothes.",
+      "exzh": "我洗了衣服。"
+    },
+    {
+      "en": "watched",
+      "zh": "观看",
+      "ph": "/wɒtʃt/",
+      "phonics": "w-a-tched",
+      "ex": "I watched TV.",
+      "exzh": "我看了电视。"
+    },
+    {
+      "en": "had",
+      "zh": "有（过去式）",
+      "ph": "/hæd/",
+      "phonics": "h-a-d",
+      "ex": "I had a cold.",
+      "exzh": "我感冒了。"
+    },
+    {
+      "en": "slept",
+      "zh": "睡觉",
+      "ph": "/slept/",
+      "phonics": "s-le-pt",
+      "ex": "I slept early.",
+      "exzh": "我早睡了。"
+    },
+    {
+      "en": "read",
+      "zh": "读（过去式）",
+      "ph": "/red/",
+      "phonics": "r-ea-d",
+      "ex": "I read a book.",
+      "exzh": "我读了一本书。"
+    },
+    {
+      "en": "saw",
+      "zh": "看见",
+      "ph": "/sɔː/",
+      "phonics": "s-aw",
+      "ex": "I saw a film.",
+      "exzh": "我看了一场电影。"
+    },
+    {
+      "en": "last",
+      "zh": "上一个",
+      "ph": "/lɑːst/",
+      "phonics": "l-a-s-t",
+      "ex": "Last weekend.",
+      "exzh": "上周末。"
+    },
+    {
+      "en": "yesterday",
+      "zh": "昨天",
+      "ph": "/ˈjestədeɪ/",
+      "phonics": "ye-ster-day",
+      "ex": "Yesterday was fun.",
+      "exzh": "昨天很有趣。"
+    },
+    {
+      "en": "before",
+      "zh": "在……之前",
+      "ph": "/bɪˈfɔː(r)/",
+      "phonics": "be-fore",
+      "ex": "Before dinner.",
+      "exzh": "晚饭前。"
+    },
+    {
+      "en": "drank",
+      "zh": "喝（过去式）",
+      "ph": "/dræŋk/",
+      "phonics": "d-r-a-nk",
+      "ex": "I drank tea.",
+      "exzh": "我喝了茶。"
+    },
+    {
+      "en": "show",
+      "zh": "给……看",
+      "ph": "/ʃəʊ/",
+      "phonics": "sh-ow",
+      "ex": "Let me show you.",
+      "exzh": "让我给你看。"
+    },
+    {
+      "en": "better",
+      "zh": "更好的",
+      "ph": "/ˈbetə(r)/",
+      "phonics": "be-t-ter",
+      "ex": "I feel better.",
+      "exzh": "我感觉好些了。"
+    },
+    {
+      "en": "hotel",
+      "zh": "旅馆",
+      "ph": "/həʊˈtel/",
+      "phonics": "ho-tel",
+      "ex": "We stayed at a hotel.",
+      "exzh": "我们住在酒店。"
+    },
+    {
+      "en": "fixed",
+      "zh": "修理",
+      "ph": "/fɪkst/",
+      "phonics": "f-i-x-ed",
+      "ex": "Dad fixed the bike.",
+      "exzh": "爸爸修好了自行车。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What did you do last weekend?",
+      "zh": "上周末你做了什么？"
+    },
+    {
+      "en": "I cleaned my room and washed clothes.",
+      "zh": "我打扫了房间，洗了衣服。"
+    },
+    {
+      "en": "Did you watch TV?",
+      "zh": "你看电视了吗？"
+    },
+    {
+      "en": "Yes, I watched TV and read a book.",
+      "zh": "是的，我看了电视，读了一本书。"
+    },
+    {
+      "en": "I had a cold yesterday.",
+      "zh": "我昨天感冒了。"
+    },
+    {
+      "en": "I'm sorry. Do you feel better? My father fixed the bike. We can ride now.",
+      "zh": "我很抱歉。你感觉好些了吗？我爸爸修好了自行车。我们现在能骑了。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "一般过去时（规则动词 +ed）",
+      "desc": "表示过去发生的动作，规则动词加 ed：clean→cleaned、wash→washed、watch→watched、stay→stayed。",
+      "ex": "I cleaned my room yesterday."
+    },
+    {
+      "point": "一般过去时（不规则动词）",
+      "desc": "常见不规则变化：have→had、sleep→slept、read→read（发音 /red/）、see→saw、drink→drank。",
+      "ex": "I slept early. I drank tea."
+    },
+    {
+      "point": "What did you do...? / Did you...? 过去疑问",
+      "desc": "过去时疑问句用 did 开头，后面的动词要用原形；回答用过去式。",
+      "ex": "— What did you do last weekend? — I saw a film."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的过去式。",
+      "options": ["cleaned", "washed", "fixed"],
+      "answer": 0,
+      "audio": "cleaned"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“睡觉（过去式）”对应的单词。",
+      "options": ["slept", "stayed", "saw"],
+      "answer": 0,
+      "zh": "睡觉（过去式）"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["watched", "drank", "read"],
+      "answer": 0,
+      "audio": "watched"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“修理”对应的单词。",
+      "options": ["fixed", "hotel", "better"],
+      "answer": 0,
+      "zh": "修理"
+    }
+  ]
+}

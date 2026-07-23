@@ -1,0 +1,237 @@
+{
+  "book": "g7b",
+  "unit": "u7",
+  "title": "Unit 7 It’s raining!",
+  "subtitle": "天气描述 · 现在进行时 · 电话留言",
+  "words": [
+    {
+      "en": "rain",
+      "zh": "雨；下雨",
+      "ph": "/reɪn/",
+      "phonics": "r-ai-n",
+      "ex": "It is raining outside.",
+      "exzh": "外面正在下雨。"
+    },
+    {
+      "en": "rainy",
+      "zh": "多雨的；下雨的",
+      "ph": "/ˈreɪni/",
+      "phonics": "r-ai-ny",
+      "ex": "Today is rainy and cold.",
+      "exzh": "今天下雨又冷。"
+    },
+    {
+      "en": "windy",
+      "zh": "多风的",
+      "ph": "/ˈwɪndi/",
+      "phonics": "w-i-n-dy",
+      "ex": "It's windy in spring.",
+      "exzh": "春天多风。"
+    },
+    {
+      "en": "cloudy",
+      "zh": "多云的",
+      "ph": "/ˈklaʊdi/",
+      "phonics": "c-l-ou-dy",
+      "ex": "The sky is cloudy.",
+      "exzh": "天空多云。"
+    },
+    {
+      "en": "sunny",
+      "zh": "晴朗的",
+      "ph": "/ˈsʌni/",
+      "phonics": "s-u-nny",
+      "ex": "It is sunny and warm.",
+      "exzh": "天气晴朗又暖和。"
+    },
+    {
+      "en": "snow",
+      "zh": "雪；下雪",
+      "ph": "/snəʊ/",
+      "phonics": "s-n-ow",
+      "ex": "It is snowing in the north.",
+      "exzh": "北方正在下雪。"
+    },
+    {
+      "en": "weather",
+      "zh": "天气",
+      "ph": "/ˈweðə(r)/",
+      "phonics": "wea-ther",
+      "ex": "How is the weather?",
+      "exzh": "天气怎么样？"
+    },
+    {
+      "en": "message",
+      "zh": "信息；消息",
+      "ph": "/ˈmesɪdʒ/",
+      "phonics": "me-ssa-ge",
+      "ex": "Can I take a message?",
+      "exzh": "要我带个口信吗？"
+    },
+    {
+      "en": "hard",
+      "zh": "努力地；猛烈地",
+      "ph": "/hɑːd/",
+      "phonics": "h-a-r-d",
+      "ex": "It is raining hard.",
+      "exzh": "雨下得很大。"
+    },
+    {
+      "en": "again",
+      "zh": "再一次；又一次",
+      "ph": "/əˈɡen/",
+      "phonics": "a-gai-n",
+      "ex": "See you again soon.",
+      "exzh": "很快再见面。"
+    },
+    {
+      "en": "cook",
+      "zh": "做饭；厨师",
+      "ph": "/kʊk/",
+      "phonics": "c-oo-k",
+      "ex": "My mom is cooking dinner.",
+      "exzh": "我妈妈正在做晚餐。"
+    },
+    {
+      "en": "park",
+      "zh": "公园",
+      "ph": "/pɑːk/",
+      "phonics": "p-ar-k",
+      "ex": "Let's play in the park.",
+      "exzh": "我们去公园玩吧。"
+    },
+    {
+      "en": "could",
+      "zh": "能；可以（can的过去式）",
+      "ph": "/kʊd/",
+      "phonics": "c-ou-ld",
+      "ex": "Could you call him back?",
+      "exzh": "你能给他回电话吗？"
+    },
+    {
+      "en": "back",
+      "zh": "回来；回原处",
+      "ph": "/bæk/",
+      "phonics": "b-a-ck",
+      "ex": "He will be back soon.",
+      "exzh": "他很快会回来。"
+    },
+    {
+      "en": "dry",
+      "zh": "干燥的",
+      "ph": "/draɪ/",
+      "phonics": "dr-y",
+      "ex": "The weather is dry today.",
+      "exzh": "今天天气干燥。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Hello, Mary? This is Eric.",
+      "zh": "你好，玛丽？我是埃里克。"
+    },
+    {
+      "en": "Hi, Eric! How's it going?",
+      "zh": "嗨，埃里克！最近怎么样？"
+    },
+    {
+      "en": "Not bad. How's the weather there?",
+      "zh": "还不错。那里的天气怎么样？"
+    },
+    {
+      "en": "It's raining. It's kind of cold.",
+      "zh": "正在下雨。有点冷。"
+    },
+    {
+      "en": "What are you doing now?",
+      "zh": "你现在在做什么？"
+    },
+    {
+      "en": "I'm watching TV. It's boring.",
+      "zh": "我在看电视。挺无聊的。"
+    },
+    {
+      "en": "Can I take a message for him?",
+      "zh": "要我帮他带个口信吗？"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "天气问答",
+      "desc": "用 How's the weather? / What's the weather like? 问天气。",
+      "ex": "How's the weather? It's sunny."
+    },
+    {
+      "point": "天气形容词",
+      "desc": "rain→rainy, wind→windy, cloud→cloudy, sun→sunny, snow→snowy。",
+      "ex": "It is a windy day."
+    },
+    {
+      "point": "电话留言",
+      "desc": "用 Can I take a message? 表示代为传话。",
+      "ex": "Could you tell him to call me back?"
+    },
+    {
+      "point": "How's it going",
+      "desc": "用 How's it going? 问候近况，答语如 Not bad. / Great.",
+      "ex": "How's it going? Pretty good."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "It is raining.",
+      "question": "听到的是？",
+      "options": [
+        "正在下雨。",
+        "正在下雪。",
+        "正在刮风。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "How is the weather?",
+      "question": "听到的是？",
+      "options": [
+        "天气怎么样？",
+        "今天几度？",
+        "你在做什么？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "晴朗的",
+      "question": "“晴朗的”的英文是？",
+      "options": [
+        "sunny",
+        "sun",
+        "son"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "天气",
+      "question": "“天气”的英文是？",
+      "options": [
+        "weather",
+        "whether",
+        "water"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "多风的",
+      "question": "“多风的”的英文是？",
+      "options": [
+        "windy",
+        "window",
+        "wind"
+      ],
+      "answer": 0
+    }
+  ]
+}

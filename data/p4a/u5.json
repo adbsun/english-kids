@@ -1,0 +1,143 @@
+{
+  "book": "p4a",
+  "unit": "u5",
+  "title": "Unit 5 Dinner's ready",
+  "subtitle": "晚餐 · 食物 · 餐具",
+  "words": [
+    {
+      "en": "beef",
+      "zh": "牛肉",
+      "ph": "/biːf/",
+      "phonics": "b-ee-f",
+      "ex": "I would like some beef.",
+      "exzh": "我想要些牛肉。"
+    },
+    {
+      "en": "chicken",
+      "zh": "鸡肉",
+      "ph": "/ˈtʃɪkɪn/",
+      "phonics": "chi-ck-en",
+      "ex": "I like chicken.",
+      "exzh": "我喜欢鸡肉。"
+    },
+    {
+      "en": "noodles",
+      "zh": "面条",
+      "ph": "/ˈnuːdlz/",
+      "phonics": "noo-d-les",
+      "ex": "I eat noodles.",
+      "exzh": "我吃面条。"
+    },
+    {
+      "en": "soup",
+      "zh": "汤",
+      "ph": "/suːp/",
+      "phonics": "s-ou-p",
+      "ex": "The soup is hot.",
+      "exzh": "汤很烫。"
+    },
+    {
+      "en": "vegetable",
+      "zh": "蔬菜",
+      "ph": "/ˈvedʒtəbl/",
+      "phonics": "ve-ge-ta-ble",
+      "ex": "Eat vegetables.",
+      "exzh": "吃蔬菜。"
+    },
+    {
+      "en": "chopsticks",
+      "zh": "筷子",
+      "ph": "/ˈtʃɒpstɪks/",
+      "phonics": "chop-sti-cks",
+      "ex": "I can use chopsticks.",
+      "exzh": "我会用筷子。"
+    },
+    {
+      "en": "bowl",
+      "zh": "碗",
+      "ph": "/bəʊl/",
+      "phonics": "b-ow-l",
+      "ex": "A bowl of rice.",
+      "exzh": "一碗米饭。"
+    },
+    {
+      "en": "fork",
+      "zh": "叉子",
+      "ph": "/fɔːk/",
+      "phonics": "f-or-k",
+      "ex": "Pass me a fork.",
+      "exzh": "递给我一把叉子。"
+    },
+    {
+      "en": "knife",
+      "zh": "刀",
+      "ph": "/naɪf/",
+      "phonics": "k-ni-fe",
+      "ex": "Use a knife.",
+      "exzh": "用一把刀。"
+    },
+    {
+      "en": "spoon",
+      "zh": "勺子",
+      "ph": "/spuːn/",
+      "phonics": "s-p-oo-n",
+      "ex": "I need a spoon.",
+      "exzh": "我需要一把勺子。"
+    }
+  ],
+  "dialogue": [
+    { "en": "What would you like?", "zh": "你想要点什么？" },
+    { "en": "I'd like some beef and noodles.", "zh": "我想要些牛肉和面条。" },
+    { "en": "Would you like some soup?", "zh": "你想要些汤吗？" },
+    { "en": "Yes, please. And vegetables.", "zh": "好的，还要些蔬菜。" },
+    { "en": "Pass me a spoon, please.", "zh": "请递给我一把勺子。" },
+    { "en": "Dinner is ready!", "zh": "晚饭准备好了！" }
+  ],
+  "grammar": [
+    {
+      "point": "What would you like? 点餐",
+      "desc": "用 What would you like? 询问对方想吃什么，用 I'd like some + 食物 回答。",
+      "ex": "— What would you like? — I'd like some chicken."
+    },
+    {
+      "point": "餐具词汇",
+      "desc": "chopsticks 筷子, bowl 碗, fork 叉子, knife 刀, spoon 勺子，用餐时表达需要的餐具。",
+      "ex": "Pass me a fork. 递给我一把叉子。"
+    },
+    {
+      "point": "不可数名词与 some",
+      "desc": "beef, soup, chicken 等不可数，表示一些时用 some + 名词，不加 s。",
+      "ex": "I'd like some soup. 我想要些汤。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["beef", "chicken", "noodles"],
+      "answer": 0,
+      "audio": "beef"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：筷子",
+      "options": ["chopsticks", "spoon", "fork"],
+      "answer": 0,
+      "zh": "筷子"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["bowl", "knife", "vegetable"],
+      "answer": 1,
+      "audio": "knife"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：汤",
+      "options": ["soup", "beef", "bowl"],
+      "answer": 0,
+      "zh": "汤"
+    }
+  ]
+}

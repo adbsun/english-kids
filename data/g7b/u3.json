@@ -1,0 +1,45 @@
+{
+  "book": "g7b",
+  "unit": "u3",
+  "title": "Unit 3 How do you get to school?",
+  "subtitle": "交通方式 · 距离问询 · 上学路线",
+  "words": [
+    { "en": "train", "zh": "火车", "ph": "/treɪn/", "phonics": "t-r-ai-n", "ex": "I take the train to school.", "exzh": "我乘火车去上学。" },
+    { "en": "bus", "zh": "公共汽车", "ph": "/bʌs/", "phonics": "b-u-s", "ex": "He goes by bus.", "exzh": "他乘公共汽车去。" },
+    { "en": "subway", "zh": "地铁", "ph": "/ˈsʌbweɪ/", "phonics": "su-b-way", "ex": "She takes the subway.", "exzh": "她乘地铁。" },
+    { "en": "bike", "zh": "自行车", "ph": "/baɪk/", "phonics": "b-i-ke", "ex": "I ride my bike to school.", "exzh": "我骑自行车上学。" },
+    { "en": "walk", "zh": "步行", "ph": "/wɔːk/", "phonics": "w-a-l-k", "ex": "We walk to the park.", "exzh": "我们步行去公园。" },
+    { "en": "stop", "zh": "车站；停止", "ph": "/stɒp/", "phonics": "s-t-o-p", "ex": "Wait at the bus stop.", "exzh": "在公交车站等。" },
+    { "en": "river", "zh": "河；江", "ph": "/ˈrɪvə(r)/", "phonics": "ri-ver", "ex": "The river is long.", "exzh": "这条河很长。" },
+    { "en": "village", "zh": "村庄；村落", "ph": "/ˈvɪlɪdʒ/", "phonics": "vi-lla-ge", "ex": "He lives in a village.", "exzh": "他住在一个村庄里。" },
+    { "en": "bridge", "zh": "桥", "ph": "/brɪdʒ/", "phonics": "b-ri-d-ge", "ex": "There is a bridge over the river.", "exzh": "河上有一座桥。" },
+    { "en": "far", "zh": "远的", "ph": "/fɑː(r)/", "phonics": "f-a-r", "ex": "The school is far from home.", "exzh": "学校离家很远。" },
+    { "en": "ride", "zh": "骑；乘", "ph": "/raɪd/", "phonics": "r-i-de", "ex": "Can you ride a bike?", "exzh": "你会骑自行车吗？" },
+    { "en": "car", "zh": "小汽车", "ph": "/kɑː(r)/", "phonics": "c-a-r", "ex": "My father drives a car.", "exzh": "我父亲开小汽车。" },
+    { "en": "drive", "zh": "驾驶；开车", "ph": "/draɪv/", "phonics": "dr-i-ve", "ex": "She drives to work.", "exzh": "她开车去上班。" },
+    { "en": "sixty", "zh": "六十", "ph": "/ˈsɪksti/", "phonics": "si-x-ty", "ex": "It is sixty kilometers.", "exzh": "它是六十公里。" },
+    { "en": "kilometer", "zh": "千米；公里", "ph": "/kɪˈlɒmɪtə(r)/", "phonics": "ki-lo-me-ter", "ex": "The village is 5 kilometers away.", "exzh": "村庄在五公里外。" }
+  ],
+  "dialogue": [
+    { "en": "How do you get to school?", "zh": "你怎么去上学？" },
+    { "en": "I ride my bike.", "zh": "我骑自行车。" },
+    { "en": "How does she get to school?", "zh": "她怎么去上学？" },
+    { "en": "She takes the subway.", "zh": "她乘地铁。" },
+    { "en": "How far is it from your home to school?", "zh": "从你家到学校有多远？" },
+    { "en": "It's about two kilometers.", "zh": "大约两公里。" },
+    { "en": "Do you walk to school?", "zh": "你步行去上学吗？" }
+  ],
+  "grammar": [
+    { "point": "出行方式问句", "desc": "用 How do you get to...? 询问出行方式。", "ex": "How do you get to school? By bus." },
+    { "point": "take / by 表交通", "desc": "take the bus / by bus 都表示乘公交。", "ex": "He takes the train. / He goes by train." },
+    { "point": "how far 问距离", "desc": "用 How far is it...? 询问距离，用 It's + 距离 回答。", "ex": "How far is the river? It's 3 kilometers." },
+    { "point": "第三人称 does", "desc": "第三人称单数用 How does he get...? 提问。", "ex": "How does your brother get to school?" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "How do you get to school?", "question": "听到的是？", "options": ["你怎么去上学？", "你怎么回家？", "你怎么去公园？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "She takes the subway.", "question": "听到的是？", "options": ["她乘地铁。", "她乘公交。", "她骑车。"], "answer": 0 },
+    { "type": "choose_word", "zh": "地铁", "question": "“地铁”的英文是？", "options": ["subway", "straight", "sunday"], "answer": 0 },
+    { "type": "choose_word", "zh": "桥", "question": "“桥”的英文是？", "options": ["bridge", "fridge", "brig"], "answer": 0 },
+    { "type": "choose_word", "zh": "远的", "question": "“远的”的英文是？", "options": ["far", "for", "fan"], "answer": 0 }
+  ]
+}

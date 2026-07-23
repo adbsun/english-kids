@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1" />
+<title>发音诊断 · 英语乐园</title>
+<style>
+  body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;max-width:760px;margin:0 auto;padding:20px;background:#f5f7fb;color:#222}
+  h1{font-size:22px}
+  .box{border:1px solid #e2e8f0;border-radius:12px;padding:14px 16px;margin:12px 0;background:#fff}
+  .ok{color:#15803d}.bad{color:#b91c1c}.muted{color:#64748b;font-size:13px}
+  button{font-size:16px;padding:12px 18px;border:0;border-radius:10px;background:#3b82f6;color:#fff;margin:6px 6px 0 0;cursor:pointer}
+  button.alt{background:#0ea5e9}
+  pre{white-space:pre-wrap;word-break:break-all;background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;font-size:12px;max-height:240px;overflow:auto}
+  .log{font-size:13px;line-height:1.7}
+  .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:12px;background:#e2e8f0}
+  .tip{background:#fff7ed;border:1px solid #fed7aa;color:#9a3412}
+  ol{margin:6px 0;padding-left:20px}
+  code{background:#f1f5f9;padding:1px 6px;border-radius:4px}
+</style>
+</head>
+<body>
+<h1>🔊 发音诊断页</h1>
+<div class="muted">本页复用网站的发音逻辑。点击测试后看下方结果，并把文字/截图发我即可定位。</div>
+
+<div class="box">
+  <div>① 基础支持：<span id="s-support" class="badge">检测中…</span></div>
+  <div>② Service Worker 控制：<span id="s-sw" class="badge">检测中…</span></div>
+  <div>③ 可用语音数：<span id="s-voices" class="badge">检测中…</span></div>
+  <div>④ 将用于【英文】朗读的语音：<span id="s-envoice" class="badge">检测中…</span></div>
+</div>
+
+<div class="box tip" id="en-tip" style="display:none">
+  <b>⚠️ 未检测到英文(en-US)语音</b>——这正是“中文有声、英文无声”的原因。两种解决办法：
+  <ol>
+    <li><b>根治（标准美音）</b>：Windows 设置 → 时间和语言 → 语言 → 点 “English (United States)” → 选项 → 语音 → 下载；装好后重启浏览器，英文即可标准发音。</li>
+    <li><b>临时（带口音但出声）</b>：本网站已自动用系统默认语音朗读英文，至少能出声。安卓平板一般自带英文语音，不受影响。</li>
+  </ol>
+</div>
+
+<div class="box">
+  <div>⑤ 点击测试发声（留意是否出声 + 看下方日志）：</div>
+  <button id="t-hello">▶ 朗读 Hello（英文）</button>
+  <button id="t-cat" class="alt">▶ 朗读 cat（英文）</button>
+  <button id="t-zh">▶ 朗读 你好（中文）</button>
+  <div id="t-result" class="log" style="margin-top:8px"></div>
+</div>
+
+<div class="box">
+  <div>⑥ 可用语音列表（部分）：</div>
+  <pre id="voice-list">（加载中…）</pre>
+</div>
+
+<div class="box">
+  <div>⑦ 实时事件日志：</div>
+  <pre id="log"></pre>
+</div>
+
+<script src="js/tts.js"></script>
+<script>
+  const $ = (id) => document.getElementById(id);
+  const log = (m) => { const el = $('log'); el.textContent += m + '\n'; el.scrollTop = el.scrollHeight; };
+  window.addEventListener('error', (e) => log('⚠️ 页面错误: ' + (e.message || e)));
+
+  const synth = window.speechSynthesis;
+  const hasTTS = !!synth && typeof TTS !== 'undefined';
+  $('s-support').textContent = hasTTS ? '✅ 支持 speechSynthesis' : '❌ 不支持或脚本未加载';
+  $('s-support').className = 'badge ' + (hasTTS ? 'ok' : 'bad');
+
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.getRegistration().then((r) => {
+      $('s-sw').textContent = r ? ('已控制，状态=' + (r.active ? r.active.state : '?')) : '未被 SW 控制（直连服务器，最新代码）';
+    });
+  } else { $('s-sw').textContent = '此浏览器无 SW'; }
+
+  function refreshVoiceInfo() {
+    const vs = synth ? synth.getVoices() : [];
+    $('s-voices').textContent = vs.length + ' 个';
+    if (hasTTS) {
+      const en = TTS.hasEnglishVoice();
+      const name = TTS.voiceName() || '（无）';
+      $('s-envoice').textContent = en ? ('✅ ' + name + ' (en-US)') : ('❌ 无英文语音，兜底用：' + name);
+      $('s-envoice').className = 'badge ' + (en ? 'ok' : 'bad');
+      $('en-tip').style.display = en ? 'none' : 'block';
+    }
+    $('voice-list').textContent = vs.length
+      ? vs.slice(0, 40).map((v, i) => `${i + 1}. ${v.name}  [${v.lang}]  default=${v.default}`).join('\n')
+      : '（无，可能需先点击页面或等待加载）';
+  }
+  if (synth) {
+    refreshVoiceInfo();
+    if (typeof synth.onvoiceschanged !== 'undefined') synth.onvoiceschanged = refreshVoiceInfo;
+    else if (synth.addEventListener) synth.addEventListener('voiceschanged', refreshVoiceInfo);
+  }
+
+  function testSpeak(text, lang) {
+    if (!hasTTS) { $('t-result').textContent = '❌ 浏览器不支持发音或脚本未加载'; return; }
+    try { if (synth.paused) synth.resume(); } catch (e) {}
+    // 复用网站同一套逻辑（含英文语音缺失兜底 + interrupted 忽略）
+    TTS.speak(text, lang === 'zh-CN' ? { rate: 0.9 } : { rate: 0.9 });
+    const v = TTS.voiceName();
+    log('🔘 请求朗读: ' + text + '  → 使用语音: ' + (v || '默认'));
+  }
+  $('t-hello').onclick = () => testSpeak('Hello');
+  $('t-cat').onclick = () => testSpeak('cat');
+  $('t-zh').onclick = () => testSpeak('你好', 'zh-CN');
+
+  // 监听 TTS 真实结果（TTS 内部 onstart/onend 不直接暴露，这里用 speechSynthesis 事件补记）
+  if (synth) {
+    synth.addEventListener('start', () => log('✅ 引擎开始出声（若听不到=设备/音量问题）'));
+  }
+
+  log('诊断页已加载。请点击上方按钮测试，并查看本页与控制台。');
+</script>
+</body>
+</html>

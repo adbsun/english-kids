@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "su3",
+  "title": "Starter Unit 3 What color is it?",
+  "subtitle": "字母 Ss-Zz · 颜色 · 物品描述",
+  "words": [
+    { "en": "red", "zh": "红色（的）", "ph": "/red/", "phonics": "r-e-d", "ex": "The cup is red.", "exzh": "这个杯子是红色的。" },
+    { "en": "yellow", "zh": "黄色（的）", "ph": "/ˈjeləʊ/", "phonics": "y-e-l-low", "ex": "I like yellow bananas.", "exzh": "我喜欢黄色的香蕉。" },
+    { "en": "green", "zh": "绿色（的）", "ph": "/ɡriːn/", "phonics": "g-r-ee-n", "ex": "The tree is green.", "exzh": "这棵树是绿色的。" },
+    { "en": "blue", "zh": "蓝色（的）", "ph": "/bluː/", "phonics": "b-l-ue", "ex": "Her skirt is blue.", "exzh": "她的裙子是蓝色的。" },
+    { "en": "black", "zh": "黑色（的）", "ph": "/blæk/", "phonics": "b-l-a-ck", "ex": "My cat is black.", "exzh": "我的猫是黑色的。" },
+    { "en": "white", "zh": "白色（的）", "ph": "/waɪt/", "phonics": "wh-i-te", "ex": "This is a white dog.", "exzh": "这是一只白色的狗。" },
+    { "en": "color", "zh": "颜色", "ph": "/ˈkʌlə(r)/", "phonics": "c-o-lor", "ex": "What color is it?", "exzh": "它是什么颜色？" },
+    { "en": "purple", "zh": "紫色（的）", "ph": "/ˈpɜːpl/", "phonics": "p-ur-ple", "ex": "I have a purple pen.", "exzh": "我有一支紫色的钢笔。" },
+    { "en": "brown", "zh": "棕色（的）", "ph": "/braʊn/", "phonics": "b-r-own", "ex": "The chair is brown.", "exzh": "这把椅子是棕色的。" },
+    { "en": "pink", "zh": "粉色（的）", "ph": "/pɪŋk/", "phonics": "p-i-n-k", "ex": "Her bag is pink.", "exzh": "她的包是粉色的。" },
+    { "en": "now", "zh": "现在", "ph": "/naʊ/", "phonics": "n-ow", "ex": "What color is it now?", "exzh": "现在它是什么颜色？" },
+    { "en": "see", "zh": "看见", "ph": "/siː/", "phonics": "s-ee", "ex": "I see a red cup.", "exzh": "我看见一个红色的杯子。" },
+    { "en": "can", "zh": "能；会", "ph": "/kæn/", "phonics": "c-a-n", "ex": "Can you see it?", "exzh": "你能看见它吗？" },
+    { "en": "say", "zh": "说；讲", "ph": "/seɪ/", "phonics": "s-a-y", "ex": "Please say it in English.", "exzh": "请用英语说它。" },
+    { "en": "the", "zh": "这（那）个；这（那）些", "ph": "/ðə/", "phonics": "th-e", "ex": "The ruler is yellow.", "exzh": "这把尺子是黄色的。" }
+  ],
+  "dialogue": [
+    { "en": "What's this?", "zh": "这是什么？" },
+    { "en": "It's a cup.", "zh": "它是一个杯子。" },
+    { "en": "What color is it?", "zh": "它是什么颜色？" },
+    { "en": "It's red.", "zh": "它是红色的。" },
+    { "en": "What's that?", "zh": "那是什么？" },
+    { "en": "It's a ruler.", "zh": "它是一把尺子。" },
+    { "en": "What color is the ruler?", "zh": "这把尺子是什么颜色？" }
+  ],
+  "grammar": [
+    { "point": "颜色问答", "desc": "用 What color is it? 询问物品颜色，用 It's + 颜色 回答。", "ex": "What color is it? It's blue." },
+    { "point": "冠词 the", "desc": "the 用来指双方都知道的特定物品。", "ex": "The book is green." },
+    { "point": "字母 Ss-Zz", "desc": "本单元学习字母 Ss 到 Zz 的大小写与书写。", "ex": "S, T, U, V, W, X, Y, Z" },
+    { "point": "can 表能力", "desc": "用 Can you ...? 询问能否做某事。", "ex": "Can you spell 'red'?" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "What color is it?", "question": "听到的是？", "options": ["它是什么颜色？", "它是什么物品？", "它在哪里？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "It is red.", "question": "听到的是？", "options": ["它是绿色的。", "它是红色的。", "它是蓝色的。"], "answer": 1 },
+    { "type": "choose_word", "zh": "颜色", "question": "“颜色”的英文是？", "options": ["color", "call", "cool"], "answer": 0 },
+    { "type": "choose_word", "zh": "紫色（的）", "question": "“紫色”的英文是？", "options": ["purple", "people", "place"], "answer": 0 },
+    { "type": "choose_word", "zh": "能；会", "question": "“能；会”的英文是？", "options": ["can", "cap", "cat"], "answer": 0 }
+  ]
+}

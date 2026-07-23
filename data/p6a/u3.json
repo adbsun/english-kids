@@ -1,0 +1,209 @@
+{
+  "book": "p6a",
+  "unit": "u3",
+  "title": "Unit 3 My weekend plan",
+  "subtitle": "计划 · 时间 · 活动",
+  "words": [
+    {
+      "en": "visit",
+      "zh": "拜访",
+      "ph": "/ˈvɪzɪt/",
+      "phonics": "vi-sit",
+      "ex": "I visit my grandma.",
+      "exzh": "我去看望奶奶。"
+    },
+    {
+      "en": "film",
+      "zh": "电影",
+      "ph": "/fɪlm/",
+      "phonics": "f-i-l-m",
+      "ex": "Let's see a film.",
+      "exzh": "我们去看电影吧。"
+    },
+    {
+      "en": "trip",
+      "zh": "旅行",
+      "ph": "/trɪp/",
+      "phonics": "t-r-i-p",
+      "ex": "Have a good trip!",
+      "exzh": "旅途愉快！"
+    },
+    {
+      "en": "supermarket",
+      "zh": "超市",
+      "ph": "/ˈsuːpəmɑːkɪt/",
+      "phonics": "su-per-mar-ket",
+      "ex": "Go to the supermarket.",
+      "exzh": "去超市。"
+    },
+    {
+      "en": "evening",
+      "zh": "晚上",
+      "ph": "/ˈiːvnɪŋ/",
+      "phonics": "e-ve-ning",
+      "ex": "See you this evening.",
+      "exzh": "今晚见。"
+    },
+    {
+      "en": "tonight",
+      "zh": "今晚",
+      "ph": "/təˈnaɪt/",
+      "phonics": "to-night",
+      "ex": "I am busy tonight.",
+      "exzh": "我今晚很忙。"
+    },
+    {
+      "en": "tomorrow",
+      "zh": "明天",
+      "ph": "/təˈmɒrəʊ/",
+      "phonics": "to-mor-row",
+      "ex": "See you tomorrow.",
+      "exzh": "明天见。"
+    },
+    {
+      "en": "dictionary",
+      "zh": "字典",
+      "ph": "/ˈdɪkʃənri/",
+      "phonics": "dic-tio-na-ry",
+      "ex": "I have a dictionary.",
+      "exzh": "我有一本字典。"
+    },
+    {
+      "en": "comic",
+      "zh": "漫画",
+      "ph": "/ˈkɒmɪk/",
+      "phonics": "co-mic",
+      "ex": "I read a comic.",
+      "exzh": "我读漫画。"
+    },
+    {
+      "en": "word",
+      "zh": "单词",
+      "ph": "/wɜːd/",
+      "phonics": "w-o-r-d",
+      "ex": "A new word.",
+      "exzh": "一个新单词。"
+    },
+    {
+      "en": "postcard",
+      "zh": "明信片",
+      "ph": "/ˈpəʊstkɑːd/",
+      "phonics": "post-card",
+      "ex": "I send a postcard.",
+      "exzh": "我寄一张明信片。"
+    },
+    {
+      "en": "lesson",
+      "zh": "课",
+      "ph": "/ˈlesn/",
+      "phonics": "le-sson",
+      "ex": "We have a lesson.",
+      "exzh": "我们有一节课。"
+    },
+    {
+      "en": "space",
+      "zh": "太空",
+      "ph": "/speɪs/",
+      "phonics": "s-pa-ce",
+      "ex": "I like space.",
+      "exzh": "我喜欢太空。"
+    },
+    {
+      "en": "travel",
+      "zh": "旅行",
+      "ph": "/ˈtrævl/",
+      "phonics": "tra-vel",
+      "ex": "I love to travel.",
+      "exzh": "我爱旅行。"
+    },
+    {
+      "en": "half",
+      "zh": "一半",
+      "ph": "/hɑːf/",
+      "phonics": "h-a-l-f",
+      "ex": "Half past two.",
+      "exzh": "两点半。"
+    },
+    {
+      "en": "price",
+      "zh": "价格",
+      "ph": "/praɪs/",
+      "phonics": "p-r-i-ce",
+      "ex": "What is the price?",
+      "exzh": "价格是多少？"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What are you going to do tomorrow?",
+      "zh": "你明天打算做什么？"
+    },
+    {
+      "en": "I am going to see a film.",
+      "zh": "我打算去看电影。"
+    },
+    {
+      "en": "Are you free this evening?",
+      "zh": "你今晚有空吗？"
+    },
+    {
+      "en": "Yes, let's visit my grandma.",
+      "zh": "有，我们去看望奶奶吧。"
+    },
+    {
+      "en": "I am going to the supermarket tonight.",
+      "zh": "我今晚打算去超市。"
+    },
+    {
+      "en": "Can I go, too? We are going to take a trip. What is the price?",
+      "zh": "我也能去吗？我们打算去旅行。价格是多少？"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "be going to 表将来计划",
+      "desc": "用 be going to + 动词原形 表示打算、计划要做的事，常与 tomorrow / tonight / this evening 等时间词连用。",
+      "ex": "I am going to visit my friend tomorrow."
+    },
+    {
+      "point": "时间词 tonight / evening / tomorrow",
+      "desc": "表示将来时间的词：tonight（今晚）、this evening（今晚）、tomorrow（明天）。",
+      "ex": "We are going to see a film tonight."
+    },
+    {
+      "point": "What are you going to do? 询问计划",
+      "desc": "用来询问对方的打算，回答用 I am going to + 动词原形。",
+      "ex": "— What are you going to do? — I am going to read a comic."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的时间。",
+      "options": ["tomorrow", "tonight", "evening"],
+      "answer": 0,
+      "audio": "tomorrow"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“电影”对应的单词。",
+      "options": ["film", "trip", "word"],
+      "answer": 0,
+      "zh": "电影"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["supermarket", "dictionary", "postcard"],
+      "answer": 0,
+      "audio": "supermarket"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“旅行”对应的单词。",
+      "options": ["travel", "space", "lesson"],
+      "answer": 0,
+      "zh": "旅行"
+    }
+  ]
+}

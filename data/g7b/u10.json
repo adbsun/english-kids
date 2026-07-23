@@ -1,0 +1,237 @@
+{
+  "book": "g7b",
+  "unit": "u10",
+  "title": "Unit 10 I’d like some noodles.",
+  "subtitle": "食物点餐 · would like 表达 · 份量大小",
+  "words": [
+    {
+      "en": "noodle",
+      "zh": "面条",
+      "ph": "/ˈnuːdl/",
+      "phonics": "n-oo-dle",
+      "ex": "I'd like some noodles.",
+      "exzh": "我想要一些面条。"
+    },
+    {
+      "en": "beef",
+      "zh": "牛肉",
+      "ph": "/biːf/",
+      "phonics": "b-ee-f",
+      "ex": "Beef noodles are tasty.",
+      "exzh": "牛肉面很好吃。"
+    },
+    {
+      "en": "mutton",
+      "zh": "羊肉",
+      "ph": "/ˈmʌtn/",
+      "phonics": "mu-tton",
+      "ex": "I don't eat mutton.",
+      "exzh": "我不吃羊肉。"
+    },
+    {
+      "en": "cabbage",
+      "zh": "卷心菜；洋白菜",
+      "ph": "/ˈkæbɪdʒ/",
+      "phonics": "ca-bba-ge",
+      "ex": "We have cabbage soup.",
+      "exzh": "我们有卷心菜汤。"
+    },
+    {
+      "en": "potato",
+      "zh": "土豆；马铃薯",
+      "ph": "/pəˈteɪtəʊ/",
+      "phonics": "po-ta-to",
+      "ex": "I want a potato salad.",
+      "exzh": "我想要土豆沙拉。"
+    },
+    {
+      "en": "dumpling",
+      "zh": "饺子",
+      "ph": "/ˈdʌmplɪŋ/",
+      "phonics": "du-mp-ling",
+      "ex": "Dumplings are my favorite.",
+      "exzh": "饺子是我的最爱。"
+    },
+    {
+      "en": "porridge",
+      "zh": "粥；面糊",
+      "ph": "/ˈpɒrɪdʒ/",
+      "phonics": "po-rr-i-dge",
+      "ex": "I eat porridge for breakfast.",
+      "exzh": "我早餐喝粥。"
+    },
+    {
+      "en": "onion",
+      "zh": "洋葱",
+      "ph": "/ˈʌnjən/",
+      "phonics": "o-ni-on",
+      "ex": "The soup has onion.",
+      "exzh": "汤里有洋葱。"
+    },
+    {
+      "en": "fish",
+      "zh": "鱼；鱼肉",
+      "ph": "/fɪʃ/",
+      "phonics": "f-i-sh",
+      "ex": "I'd like some fish.",
+      "exzh": "我想要一些鱼。"
+    },
+    {
+      "en": "pancake",
+      "zh": "薄煎饼",
+      "ph": "/ˈpænkeɪk/",
+      "phonics": "pa-n-ca-ke",
+      "ex": "A pancake is sweet.",
+      "exzh": "薄煎饼是甜的。"
+    },
+    {
+      "en": "bowl",
+      "zh": "碗",
+      "ph": "/bəʊl/",
+      "phonics": "b-ow-l",
+      "ex": "A large bowl, please.",
+      "exzh": "请来一个大碗。"
+    },
+    {
+      "en": "size",
+      "zh": "大小；尺码",
+      "ph": "/saɪz/",
+      "phonics": "s-i-ze",
+      "ex": "What size do you want?",
+      "exzh": "你要什么尺寸的？"
+    },
+    {
+      "en": "order",
+      "zh": "点菜；命令",
+      "ph": "/ˈɔːdə(r)/",
+      "phonics": "or-der",
+      "ex": "May I take your order?",
+      "exzh": "我可以点餐了吗？"
+    },
+    {
+      "en": "large",
+      "zh": "大的；大号的",
+      "ph": "/lɑːdʒ/",
+      "phonics": "l-ar-ge",
+      "ex": "We want a large bowl.",
+      "exzh": "我们要一个大碗。"
+    },
+    {
+      "en": "meat",
+      "zh": "肉",
+      "ph": "/miːt/",
+      "phonics": "m-ee-t",
+      "ex": "I like meat dumplings.",
+      "exzh": "我喜欢肉馅饺子。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "May I take your order?",
+      "zh": "我可以点餐了吗？"
+    },
+    {
+      "en": "I'd like some noodles, please.",
+      "zh": "我想要一些面条，谢谢。"
+    },
+    {
+      "en": "What kind of noodles do you want?",
+      "zh": "你想要哪种面？"
+    },
+    {
+      "en": "Beef and potato noodles.",
+      "zh": "牛肉土豆面。"
+    },
+    {
+      "en": "What size bowl would you like?",
+      "zh": "你想要多大碗的？"
+    },
+    {
+      "en": "A large bowl, please.",
+      "zh": "请来一个大碗。"
+    },
+    {
+      "en": "OK. Here you are.",
+      "zh": "好的。给你。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "would like 表达",
+      "desc": "用 I'd like... / Would you like...? 表达意愿或礼貌请求。",
+      "ex": "I'd like a small bowl of soup."
+    },
+    {
+      "point": "what kind of",
+      "desc": "用 What kind of...? 询问种类，如面条口味。",
+      "ex": "What kind of noodles do you want?"
+    },
+    {
+      "point": "what size",
+      "desc": "用 What size...? 询问尺寸/份量。",
+      "ex": "What size bowl would you like?"
+    },
+    {
+      "point": "可数不可数",
+      "desc": "noodle、dumpling 可数（常用复数），beef、mutton、porridge 不可数。",
+      "ex": "We have beef and cabbage dumplings."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I would like some noodles.",
+      "question": "听到的是？",
+      "options": [
+        "我想要一些面条。",
+        "我想要一些牛肉。",
+        "我想要一些饺子。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "A large bowl, please.",
+      "question": "听到的是？",
+      "options": [
+        "请来一个小碗。",
+        "请来一个大碗。",
+        "请来一个中碗。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "饺子",
+      "question": "“饺子”的英文是？",
+      "options": [
+        "dumpling",
+        "dump",
+        "during"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "洋葱",
+      "question": "“洋葱”的英文是？",
+      "options": [
+        "onion",
+        "option",
+        "ocean"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "羊肉",
+      "question": "“羊肉”的英文是？",
+      "options": [
+        "mutton",
+        "melon",
+        "button"
+      ],
+      "answer": 0
+    }
+  ]
+}

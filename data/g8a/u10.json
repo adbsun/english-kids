@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u10",
+  "title": "Unit 10 If you go to the party, you’ll have a great time!",
+  "subtitle": "条件句 · 建议",
+  "words": [
+    {
+      "en": "meeting",
+      "zh": "会议",
+      "ph": "/ˈmiːtɪŋ/",
+      "phonics": "mee-t-ing",
+      "ex": "We will have a class meeting.",
+      "exzh": "我们将开班会。"
+    },
+    {
+      "en": "video",
+      "zh": "视频",
+      "ph": "/ˈvɪdioʊ/",
+      "phonics": "vi-de-o",
+      "ex": "Let's watch a video.",
+      "exzh": "我们看个视频吧。"
+    },
+    {
+      "en": "organize",
+      "zh": "组织",
+      "ph": "/ˈɔːrɡənaɪz/",
+      "phonics": "or-ga-nize",
+      "ex": "Who will organize the party?",
+      "exzh": "谁来组织派对？"
+    },
+    {
+      "en": "chocolate",
+      "zh": "巧克力",
+      "ph": "/ˈtʃɑːklət/",
+      "phonics": "cho-co-late",
+      "ex": "Don't eat too much chocolate.",
+      "exzh": "别吃太多巧克力。"
+    },
+    {
+      "en": "upset",
+      "zh": "心烦的",
+      "ph": "/ʌpˈset/",
+      "phonics": "up-set",
+      "ex": "She is upset about the test.",
+      "exzh": "她为考试感到心烦。"
+    },
+    {
+      "en": "taxi",
+      "zh": "出租车",
+      "ph": "/ˈtæksi/",
+      "phonics": "ta-xi",
+      "ex": "Let's take a taxi.",
+      "exzh": "我们打车吧。"
+    },
+    {
+      "en": "advice",
+      "zh": "建议",
+      "ph": "/ədˈvaɪs/",
+      "phonics": "ad-vice",
+      "ex": "Can you give me some advice?",
+      "exzh": "你能给我一些建议吗？"
+    },
+    {
+      "en": "travel",
+      "zh": "旅行",
+      "ph": "/ˈtrævl/",
+      "phonics": "tra-vel",
+      "ex": "I want to travel to Beijing.",
+      "exzh": "我想去北京旅行。"
+    },
+    {
+      "en": "agent",
+      "zh": "代理人",
+      "ph": "/ˈeɪdʒənt/",
+      "phonics": "a-gent",
+      "ex": "He is a travel agent.",
+      "exzh": "他是一名旅行代理人。"
+    },
+    {
+      "en": "expert",
+      "zh": "专家",
+      "ph": "/ˈekspɜːrt/",
+      "phonics": "ex-pert",
+      "ex": "He is an expert on robots.",
+      "exzh": "他是机器人专家。"
+    },
+    {
+      "en": "teenager",
+      "zh": "青少年",
+      "ph": "/ˈtiːneɪdʒər/",
+      "phonics": "tee-nager",
+      "ex": "As a teenager, I love parties.",
+      "exzh": "作为一名青少年，我热爱派对。"
+    },
+    {
+      "en": "normal",
+      "zh": "正常的",
+      "ph": "/ˈnɔːrml/",
+      "phonics": "nor-mal",
+      "ex": "It is normal to worry.",
+      "exzh": "担心是正常的。"
+    },
+    {
+      "en": "unless",
+      "zh": "除非",
+      "ph": "/ənˈles/",
+      "phonics": "un-less",
+      "ex": "You can't go unless you finish homework.",
+      "exzh": "除非你完成作业，否则不能去。"
+    },
+    {
+      "en": "careless",
+      "zh": "粗心的",
+      "ph": "/ˈkerləs/",
+      "phonics": "care-less",
+      "ex": "He is careless with his work.",
+      "exzh": "他做事粗心。"
+    },
+    {
+      "en": "wallet",
+      "zh": "钱包",
+      "ph": "/ˈwɑːlɪt/",
+      "phonics": "wa-llet",
+      "ex": "I left my wallet at home.",
+      "exzh": "我把钱包落在家里了。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "If you go to the party, you'll have a great time!",
+      "zh": "如果你去派对，你会玩得很开心！"
+    },
+    {
+      "en": "What will happen if I don't go?",
+      "zh": "如果我不去会怎样？"
+    },
+    {
+      "en": "If you don't go, you'll be sorry.",
+      "zh": "如果你不去，你会后悔的。"
+    },
+    {
+      "en": "Can you give me some advice?",
+      "zh": "你能给我些建议吗？"
+    },
+    {
+      "en": "If I were you, I'd take a taxi.",
+      "zh": "如果我是你，我会打车。"
+    },
+    {
+      "en": "OK, I'll organize the meeting.",
+      "zh": "好，我来组织这次会议。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "if 引导的条件句",
+      "desc": "if 条件句用一般现在时表将来，主句用 will + 动词原形（主将从现）。",
+      "ex": "If you go, you'll have fun."
+    },
+    {
+      "point": "主将从现",
+      "desc": "if 从句用一般现在时，主句用一般将来时。",
+      "ex": "If it rains, we will stay home."
+    },
+    {
+      "point": "unless 表“除非”",
+      "desc": "unless = if...not，引导否定条件。",
+      "ex": "You can't go unless you finish homework."
+    },
+    {
+      "point": "advice 的用法",
+      "desc": "advice 是不可数名词，用 some advice；提建议用 give advice / advise sb. to do。",
+      "ex": "Can you give me some advice?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "If you go to the party, you'll have a great time!",
+      "question": "听到的是？",
+      "options": [
+        "如果你去派对，你会玩得很开心！",
+        "如果你不去，你会后悔的。",
+        "如果我是你，我会打车。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "组织",
+      "question": "“组织”的英文是？",
+      "options": [
+        "organize",
+        "meeting",
+        "taxi"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "建议",
+      "question": "“建议”的英文是？",
+      "options": [
+        "advice",
+        "chocolate",
+        "video"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "You can't go unless you finish your homework.",
+      "question": "听到的是？",
+      "options": [
+        "除非你完成作业，否则不能去。",
+        "你一定能去参加派对。",
+        "你需要打个车。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "专家",
+      "question": "“专家”的英文是？",
+      "options": [
+        "expert",
+        "agent",
+        "travel"
+      ],
+      "answer": 0
+    }
+  ]
+}

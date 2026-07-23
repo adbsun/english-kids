@@ -1,0 +1,38 @@
+{
+  "book": "p3a",
+  "unit": "u1",
+  "title": "Unit 1 Hello!",
+  "subtitle": "打招呼 · 文具 · 自我介绍",
+  "words": [
+    { "en": "ruler", "zh": "尺子", "ph": "/ˈruːlər/", "phonics": "r-u-ler", "ex": "I have a ruler.", "exzh": "我有一把尺子。" },
+    { "en": "pencil", "zh": "铅笔", "ph": "/ˈpensl/", "phonics": "p-e-n-cil", "ex": "This is my pencil.", "exzh": "这是我的铅笔。" },
+    { "en": "eraser", "zh": "橡皮", "ph": "/ɪˈreɪzər/", "phonics": "e-ra-ser", "ex": "I lost my eraser.", "exzh": "我的橡皮丢了。" },
+    { "en": "crayon", "zh": "蜡笔", "ph": "/ˈkreɪən/", "phonics": "cr-a-yon", "ex": "Show me your crayon.", "exzh": "给我看看你的蜡笔。" },
+    { "en": "bag", "zh": "书包", "ph": "/bæɡ/", "phonics": "b-a-g", "ex": "My bag is blue.", "exzh": "我的书包是蓝色的。" },
+    { "en": "pen", "zh": "钢笔", "ph": "/pen/", "phonics": "p-e-n", "ex": "I can write with a pen.", "exzh": "我能用钢笔写字。" },
+    { "en": "pencil box", "zh": "铅笔盒", "ph": "/ˈpensl bɒks/", "phonics": "p-e-n-cil b-ox", "ex": "Open your pencil box.", "exzh": "打开你的铅笔盒。" },
+    { "en": "book", "zh": "书", "ph": "/bʊk/", "phonics": "b-oo-k", "ex": "I like this book.", "exzh": "我喜欢这本书。" },
+    { "en": "no", "zh": "不", "ph": "/noʊ/", "phonics": "n-o", "ex": "No, thank you.", "exzh": "不，谢谢。" },
+    { "en": "your", "zh": "你的", "ph": "/jɔːr/", "phonics": "y-our", "ex": "What is your name?", "exzh": "你叫什么名字？" }
+  ],
+  "dialogue": [
+    { "en": "Hello!", "zh": "你好！" },
+    { "en": "Hi!", "zh": "嗨！" },
+    { "en": "I'm Sarah.", "zh": "我是萨拉。" },
+    { "en": "What's your name?", "zh": "你叫什么名字？" },
+    { "en": "My name's John.", "zh": "我的名字是约翰。" },
+    { "en": "Goodbye!", "zh": "再见！" },
+    { "en": "Bye!", "zh": "拜拜！" }
+  ],
+  "grammar": [
+    { "point": "自我介绍", "desc": "用 I'm + 名字 介绍自己。", "ex": "I'm Mike." },
+    { "point": "询问名字", "desc": "用 What's your name? 问别人名字。", "ex": "What's your name?" },
+    { "point": "礼貌告别", "desc": "Goodbye 和 Bye 都可以表示再见。", "ex": "Goodbye! / Bye!" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Hello!", "question": "听到的是？", "options": ["你好！", "谢谢！", "再见！"], "answer": 0 },
+    { "type": "listen_choose", "audio": "I have a ruler.", "question": "听到的是？", "options": ["我有一把尺子。", "我有一支钢笔。", "我有一本书。"], "answer": 0 },
+    { "type": "choose_word", "zh": "橡皮", "question": "“橡皮”的英文是？", "options": ["eraser", "ruler", "pencil"], "answer": 0 },
+    { "type": "choose_word", "zh": "书包", "question": "“书包”的英文是？", "options": ["book", "bag", "pen"], "answer": 1 }
+  ]
+}

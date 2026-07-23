@@ -1,0 +1,189 @@
+{
+  "book": "p4b",
+  "unit": "u1",
+  "title": "Unit 1 My school",
+  "subtitle": "校园 · 楼层 · 场所",
+  "words": [
+    {
+      "en": "first floor",
+      "zh": "一楼",
+      "ph": "/ˌfɜːst ˈflɔː(r)/",
+      "phonics": "first floor",
+      "ex": "The library is on the first floor.",
+      "exzh": "图书馆在一楼。"
+    },
+    {
+      "en": "second floor",
+      "zh": "二楼",
+      "ph": "/ˌsekənd ˈflɔː(r)/",
+      "phonics": "se-cond floor",
+      "ex": "My class is on the second floor.",
+      "exzh": "我的班级在二楼。"
+    },
+    {
+      "en": "teachers’ office",
+      "zh": "教师办公室",
+      "ph": "/ˈtiːtʃəz ˈɒfɪs/",
+      "phonics": "tea-chers o-ffice",
+      "ex": "Go to the teachers’ office.",
+      "exzh": "去教师办公室。"
+    },
+    {
+      "en": "library",
+      "zh": "图书馆",
+      "ph": "/ˈlaɪbrəri/",
+      "phonics": "li-bra-ry",
+      "ex": "I read in the library.",
+      "exzh": "我在图书馆看书。"
+    },
+    {
+      "en": "playground",
+      "zh": "操场",
+      "ph": "/ˈpleɪɡraʊnd/",
+      "phonics": "play-ground",
+      "ex": "We play on the playground.",
+      "exzh": "我们在操场上玩。"
+    },
+    {
+      "en": "computer room",
+      "zh": "计算机教室",
+      "ph": "/kəmˈpjuːtə ruːm/",
+      "phonics": "com-pu-ter room",
+      "ex": "This is the computer room.",
+      "exzh": "这是计算机教室。"
+    },
+    {
+      "en": "art room",
+      "zh": "美术教室",
+      "ph": "/ɑːt ruːm/",
+      "phonics": "a-rt room",
+      "ex": "We draw in the art room.",
+      "exzh": "我们在美术教室画画。"
+    },
+    {
+      "en": "music room",
+      "zh": "音乐教室",
+      "ph": "/ˈmjuːzɪk ruːm/",
+      "phonics": "mu-sic room",
+      "ex": "Sing in the music room.",
+      "exzh": "在音乐教室唱歌。"
+    },
+    {
+      "en": "homework",
+      "zh": "作业",
+      "ph": "/ˈhəʊmwɜːk/",
+      "phonics": "home-work",
+      "ex": "I do my homework.",
+      "exzh": "我做家庭作业。"
+    },
+    {
+      "en": "class",
+      "zh": "班级",
+      "ph": "/klɑːs/",
+      "phonics": "c-l-a-s-s",
+      "ex": "I'm late for class.",
+      "exzh": "我上课迟到了。"
+    },
+    {
+      "en": "forty",
+      "zh": "四十",
+      "ph": "/ˈfɔːti/",
+      "phonics": "for-ty",
+      "ex": "There are forty students.",
+      "exzh": "有四十名学生。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Where's the teachers’ office?",
+      "zh": "教师办公室在哪里？"
+    },
+    {
+      "en": "It is on the second floor.",
+      "zh": "它在二楼。"
+    },
+    {
+      "en": "Is this the teachers’ office?",
+      "zh": "这是教师办公室吗？"
+    },
+    {
+      "en": "No, it isn’t. The teachers’ office is next to the library.",
+      "zh": "不，不是。教师办公室挨着图书馆。"
+    },
+    {
+      "en": "Hi, is this the library?",
+      "zh": "嗨，这是图书馆吗？"
+    },
+    {
+      "en": "Yes, it is.",
+      "zh": "是的，它是。"
+    },
+    {
+      "en": "Wow! Your school is cool!",
+      "zh": "哇！你们的学校真酷！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "楼层表达",
+      "desc": "用 on the + 序数词 + floor 表示楼层。",
+      "ex": "It is on the second floor."
+    },
+    {
+      "point": "询问位置",
+      "desc": "用 Where is ...? 询问场所位置。",
+      "ex": "Where is the library?"
+    },
+    {
+      "point": "一般疑问句",
+      "desc": "用 Is this ...? 提问，用 Yes/No 回答。",
+      "ex": "Is this the library?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "It is on the second floor.",
+      "question": "听到的是？",
+      "options": [
+        "它在二楼。",
+        "它在一楼。",
+        "它在图书馆旁边。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "图书馆",
+      "question": "“图书馆”的英文是？",
+      "options": [
+        "library",
+        "playground",
+        "class"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "作业",
+      "question": "“作业”的英文是？",
+      "options": [
+        "homework",
+        "music",
+        "class"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Your school is cool!",
+      "question": "听到的是？",
+      "options": [
+        "你们的学校真酷！",
+        "去教师办公室。",
+        "我们在操场玩。"
+      ],
+      "answer": 0
+    }
+  ]
+}

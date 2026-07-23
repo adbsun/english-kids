@@ -1,0 +1,237 @@
+{
+  "book": "g7b",
+  "unit": "u4",
+  "title": "Unit 4 Don’t eat in class.",
+  "subtitle": "校规校纪 · 祈使句 · 情态动词 must",
+  "words": [
+    {
+      "en": "rule",
+      "zh": "规则；规章",
+      "ph": "/ruːl/",
+      "phonics": "r-u-le",
+      "ex": "We must follow the school rules.",
+      "exzh": "我们必须遵守校规。"
+    },
+    {
+      "en": "arrive",
+      "zh": "到达",
+      "ph": "/əˈraɪv/",
+      "phonics": "a-rr-i-ve",
+      "ex": "Don't arrive late for class.",
+      "exzh": "上课不要迟到。"
+    },
+    {
+      "en": "hallway",
+      "zh": "走廊；过道",
+      "ph": "/ˈhɔːlweɪ/",
+      "phonics": "ha-ll-way",
+      "ex": "Don't run in the hallway.",
+      "exzh": "不要在走廊里跑。"
+    },
+    {
+      "en": "uniform",
+      "zh": "校服；制服",
+      "ph": "/ˈjuːnɪfɔːm/",
+      "phonics": "u-ni-form",
+      "ex": "We must wear the school uniform.",
+      "exzh": "我们必须穿校服。"
+    },
+    {
+      "en": "fight",
+      "zh": "打架；战斗",
+      "ph": "/faɪt/",
+      "phonics": "f-i-gh-t",
+      "ex": "Don't fight with others.",
+      "exzh": "不要和别人打架。"
+    },
+    {
+      "en": "quiet",
+      "zh": "安静的",
+      "ph": "/ˈkwaɪət/",
+      "phonics": "qu-i-et",
+      "ex": "Be quiet in the library.",
+      "exzh": "在图书馆要保持安静。"
+    },
+    {
+      "en": "listen",
+      "zh": "听；倾听",
+      "ph": "/ˈlɪsn/",
+      "phonics": "li-s-ten",
+      "ex": "Listen to the teacher.",
+      "exzh": "听老师讲。"
+    },
+    {
+      "en": "wear",
+      "zh": "穿；戴",
+      "ph": "/weə(r)/",
+      "phonics": "w-ear",
+      "ex": "You must wear a hat.",
+      "exzh": "你必须戴帽子。"
+    },
+    {
+      "en": "important",
+      "zh": "重要的",
+      "ph": "/ɪmˈpɔːtnt/",
+      "phonics": "im-por-tant",
+      "ex": "English is important.",
+      "exzh": "英语很重要。"
+    },
+    {
+      "en": "bring",
+      "zh": "带来；取来",
+      "ph": "/brɪŋ/",
+      "phonics": "b-r-i-ng",
+      "ex": "Don't bring food to school.",
+      "exzh": "不要把食物带到学校。"
+    },
+    {
+      "en": "late",
+      "zh": "迟到的",
+      "ph": "/leɪt/",
+      "phonics": "l-a-te",
+      "ex": "He is never late.",
+      "exzh": "他从不迟到。"
+    },
+    {
+      "en": "dinner",
+      "zh": "晚餐",
+      "ph": "/ˈdɪnə(r)/",
+      "phonics": "di-n-ner",
+      "ex": "We eat dinner at 7.",
+      "exzh": "我们七点吃晚餐。"
+    },
+    {
+      "en": "outside",
+      "zh": "在外面",
+      "ph": "/ˌaʊtˈsaɪd/",
+      "phonics": "out-si-de",
+      "ex": "Don't eat outside.",
+      "exzh": "不要在外面吃东西。"
+    },
+    {
+      "en": "sorry",
+      "zh": "抱歉的；难过的",
+      "ph": "/ˈsɒri/",
+      "phonics": "so-rr-y",
+      "ex": "I'm sorry I'm late.",
+      "exzh": "抱歉我迟到了。"
+    },
+    {
+      "en": "must",
+      "zh": "必须",
+      "ph": "/mʌst/",
+      "phonics": "m-u-st",
+      "ex": "You must be on time.",
+      "exzh": "你必须准时。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What are the school rules?",
+      "zh": "学校的规定是什么？"
+    },
+    {
+      "en": "Don't arrive late for class.",
+      "zh": "上课不要迟到。"
+    },
+    {
+      "en": "Can we wear hats in class?",
+      "zh": "我们能在课堂上戴帽子吗？"
+    },
+    {
+      "en": "No, we can't.",
+      "zh": "不，不能。"
+    },
+    {
+      "en": "Do we have to wear the school uniform?",
+      "zh": "我们必须穿校服吗？"
+    },
+    {
+      "en": "Yes, we must.",
+      "zh": "是的，必须。"
+    },
+    {
+      "en": "And be quiet in the library.",
+      "zh": "并且在图书馆要保持安静。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "否定祈使句",
+      "desc": "用 Don't + 动词原形 表示“不要做某事”。",
+      "ex": "Don't eat in class."
+    },
+    {
+      "point": "must 表必须",
+      "desc": "用 must / have to 表示“必须”，否定用 don't have to。",
+      "ex": "You must wear the uniform."
+    },
+    {
+      "point": "can 表许可",
+      "desc": "用 Can we...? 询问是否允许。",
+      "ex": "Can we listen to music? No, you can't."
+    },
+    {
+      "point": "祈使句肯定式",
+      "desc": "用动词原形开头表示请求或命令，如 Be quiet.",
+      "ex": "Be quiet, please."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Don't eat in class.",
+      "question": "听到的是？",
+      "options": [
+        "不要在课堂上吃东西。",
+        "不要在走廊里跑。",
+        "不要迟到。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "You must wear the uniform.",
+      "question": "听到的是？",
+      "options": [
+        "你必须准时。",
+        "你必须穿校服。",
+        "你必须安静。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "校服；制服",
+      "question": "“校服”的英文是？",
+      "options": [
+        "uniform",
+        "union",
+        "unicorn"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "重要的",
+      "question": "“重要的”的英文是？",
+      "options": [
+        "important",
+        "import",
+        "patient"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "安静的",
+      "question": "“安静的”的英文是？",
+      "options": [
+        "quiet",
+        "quite",
+        "quilt"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "book": "p5b",
+  "unit": "u5",
+  "title": "Unit 5 Whose dog is it?",
+  "subtitle": "物主代词 · 动作 · 描述",
+  "words": [
+    {
+      "en": "mine",
+      "zh": "我的",
+      "ph": "/maɪn/",
+      "phonics": "m-i-ne",
+      "ex": "This book is mine.",
+      "exzh": "这本书是我的。"
+    },
+    {
+      "en": "yours",
+      "zh": "你的",
+      "ph": "/jɔːz/",
+      "phonics": "y-ou-rs",
+      "ex": "Is this yours?",
+      "exzh": "这是你的吗？"
+    },
+    {
+      "en": "his",
+      "zh": "他的",
+      "ph": "/hɪz/",
+      "phonics": "h-i-s",
+      "ex": "The pen is his.",
+      "exzh": "这支笔是他的。"
+    },
+    {
+      "en": "hers",
+      "zh": "她的",
+      "ph": "/hɜːz/",
+      "phonics": "h-er-s",
+      "ex": "The bag is hers.",
+      "exzh": "这个包是她的。"
+    },
+    {
+      "en": "theirs",
+      "zh": "他们的",
+      "ph": "/ðeəz/",
+      "phonics": "th-ei-rs",
+      "ex": "The dogs are theirs.",
+      "exzh": "这些狗是他们的。"
+    },
+    {
+      "en": "ours",
+      "zh": "我们的",
+      "ph": "/ˈaʊəz/",
+      "phonics": "ou-rs",
+      "ex": "The car is ours.",
+      "exzh": "这辆车是我们的。"
+    },
+    {
+      "en": "climbing",
+      "zh": "爬",
+      "ph": "/ˈklaɪmɪŋ/",
+      "phonics": "cli-ming",
+      "ex": "The cat is climbing.",
+      "exzh": "猫在爬。"
+    },
+    {
+      "en": "eating",
+      "zh": "吃",
+      "ph": "/ˈiːtɪŋ/",
+      "phonics": "ea-ting",
+      "ex": "He is eating.",
+      "exzh": "他在吃东西。"
+    },
+    {
+      "en": "playing",
+      "zh": "玩",
+      "ph": "/ˈpleɪɪŋ/",
+      "phonics": "pla-ying",
+      "ex": "They are playing.",
+      "exzh": "他们在玩。"
+    },
+    {
+      "en": "jumping",
+      "zh": "跳",
+      "ph": "/ˈdʒʌmpɪŋ/",
+      "phonics": "ju-mping",
+      "ex": "The dog is jumping.",
+      "exzh": "狗在跳。"
+    },
+    {
+      "en": "drinking",
+      "zh": "喝",
+      "ph": "/ˈdrɪŋkɪŋ/",
+      "phonics": "dri-n-king",
+      "ex": "She is drinking.",
+      "exzh": "她在喝水。"
+    },
+    {
+      "en": "sleeping",
+      "zh": "睡觉",
+      "ph": "/ˈsliːpɪŋ/",
+      "phonics": "sle-e-ping",
+      "ex": "The baby is sleeping.",
+      "exzh": "宝宝在睡觉。"
+    },
+    {
+      "en": "each",
+      "zh": "每个",
+      "ph": "/iːtʃ/",
+      "phonics": "e-a-ch",
+      "ex": "Each student.",
+      "exzh": "每个学生。"
+    },
+    {
+      "en": "other",
+      "zh": "其他的",
+      "ph": "/ˈʌðə(r)/",
+      "phonics": "o-ther",
+      "ex": "Each other.",
+      "exzh": "互相。"
+    },
+    {
+      "en": "excited",
+      "zh": "兴奋的",
+      "ph": "/ɪkˈsaɪtɪd/",
+      "phonics": "ex-ci-ted",
+      "ex": "We are excited.",
+      "exzh": "我们很兴奋。"
+    },
+    {
+      "en": "like",
+      "zh": "喜欢",
+      "ph": "/laɪk/",
+      "phonics": "l-i-ke",
+      "ex": "I like the dog.",
+      "exzh": "我喜欢这只狗。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Whose dog is it?",
+      "zh": "这是谁的狗？"
+    },
+    {
+      "en": "It's mine. The white one is yours.",
+      "zh": "是我的。那只白色的是你的。"
+    },
+    {
+      "en": "What is the cat doing?",
+      "zh": "猫在做什么？"
+    },
+    {
+      "en": "It is climbing the tree.",
+      "zh": "它在爬树。"
+    },
+    {
+      "en": "Are the rabbits eating?",
+      "zh": "兔子们在吃东西吗？"
+    },
+    {
+      "en": "No, they are sleeping. We are excited! Each other loves the puppies.",
+      "zh": "不，它们在睡觉。我们好兴奋！彼此都喜欢这些小狗。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "名词性物主代词",
+      "desc": "mine（我的）、yours（你的）、his（他的）、hers（她的）、ours（我们的）、theirs（他们的）相当于“形容词性物主代词 + 名词”，后面不再加名词。",
+      "ex": "This book is mine. That pen is his."
+    },
+    {
+      "point": "Whose...? 询问所属",
+      "desc": "Whose + 名词？用来询问物品是谁的。",
+      "ex": "— Whose dog is it? — It's hers."
+    },
+    {
+      "point": "现在进行时 be + v-ing",
+      "desc": "本单元动作词 climbing / eating / playing 等都是现在分词，搭配 be 动词表示正在进行的动作。",
+      "ex": "The cat is climbing. They are playing."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的词。",
+      "options": ["mine", "yours", "hers"],
+      "answer": 0,
+      "audio": "mine"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“我们的”对应的单词。",
+      "options": ["ours", "theirs", "his"],
+      "answer": 0,
+      "zh": "我们的"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的动作。",
+      "options": ["climbing", "sleeping", "jumping"],
+      "answer": 0,
+      "audio": "climbing"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“喝”对应的单词。",
+      "options": ["drinking", "eating", "playing"],
+      "answer": 0,
+      "zh": "喝"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "book": "p4a",
+  "unit": "u3",
+  "title": "Unit 3 My friends",
+  "subtitle": "朋友 · 外貌 · 性格",
+  "words": [
+    {
+      "en": "strong",
+      "zh": "强壮的",
+      "ph": "/strɒŋ/",
+      "phonics": "str-o-ng",
+      "ex": "He is strong.",
+      "exzh": "他很强壮。"
+    },
+    {
+      "en": "friendly",
+      "zh": "友好的",
+      "ph": "/ˈfrendli/",
+      "phonics": "frie-nd-ly",
+      "ex": "She is friendly.",
+      "exzh": "她很友好。"
+    },
+    {
+      "en": "quiet",
+      "zh": "安静的",
+      "ph": "/ˈkwaɪət/",
+      "phonics": "qui-et",
+      "ex": "He is quiet.",
+      "exzh": "他很安静。"
+    },
+    {
+      "en": "hair",
+      "zh": "头发",
+      "ph": "/heə(r)/",
+      "phonics": "h-air",
+      "ex": "She has long hair.",
+      "exzh": "她有一头长发。"
+    },
+    {
+      "en": "shoe",
+      "zh": "鞋",
+      "ph": "/ʃuː/",
+      "phonics": "sh-oe",
+      "ex": "His shoes are big.",
+      "exzh": "他的鞋很大。"
+    },
+    {
+      "en": "glasses",
+      "zh": "眼镜",
+      "ph": "/ˈɡlɑːsɪz/",
+      "phonics": "gla-ss-es",
+      "ex": "He has glasses.",
+      "exzh": "他戴着眼镜。"
+    },
+    {
+      "en": "his",
+      "zh": "他的",
+      "ph": "/hɪz/",
+      "phonics": "h-i-s",
+      "ex": "This is his book.",
+      "exzh": "这是他的书。"
+    },
+    {
+      "en": "or",
+      "zh": "或者",
+      "ph": "/ɔː(r)/",
+      "phonics": "o-r",
+      "ex": "A boy or a girl?",
+      "exzh": "男孩还是女孩？"
+    },
+    {
+      "en": "right",
+      "zh": "正确的",
+      "ph": "/raɪt/",
+      "phonics": "r-i-gh-t",
+      "ex": "You are right.",
+      "exzh": "你是对的。"
+    },
+    {
+      "en": "hat",
+      "zh": "帽子",
+      "ph": "/hæt/",
+      "phonics": "h-a-t",
+      "ex": "He has a brown hat.",
+      "exzh": "他戴着一顶棕色的帽子。"
+    },
+    {
+      "en": "her",
+      "zh": "她的",
+      "ph": "/hɜː(r)/",
+      "phonics": "h-er",
+      "ex": "This is her bag.",
+      "exzh": "这是她的包。"
+    }
+  ],
+  "dialogue": [
+    { "en": "I have a good friend.", "zh": "我有一个好朋友。" },
+    { "en": "He is tall and strong.", "zh": "他很高也很强壮。" },
+    { "en": "He has short hair and glasses.", "zh": "他留着短发，戴着眼镜。" },
+    { "en": "Is he friendly?", "zh": "他友好吗？" },
+    { "en": "Yes, he is very friendly.", "zh": "是的，他非常友好。" },
+    { "en": "His shoes are blue.", "zh": "他的鞋是蓝色的。" }
+  ],
+  "grammar": [
+    {
+      "point": "描述外貌：He/She is + 形容词",
+      "desc": "用 He/She is + strong / quiet / friendly 描述朋友的外貌或性格。",
+      "ex": "She is quiet. 她很安静。"
+    },
+    {
+      "point": "have/has 表示拥有（外貌）",
+      "desc": "用 He/She has + hair / glasses / shoes 描述他人拥有的外貌特征。",
+      "ex": "He has short hair. 他留着短发。"
+    },
+    {
+      "point": "his / her 物主代词",
+      "desc": "his 表示他的，her 表示她的，放在名词前面表示所属。",
+      "ex": "His hat is brown. Her bag is red."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["strong", "quiet", "friendly"],
+      "answer": 0,
+      "audio": "strong"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：眼镜",
+      "options": ["glasses", "shoe", "hair"],
+      "answer": 0,
+      "zh": "眼镜"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["her", "his", "hat"],
+      "answer": 1,
+      "audio": "his"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：友好的",
+      "options": ["friendly", "quiet", "right"],
+      "answer": 0,
+      "zh": "友好的"
+    }
+  ]
+}

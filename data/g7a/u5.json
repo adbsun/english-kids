@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "u5",
+  "title": "Unit 5 Do you have a soccer ball?",
+  "subtitle": "球类运动 · 拥有表达 · 提议活动",
+  "words": [
+    { "en": "soccer", "zh": "足球", "ph": "/ˈsɒkə(r)/", "phonics": "so-cc-er", "ex": "I have a soccer ball.", "exzh": "我有一个足球。" },
+    { "en": "basketball", "zh": "篮球", "ph": "/ˈbɑːskɪtbɔːl/", "phonics": "b-a-s-ket-b-a-ll", "ex": "Let's play basketball.", "exzh": "我们打篮球吧。" },
+    { "en": "tennis", "zh": "网球", "ph": "/ˈtenɪs/", "phonics": "te-n-nis", "ex": "Do you have a tennis ball?", "exzh": "你有网球吗？" },
+    { "en": "ping-pong", "zh": "乒乓球", "ph": "/ˈpɪŋ pɒŋ/", "phonics": "p-i-ng p-o-ng", "ex": "I like ping-pong.", "exzh": "我喜欢乒乓球。" },
+    { "en": "volleyball", "zh": "排球", "ph": "/ˈvɒlibɔːl/", "phonics": "vo-lley-b-a-ll", "ex": "We play volleyball at school.", "exzh": "我们在学校打排球。" },
+    { "en": "have", "zh": "有", "ph": "/hæv/", "phonics": "h-a-ve", "ex": "I have a new ball.", "exzh": "我有一个新球。" },
+    { "en": "ball", "zh": "球", "ph": "/bɔːl/", "phonics": "b-a-ll", "ex": "The ball is red.", "exzh": "这个球是红色的。" },
+    { "en": "late", "zh": "迟到的", "ph": "/leɪt/", "phonics": "l-a-te", "ex": "Don't be late for class.", "exzh": "上课不要迟到。" },
+    { "en": "we", "zh": "我们", "ph": "/wiː/", "phonics": "w-e", "ex": "We are friends.", "exzh": "我们是朋友。" },
+    { "en": "go", "zh": "去；走", "ph": "/ɡəʊ/", "phonics": "g-o", "ex": "Let's go to school.", "exzh": "我们去上学吧。" },
+    { "en": "let", "zh": "让", "ph": "/let/", "phonics": "l-e-t", "ex": "Let me help you.", "exzh": "让我帮你。" },
+    { "en": "us", "zh": "我们（宾格）", "ph": "/ʌs/", "phonics": "u-s", "ex": "Come with us.", "exzh": "和我们一起来。" },
+    { "en": "sound", "zh": "听起来好像", "ph": "/saʊnd/", "phonics": "s-ou-nd", "ex": "That sounds good.", "exzh": "那听起来不错。" },
+    { "en": "great", "zh": "美妙的；伟大的", "ph": "/ɡreɪt/", "phonics": "g-r-ea-t", "ex": "Sounds great!", "exzh": "听起来很棒！" },
+    { "en": "play", "zh": "参加（比赛）；玩耍", "ph": "/pleɪ/", "phonics": "p-l-ay", "ex": "We play soccer after school.", "exzh": "我们放学后踢足球。" }
+  ],
+  "dialogue": [
+    { "en": "Do you have a soccer ball?", "zh": "你有足球吗？" },
+    { "en": "Yes, I do. And you?", "zh": "是的，我有。你呢？" },
+    { "en": "No, I don't.", "zh": "不，我没有。" },
+    { "en": "Let's play basketball.", "zh": "我们打篮球吧。" },
+    { "en": "That sounds great!", "zh": "那听起来很棒！" },
+    { "en": "We go to school and play tennis.", "zh": "我们去学校打网球。" },
+    { "en": "Don't be late!", "zh": "别迟到！" }
+  ],
+  "grammar": [
+    { "point": "have 的一般疑问", "desc": "用 Do you have...? 询问“你有……吗？”，用 Yes, I do. / No, I don't. 回答。", "ex": "Do you have a basketball? Yes, I do." },
+    { "point": "Let's 提建议", "desc": "Let's + 动词原形 表示“让我们做某事”。", "ex": "Let's play volleyball." },
+    { "point": "sound 系动词", "desc": "That sounds + 形容词，表示“听起来……”。", "ex": "That sounds fun." },
+    { "point": "第三人称 has", "desc": "第三人称单数用 has：He has a ball.", "ex": "She has a tennis ball." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Do you have a soccer ball?", "question": "听到的是？", "options": ["你有足球吗？", "你有篮球吗？", "你有网球吗？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "That sounds great!", "question": "听到的是？", "options": ["那听起来很糟。", "那听起来很棒！", "那听起来很怪。"], "answer": 1 },
+    { "type": "choose_word", "zh": "篮球", "question": "“篮球”的英文是？", "options": ["basketball", "basket", "baseball"], "answer": 0 },
+    { "type": "choose_word", "zh": "有", "question": "“有”的英文是？", "options": ["have", "has", "hate"], "answer": 0 },
+    { "type": "choose_word", "zh": "乒乓球", "question": "“乒乓球”的英文是？", "options": ["ping-pong", "piano", "pink"], "answer": 0 }
+  ]
+}

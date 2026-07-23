@@ -1,0 +1,151 @@
+{
+  "book": "p4b",
+  "unit": "u3",
+  "title": "Unit 3 Weather",
+  "subtitle": "天气 · 季节 · 描述",
+  "words": [
+    {
+      "en": "cold",
+      "zh": "寒冷的",
+      "ph": "/kəʊld/",
+      "phonics": "c-ol-d",
+      "ex": "It is cold today.",
+      "exzh": "今天很冷。"
+    },
+    {
+      "en": "cool",
+      "zh": "凉爽的",
+      "ph": "/kuːl/",
+      "phonics": "c-oo-l",
+      "ex": "It is cool in autumn.",
+      "exzh": "秋天很凉爽。"
+    },
+    {
+      "en": "warm",
+      "zh": "温暖的",
+      "ph": "/wɔːm/",
+      "phonics": "w-ar-m",
+      "ex": "It is warm in spring.",
+      "exzh": "春天很温暖。"
+    },
+    {
+      "en": "hot",
+      "zh": "炎热的",
+      "ph": "/hɒt/",
+      "phonics": "h-o-t",
+      "ex": "It is hot in summer.",
+      "exzh": "夏天很热。"
+    },
+    {
+      "en": "sunny",
+      "zh": "晴朗的",
+      "ph": "/ˈsʌni/",
+      "phonics": "su-n-ny",
+      "ex": "It is sunny today.",
+      "exzh": "今天阳光明媚。"
+    },
+    {
+      "en": "windy",
+      "zh": "有风的",
+      "ph": "/ˈwɪndi/",
+      "phonics": "wi-n-dy",
+      "ex": "It is windy.",
+      "exzh": "今天有风。"
+    },
+    {
+      "en": "cloudy",
+      "zh": "多云的",
+      "ph": "/ˈklaʊdi/",
+      "phonics": "clo-u-dy",
+      "ex": "It is cloudy.",
+      "exzh": "今天多云。"
+    },
+    {
+      "en": "snowy",
+      "zh": "下雪的",
+      "ph": "/ˈsnəʊi/",
+      "phonics": "sno-wy",
+      "ex": "It is snowy.",
+      "exzh": "今天下雪。"
+    },
+    {
+      "en": "rainy",
+      "zh": "下雨的",
+      "ph": "/ˈreɪni/",
+      "phonics": "rai-ny",
+      "ex": "It is rainy.",
+      "exzh": "今天下雨。"
+    },
+    {
+      "en": "weather",
+      "zh": "天气",
+      "ph": "/ˈweðə(r)/",
+      "phonics": "wea-ther",
+      "ex": "What is the weather like?",
+      "exzh": "天气怎么样？"
+    },
+    {
+      "en": "outside",
+      "zh": "外面",
+      "ph": "/ˌaʊtˈsaɪd/",
+      "phonics": "out-side",
+      "ex": "It is cold outside.",
+      "exzh": "外面很冷。"
+    }
+  ],
+  "dialogue": [
+    { "en": "What is the weather like?", "zh": "天气怎么样？" },
+    { "en": "It is sunny and warm.", "zh": "今天晴朗又温暖。" },
+    { "en": "Is it cold outside?", "zh": "外面冷吗？" },
+    { "en": "No, it is cool.", "zh": "不，很凉爽。" },
+    { "en": "It is rainy today.", "zh": "今天下雨了。" },
+    { "en": "Take your umbrella!", "zh": "带上你的伞！" }
+  ],
+  "grammar": [
+    {
+      "point": "What is the weather like? 询问天气",
+      "desc": "用 What is the weather like? 或 How is the weather? 询问天气情况。",
+      "ex": "— What is the weather like? — It is sunny."
+    },
+    {
+      "point": "天气形容词",
+      "desc": "cold 寒冷的, cool 凉爽的, warm 温暖的, hot 炎热的, sunny 晴朗的, windy 有风的, cloudy 多云的, snowy 下雪的, rainy 下雨的。",
+      "ex": "It is hot in summer. 夏天很热。"
+    },
+    {
+      "point": "It is + 天气形容词",
+      "desc": "用 It is + 天气词 描述天气，outside 表示在外面。",
+      "ex": "It is cold outside. 外面很冷。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["sunny", "windy", "cloudy"],
+      "answer": 0,
+      "audio": "sunny"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：寒冷的",
+      "options": ["cold", "warm", "cool"],
+      "answer": 0,
+      "zh": "寒冷的"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["snowy", "rainy", "hot"],
+      "answer": 1,
+      "audio": "rainy"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：天气",
+      "options": ["weather", "outside", "warm"],
+      "answer": 0,
+      "zh": "天气"
+    }
+  ]
+}

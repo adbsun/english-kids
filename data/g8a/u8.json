@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u8",
+  "title": "Unit 8 How do you make a banana milk shake?",
+  "subtitle": "制作步骤 · 食物",
+  "words": [
+    {
+      "en": "blender",
+      "zh": "搅拌器",
+      "ph": "/ˈblendər/",
+      "phonics": "blen-der",
+      "ex": "Put milk into the blender.",
+      "exzh": "把牛奶倒入搅拌器。"
+    },
+    {
+      "en": "peel",
+      "zh": "剥皮",
+      "ph": "/piːl/",
+      "phonics": "p-ee-l",
+      "ex": "Peel three bananas first.",
+      "exzh": "先把三根香蕉剥皮。"
+    },
+    {
+      "en": "pour",
+      "zh": "倾倒",
+      "ph": "/pɔːr/",
+      "phonics": "p-ou-r",
+      "ex": "Pour the milk into the glass.",
+      "exzh": "把牛奶倒进杯子。"
+    },
+    {
+      "en": "yogurt",
+      "zh": "酸奶",
+      "ph": "/ˈjoʊɡərt/",
+      "phonics": "yo-gurt",
+      "ex": "Add some yogurt.",
+      "exzh": "加一些酸奶。"
+    },
+    {
+      "en": "honey",
+      "zh": "蜂蜜",
+      "ph": "/ˈhʌni/",
+      "phonics": "ho-ney",
+      "ex": "We need a spoon of honey.",
+      "exzh": "我们需要一勺蜂蜜。"
+    },
+    {
+      "en": "watermelon",
+      "zh": "西瓜",
+      "ph": "/ˈwɔːtərmelən/",
+      "phonics": "wa-ter-me-lon",
+      "ex": "Cut the watermelon into pieces.",
+      "exzh": "把西瓜切成块。"
+    },
+    {
+      "en": "spoon",
+      "zh": "勺子",
+      "ph": "/spuːn/",
+      "phonics": "s-p-oo-n",
+      "ex": "Use a spoon to mix.",
+      "exzh": "用勺子搅拌。"
+    },
+    {
+      "en": "add",
+      "zh": "添加",
+      "ph": "/æd/",
+      "phonics": "a-d-d",
+      "ex": "Add some sugar to it.",
+      "exzh": "加一些糖进去。"
+    },
+    {
+      "en": "finally",
+      "zh": "最后",
+      "ph": "/ˈfaɪnəli/",
+      "phonics": "fi-nal-ly",
+      "ex": "Finally, drink the shake.",
+      "exzh": "最后，喝掉奶昔。"
+    },
+    {
+      "en": "salt",
+      "zh": "盐",
+      "ph": "/sɔːlt/",
+      "phonics": "s-a-l-t",
+      "ex": "Add a little salt.",
+      "exzh": "加一点盐。"
+    },
+    {
+      "en": "shake",
+      "zh": "摇动；奶昔",
+      "ph": "/ʃeɪk/",
+      "phonics": "sh-a-ke",
+      "ex": "Make a banana milk shake.",
+      "exzh": "做一杯香蕉奶昔。"
+    },
+    {
+      "en": "turn on",
+      "zh": "打开",
+      "ph": "/tɜːrn ɑːn/",
+      "phonics": "t-u-r-n o-n",
+      "ex": "Turn on the blender.",
+      "exzh": "打开搅拌器。"
+    },
+    {
+      "en": "cut",
+      "zh": "切",
+      "ph": "/kʌt/",
+      "phonics": "c-u-t",
+      "ex": "Cut up the apples.",
+      "exzh": "把苹果切碎。"
+    },
+    {
+      "en": "sugar",
+      "zh": "糖",
+      "ph": "/ˈʃʊɡər/",
+      "phonics": "su-gar",
+      "ex": "Do you want sugar?",
+      "exzh": "你要加糖吗？"
+    },
+    {
+      "en": "cheese",
+      "zh": "奶酪",
+      "ph": "/tʃiːz/",
+      "phonics": "ch-ee-se",
+      "ex": "Add some cheese on top.",
+      "exzh": "在上面加些奶酪。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "How do you make a banana milk shake?",
+      "zh": "你怎么做香蕉奶昔？"
+    },
+    {
+      "en": "First, peel three bananas.",
+      "zh": "首先，剥三根香蕉。"
+    },
+    {
+      "en": "Then pour the milk into the blender.",
+      "zh": "然后把牛奶倒进搅拌器。"
+    },
+    {
+      "en": "Next, turn on the blender.",
+      "zh": "接着，打开搅拌器。"
+    },
+    {
+      "en": "Finally, drink your milk shake.",
+      "zh": "最后，喝掉你的奶昔。"
+    },
+    {
+      "en": "How much yogurt do we need?",
+      "zh": "我们需要多少酸奶？"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "祈使句表步骤",
+      "desc": "用动词原形开头的祈使句描述制作步骤。",
+      "ex": "Peel three bananas."
+    },
+    {
+      "point": "顺序副词",
+      "desc": "用 first, then, next, finally 表示先后顺序。",
+      "ex": "First, peel the bananas."
+    },
+    {
+      "point": "how many / how much",
+      "desc": "how many 接可数名词，how much 接不可数名词询问数量。",
+      "ex": "How much yogurt do we need?"
+    },
+    {
+      "point": "可数/不可数名词",
+      "desc": "banana, spoon 可数；milk, honey 不可数。",
+      "ex": "We need two spoons of honey."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Peel three bananas first.",
+      "question": "听到的是？",
+      "options": [
+        "先把三根香蕉剥皮。",
+        "先把牛奶倒进去。",
+        "最后喝掉奶昔。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "搅拌器",
+      "question": "“搅拌器”的英文是？",
+      "options": [
+        "blender",
+        "spoon",
+        "yogurt"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "倾倒",
+      "question": "“倾倒”的英文是？",
+      "options": [
+        "pour",
+        "peel",
+        "add"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Turn on the blender, please.",
+      "question": "听到的是？",
+      "options": [
+        "请打开搅拌器。",
+        "请切碎苹果。",
+        "请加一些盐。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "最后",
+      "question": "“最后”的英文是？",
+      "options": [
+        "finally",
+        "honey",
+        "cheese"
+      ],
+      "answer": 0
+    }
+  ]
+}

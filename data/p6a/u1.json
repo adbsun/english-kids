@@ -1,0 +1,213 @@
+{
+  "book": "p6a",
+  "unit": "u1",
+  "title": "Unit 1 How can I get there?",
+  "subtitle": "地点 · 问路 · 方位",
+  "words": [
+    {
+      "en": "science",
+      "zh": "科学",
+      "ph": "/ˈsaɪəns/",
+      "phonics": "sci-ence",
+      "ex": "I like science.",
+      "exzh": "我喜欢科学。"
+    },
+    {
+      "en": "museum",
+      "zh": "博物馆",
+      "ph": "/mjuˈziːəm/",
+      "phonics": "mu-se-um",
+      "ex": "The museum is big.",
+      "exzh": "博物馆很大。"
+    },
+    {
+      "en": "post office",
+      "zh": "邮局",
+      "ph": "/ˈpəʊst ɒfɪs/",
+      "phonics": "po-st o-ffice",
+      "ex": "Where is the post office?",
+      "exzh": "邮局在哪里？"
+    },
+    {
+      "en": "bookstore",
+      "zh": "书店",
+      "ph": "/ˈbʊkstɔː(r)/",
+      "phonics": "book-store",
+      "ex": "I buy books at the bookstore.",
+      "exzh": "我在书店买书。"
+    },
+    {
+      "en": "cinema",
+      "zh": "电影院",
+      "ph": "/ˈsɪnəmə/",
+      "phonics": "ci-ne-ma",
+      "ex": "Let's go to the cinema.",
+      "exzh": "我们去看电影吧。"
+    },
+    {
+      "en": "hospital",
+      "zh": "医院",
+      "ph": "/ˈhɒspɪtl/",
+      "phonics": "ho-spi-tal",
+      "ex": "The hospital is near.",
+      "exzh": "医院在附近。"
+    },
+    {
+      "en": "crossing",
+      "zh": "十字路口",
+      "ph": "/ˈkrɒsɪŋ/",
+      "phonics": "c-ro-ssing",
+      "ex": "Turn left at the crossing.",
+      "exzh": "在十字路口左转。"
+    },
+    {
+      "en": "turn",
+      "zh": "转弯",
+      "ph": "/tɜːn/",
+      "phonics": "t-u-r-n",
+      "ex": "Turn right.",
+      "exzh": "向右转。"
+    },
+    {
+      "en": "left",
+      "zh": "左边",
+      "ph": "/left/",
+      "phonics": "l-e-f-t",
+      "ex": "Go left.",
+      "exzh": "向左走。"
+    },
+    {
+      "en": "right",
+      "zh": "右边",
+      "ph": "/raɪt/",
+      "phonics": "r-i-gh-t",
+      "ex": "On the right.",
+      "exzh": "在右边。"
+    },
+    {
+      "en": "ask",
+      "zh": "问",
+      "ph": "/ɑːsk/",
+      "phonics": "a-sk",
+      "ex": "I ask a policeman.",
+      "exzh": "我问警察。"
+    },
+    {
+      "en": "follow",
+      "zh": "跟随",
+      "ph": "/ˈfɒləʊ/",
+      "phonics": "fo-l-low",
+      "ex": "Follow me, please.",
+      "exzh": "请跟我来。"
+    },
+    {
+      "en": "far",
+      "zh": "远的",
+      "ph": "/fɑː(r)/",
+      "phonics": "f-a-r",
+      "ex": "Is it far?",
+      "exzh": "它远吗？"
+    },
+    {
+      "en": "tell",
+      "zh": "告诉",
+      "ph": "/tel/",
+      "phonics": "t-e-ll",
+      "ex": "Tell me the way.",
+      "exzh": "告诉我怎么走。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Where is the museum shop?",
+      "zh": "博物馆的商店在哪儿？"
+    },
+    {
+      "en": "I want to buy a postcard.",
+      "zh": "我想买一张明信片。"
+    },
+    {
+      "en": "I don’t know. I will ask.",
+      "zh": "我不知道。我去问问。"
+    },
+    {
+      "en": "Excuse me, sir. Where is the museum shop?",
+      "zh": "打扰了，先生。博物馆的商店在哪儿？"
+    },
+    {
+      "en": "It is near the door.",
+      "zh": "在大门附近。"
+    },
+    {
+      "en": "Thanks. Where is the post office?",
+      "zh": "谢谢。邮局在哪儿？"
+    },
+    {
+      "en": "It is next to the museum.",
+      "zh": "在博物馆旁边。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "问路与地点",
+      "desc": "用 Where is ...? 询问地点。",
+      "ex": "Where is the post office?"
+    },
+    {
+      "point": "指路",
+      "desc": "用 Turn left/right at ... 指路。",
+      "ex": "Turn left at the crossing."
+    },
+    {
+      "point": "方位介词",
+      "desc": "用 near / next to / behind 表达方位。",
+      "ex": "It is next to the museum."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Turn left at the crossing.",
+      "question": "听到的是？",
+      "options": [
+        "在十字路口左转。",
+        "在十字路口右转。",
+        "直走。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "博物馆",
+      "question": "“博物馆”的英文是？",
+      "options": [
+        "museum",
+        "cinema",
+        "hospital"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "右转",
+      "question": "“右转”的英文是？",
+      "options": [
+        "turn right",
+        "turn left",
+        "follow"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "It is near the door.",
+      "question": "听到的是？",
+      "options": [
+        "在大门附近。",
+        "在博物馆旁边。",
+        "很远。"
+      ],
+      "answer": 0
+    }
+  ]
+}

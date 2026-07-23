@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u5",
+  "title": "Unit 5 What are the shirts made of?",
+  "subtitle": "被动语态 · 材质与产地 · 制造过程",
+  "words": [
+    {
+      "en": "chopstick",
+      "zh": "筷子",
+      "ph": "/ˈtʃɒpstɪk/",
+      "phonics": "ch-o-p-st-i-ck",
+      "ex": "We eat with chopsticks in China.",
+      "exzh": "在中国我们用筷子吃饭。"
+    },
+    {
+      "en": "coin",
+      "zh": "硬币",
+      "ph": "/kɔɪn/",
+      "phonics": "c-oi-n",
+      "ex": "He dropped a coin into the box.",
+      "exzh": "他把一枚硬币丢进了盒子。"
+    },
+    {
+      "en": "fork",
+      "zh": "餐叉；叉子",
+      "ph": "/fɔːk/",
+      "phonics": "f-o-r-k",
+      "ex": "People in the West often eat with a fork.",
+      "exzh": "西方人常常用叉子吃饭。"
+    },
+    {
+      "en": "blouse",
+      "zh": "女式短上衣；衬衫",
+      "ph": "/blaʊz/",
+      "phonics": "b-l-ou-se",
+      "ex": "Her blouse is made of silk.",
+      "exzh": "她的衬衫是丝绸做的。"
+    },
+    {
+      "en": "silver",
+      "zh": "银；银色的",
+      "ph": "/ˈsɪlvə(r)/",
+      "phonics": "s-i-l-ver",
+      "ex": "This ring is made of silver.",
+      "exzh": "这枚戒指是银做的。"
+    },
+    {
+      "en": "glass",
+      "zh": "玻璃",
+      "ph": "/ɡlɑːs/",
+      "phonics": "g-l-a-ss",
+      "ex": "The bottle is made of glass.",
+      "exzh": "这个瓶子是玻璃做的。"
+    },
+    {
+      "en": "cotton",
+      "zh": "棉花；棉布",
+      "ph": "/ˈkɒtn/",
+      "phonics": "c-o-tt-o-n",
+      "ex": "These shirts are made of cotton.",
+      "exzh": "这些衬衫是棉布做的。"
+    },
+    {
+      "en": "steel",
+      "zh": "钢",
+      "ph": "/stiːl/",
+      "phonics": "s-t-ee-l",
+      "ex": "The knife is made of steel.",
+      "exzh": "这把刀是钢做的。"
+    },
+    {
+      "en": "leaf",
+      "zh": "叶；叶子",
+      "ph": "/liːf/",
+      "phonics": "l-ee-f",
+      "ex": "The tea is picked from green leaves.",
+      "exzh": "这种茶是从绿叶中采摘的。"
+    },
+    {
+      "en": "produce",
+      "zh": "生产；制造",
+      "ph": "/prəˈdjuːs/",
+      "phonics": "p-r-o-du-ce",
+      "ex": "This kind of tea is produced in Hangzhou.",
+      "exzh": "这种茶产自杭州。"
+    },
+    {
+      "en": "wood",
+      "zh": "木头；木材",
+      "ph": "/wʊd/",
+      "phonics": "w-oo-d",
+      "ex": "The desk is made of wood.",
+      "exzh": "这张书桌是木头做的。"
+    },
+    {
+      "en": "widely",
+      "zh": "广泛地；普遍地",
+      "ph": "/ˈwaɪdli/",
+      "phonics": "w-i-de-ly",
+      "ex": "Chinese tea is widely known around the world.",
+      "exzh": "中国茶在全世界广为人知。"
+    },
+    {
+      "en": "process",
+      "zh": "加工；处理",
+      "ph": "/ˈprəʊses/",
+      "phonics": "p-r-o-ce-ss",
+      "ex": "The leaves are processed into tea.",
+      "exzh": "这些叶子被加工成茶叶。"
+    },
+    {
+      "en": "fair",
+      "zh": "公平的；交易会",
+      "ph": "/feə(r)/",
+      "phonics": "f-a-i-r",
+      "ex": "We should trade in a fair way.",
+      "exzh": "我们应该以公平的方式交易。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What are the shirts made of?",
+      "zh": "这些衬衫是什么做的？"
+    },
+    {
+      "en": "They are made of cotton. They feel soft.",
+      "zh": "它们是棉布做的。摸起来很柔软。"
+    },
+    {
+      "en": "Where are the chopsticks made?",
+      "zh": "筷子是哪里制造的？"
+    },
+    {
+      "en": "They are made in China. They are made of wood.",
+      "zh": "它们是中国制造的。是木头做的。"
+    },
+    {
+      "en": "Is this ring made of silver?",
+      "zh": "这枚戒指是银做的吗？"
+    },
+    {
+      "en": "No, it's made of steel, but it looks nice.",
+      "zh": "不，它是钢做的，但看起来很漂亮。"
+    },
+    {
+      "en": "The tea is produced in Hangzhou. It is widely known.",
+      "zh": "这种茶产自杭州。它广为人知。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "一般现在时被动语态",
+      "desc": "结构为 am/is/are + 过去分词，表示主语是动作的承受者。",
+      "ex": "The shirts are made of cotton."
+    },
+    {
+      "point": "be made of / be made from",
+      "desc": "be made of 看得出原材料（物理变化），be made from 看不出原材料（化学变化）。",
+      "ex": "The paper is made from wood."
+    },
+    {
+      "point": "be made in + 地点",
+      "desc": "表示「在某地制造」，in 后接产地。",
+      "ex": "The chopsticks are made in China."
+    },
+    {
+      "point": "被动语态的特殊疑问句",
+      "desc": "疑问词（what/where）+ be + 主语 + 过去分词? 询问材料或产地。",
+      "ex": "Where are the chopsticks made?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "What are the shirts made of?",
+      "question": "听到的是？",
+      "options": [
+        "这些衬衫是什么做的？",
+        "筷子是哪里制造的？",
+        "这枚戒指是银做的吗？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "棉花；棉布",
+      "question": "“棉花”的英文是？",
+      "options": [
+        "cotton",
+        "steel",
+        "silver"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "They are made of cotton.",
+      "question": "听到的是？",
+      "options": [
+        "它们是木头做的。",
+        "它们是棉布做的。",
+        "它们是钢做的。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "生产；制造",
+      "question": "“生产”的英文是？",
+      "options": [
+        "produce",
+        "process",
+        "leaf"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "玻璃",
+      "question": "“玻璃”的英文是？",
+      "options": [
+        "glass",
+        "fork",
+        "coin"
+      ],
+      "answer": 0
+    }
+  ]
+}

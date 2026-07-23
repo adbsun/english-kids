@@ -1,0 +1,424 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "greetings",
+      "type": "topic",
+      "title": "问候与介绍",
+      "emoji": "👋",
+      "gradeBand": "p3",
+      "desc": "见面、自我介绍与道别的常用语",
+      "patterns": ["Hello! / Hi!", "I'm + 名字", "What's your name?"],
+      "sentences": [
+        { "en": "Hello!", "zh": "你好！", "ipa": "/həˈloʊ/", "emoji": "👋", "grammar": "Hello 是感叹词，可单独成句来打招呼。", "tip": "Hello 比 Hi 更正式，对老师和陌生人用 Hello 更礼貌。", "tts": true },
+        { "en": "Hi!", "zh": "嗨！", "ipa": "/haɪ/", "emoji": "👋", "grammar": "Hi 更随意，常用于朋友之间。", "tip": "Hi 后面加人名更自然：Hi, Tom!", "tts": true },
+        { "en": "What's your name?", "zh": "你叫什么名字？", "ipa": "/wɒts jɔːr neɪm/", "emoji": "🪪", "grammar": "What's = What is；your 是形容词性物主代词，后接名词 name。", "tip": "回答用 I'm + 名字，也可以说 My name is...", "tts": true },
+        { "en": "I'm Tom.", "zh": "我是汤姆。", "ipa": "/aɪm tɒm/", "emoji": "🧒", "grammar": "I'm = I am，am 与主语 I 固定搭配。", "tip": "不能说 I is...；自我介绍用 I'm + 名字。", "tts": true },
+        { "en": "Nice to meet you.", "zh": "很高兴认识你。", "ipa": "/naɪs tə miːt juː/", "emoji": "🤝", "grammar": "Nice to + 动词原形 meet，是固定客套语。", "tip": "回答常用 Nice to meet you, too.（我也很高兴认识你。）", "tts": true },
+        { "en": "How are you?", "zh": "你好吗？", "ipa": "/haʊ ɑːr juː/", "emoji": "💬", "grammar": "How 提问状态，are 与 you 搭配。", "tip": "回答 I'm fine, thank you.（我很好，谢谢。）", "tts": true },
+        { "en": "I'm fine, thank you.", "zh": "我很好，谢谢。", "ipa": "/aɪm faɪn θæŋk juː/", "emoji": "😊", "grammar": "fine 表示身体或状态好；thank you 致谢。", "tip": "也可简说 I'm OK.", "tts": true },
+        { "en": "Goodbye!", "zh": "再见！", "ipa": "/ɡʊdˈbaɪ/", "emoji": "👋", "grammar": "Goodbye 是道别用语，可单独成句。", "tip": "朋友间也常说 Bye! 或 See you!", "tts": true },
+        { "en": "See you tomorrow.", "zh": "明天见。", "ipa": "/siː juː təˈmɒrəʊ/", "emoji": "🌅", "grammar": "See you 是口语道别；tomorrow 表示明天。", "tip": "也可说 See you later.（回头见。）", "tts": true }
+      ]
+    },
+    {
+      "id": "objects_colors",
+      "type": "topic",
+      "title": "物品与颜色",
+      "emoji": "🎨",
+      "gradeBand": "p3",
+      "desc": "常见物品与颜色的说法",
+      "patterns": ["This is + 物品", "I like + 颜色 + 物品", "What color is it?"],
+      "sentences": [
+        { "en": "This is my bag.", "zh": "这是我的书包。", "ipa": "/ðɪs ɪz maɪ bæɡ/", "emoji": "🎒", "grammar": "This is 用于介绍近处的人或物；my 是形容词性物主代词我的。", "tip": "bag 是书包/包，复数 bags 加 -s。", "tts": true },
+        { "en": "What color is it?", "zh": "它是什么颜色？", "ipa": "/wɒt ˈkʌlər ɪz ɪt/", "emoji": "🌈", "grammar": "What color 提问颜色；it 指代单数物品。", "tip": "回答用 It's + 颜色：It's red.", "tts": true },
+        { "en": "It's red.", "zh": "它是红色的。", "ipa": "/ɪts red/", "emoji": "🔴", "grammar": "It's = It is；red 是形容词作表语，前面不加 a。", "tip": "颜色词前一般不用冠词；❌ a red 是错的（除非 red 后接名词：a red apple）。", "tts": true },
+        { "en": "I like the red apple.", "zh": "我喜欢这个红苹果。", "ipa": "/aɪ laɪk ðə red ˈæpl/", "emoji": "🍎", "grammar": "like + 名词；the 特指那个；red 修饰 apple。", "tip": "多个形容词顺序：颜色在前、名词在后。", "tts": true },
+        { "en": "This is a blue book.", "zh": "这是一本蓝色的书。", "ipa": "/ðɪs ɪz ə bluː bʊk/", "emoji": "📘", "grammar": "a 用于辅音音素开头的词前（blue 以 /b/ 开头）。", "tip": "元音开头要用 an：an orange book.", "tts": true },
+        { "en": "The ball is yellow.", "zh": "这个球是黄色的。", "ipa": "/ðə bɔːl ɪz ˈjeləʊ/", "emoji": "🟡", "grammar": "主语 ball 单数，be 动词用 is。", "tip": "颜色形容词放在 be 后作表语。", "tts": true },
+        { "en": "I have a green pen.", "zh": "我有一支绿色的钢笔。", "ipa": "/aɪ hæv ə ɡriːn pen/", "emoji": "🖊️", "grammar": "have 表示有；a 不定指一支。", "tip": "我有 → I have；他有 → He has（三单）。", "tts": true },
+        { "en": "What's this?", "zh": "这是什么？", "ipa": "/wɒts ðɪs/", "emoji": "❓", "grammar": "What's = What is；this 指近处的单数事物。", "tip": "回答 It's a/an + 物品。", "tts": true }
+      ]
+    },
+    {
+      "id": "numbers_qty",
+      "type": "topic",
+      "title": "数字与数量",
+      "emoji": "🔢",
+      "gradeBand": "p3",
+      "desc": "数字、数量与简单的加减",
+      "patterns": ["I have + 数字 + 物品", "How many + 名词复数?", "数字 + and + 数字"],
+      "sentences": [
+        { "en": "I have three books.", "zh": "我有三本书。", "ipa": "/aɪ hæv θriː bʊks/", "emoji": "📚", "grammar": "have 表示拥有；three 后接名词复数 books。", "tip": "可数物品大于 1 要加 -s；❌ three book 是错的。", "tts": true },
+        { "en": "How many cats?", "zh": "多少只猫？", "ipa": "/haʊ ˈmeni kæts/", "emoji": "🐱", "grammar": "How many + 可数名词复数，提问数量。", "tip": "回答用数字 + 复数：Five cats.", "tts": true },
+        { "en": "Ten and five is fifteen.", "zh": "十加五等于十五。", "ipa": "/ten ənd faɪv ɪz ˈfɪftiːn/", "emoji": "➕", "grammar": "and 连接两个数相加；is 表示等于。", "tip": "加法结果用 is；fifteen 拼写注意是 f-i-f-t-e-e-n。", "tts": true },
+        { "en": "I am seven years old.", "zh": "我七岁了。", "ipa": "/aɪ æm ˈsevn jɪəz əʊld/", "emoji": "🎂", "grammar": "years old 表示年龄；I 配 am。", "tip": "问年龄用 How old are you?", "tts": true },
+        { "en": "There are two dogs.", "zh": "有两只狗。", "ipa": "/ðeər ɑːr tuː dɒɡz/", "emoji": "🐶", "grammar": "There are + 复数名词（就近原则）。", "tip": "单数用 There is a dog.", "tts": true },
+        { "en": "What's the number?", "zh": "数字是多少？", "ipa": "/wɒts ðə ˈnʌmbər/", "emoji": "🔢", "grammar": "What's = What is；the number 特指某个数。", "tip": "回答直接说数字。", "tts": true },
+        { "en": "I can count to ten.", "zh": "我能数到十。", "ipa": "/aɪ kæn kaʊnt tə ten/", "emoji": "🔟", "grammar": "can + 动词原形 count；to 表示到。", "tip": "can 后永远接原形，❌ can counts 是错的。", "tts": true },
+        { "en": "Six plus six is twelve.", "zh": "六加六等于十二。", "ipa": "/sɪks plʌs sɪks ɪz twelv/", "emoji": "➕", "grammar": "plus 表示加；结果用 is。", "tip": "twelve 拼写是 t-w-e-l-v-e。", "tts": true }
+      ]
+    },
+    {
+      "id": "family_people",
+      "type": "topic",
+      "title": "家庭与人物",
+      "emoji": "👨‍👩‍👦",
+      "gradeBand": "p3",
+      "desc": "家庭与人物介绍",
+      "patterns": ["This is + 家人", "He/She is + 身份", "Who is + 人?"],
+      "sentences": [
+        { "en": "This is my father.", "zh": "这是我的爸爸。", "ipa": "/ðɪs ɪz maɪ ˈfɑːðər/", "emoji": "👨", "grammar": "This is 用来介绍他人；father 是父亲。", "tip": "口语也常说 dad / daddy。", "tts": true },
+        { "en": "This is my mother.", "zh": "这是我的妈妈。", "ipa": "/ðɪs ɪz maɪ ˈmʌðər/", "emoji": "👩", "grammar": "mother 是母亲；my 表示我的。", "tip": "口语也常说 mom / mummy。", "tts": true },
+        { "en": "She is my sister.", "zh": "她是我的妹妹。", "ipa": "/ʃiː ɪz maɪ ˈsɪstər/", "emoji": "👧", "grammar": "She 指女性单数，配 is；sister 姐妹。", "tip": "男性用 He is my brother.", "tts": true },
+        { "en": "He is my brother.", "zh": "他是我的哥哥。", "ipa": "/hiː ɪz maɪ ˈbrʌðər/", "emoji": "👦", "grammar": "He 指男性单数，配 is；brother 兄弟。", "tip": "男女代词别混：he 男 / she 女。", "tts": true },
+        { "en": "Who is he?", "zh": "他是谁？", "ipa": "/huː ɪz hiː/", "emoji": "❓", "grammar": "Who 提问人；he 男性单数。", "tip": "回答 He is + 名字/身份。", "tts": true },
+        { "en": "I love my family.", "zh": "我爱我的家人。", "ipa": "/aɪ lʌv maɪ ˈfæməli/", "emoji": "❤️", "grammar": "love + 名词；family 作为家人整体时是单数。", "tip": "family 作家人整体时谓语用单数。", "tts": true },
+        { "en": "My grandfather is old.", "zh": "我的爷爷年纪大了。", "ipa": "/maɪ ˈɡrænfɑːðər ɪz əʊld/", "emoji": "👴", "grammar": "grandfather 祖父；old 形容词年老的，is 配单数。", "tip": "口语常称 grandpa。", "tts": true },
+        { "en": "We are a happy family.", "zh": "我们是一个幸福的家庭。", "ipa": "/wiː ɑːr ə ˈhæpi ˈfæməli/", "emoji": "🏠", "grammar": "We 我们，配 are；a 表示一个。", "tip": "we 包括说话人自己。", "tts": true }
+      ]
+    },
+    {
+      "id": "school_class",
+      "type": "topic",
+      "title": "学校与课堂",
+      "emoji": "🏫",
+      "gradeBand": "p3",
+      "desc": "学校课堂常用指令与问答",
+      "patterns": ["Open/Close + 物品", "What's this in English?", "May I + 动词?"],
+      "sentences": [
+        { "en": "Open your book.", "zh": "打开你的书。", "ipa": "/ˈəʊpən jɔːr bʊk/", "emoji": "📖", "grammar": "祈使句以动词原形 Open 开头；your 你的。", "tip": "否定用 Don't open...", "tts": true },
+        { "en": "Close the door.", "zh": "关上门。", "ipa": "/kləʊz ðə dɔːr/", "emoji": "🚪", "grammar": "Close 动词原形开头；the 特指那扇门。", "tip": "door 门；window 窗。", "tts": true },
+        { "en": "What's this in English?", "zh": "这个用英语怎么说？", "ipa": "/wɒts ðɪs ɪn ˈɪŋɡlɪʃ/", "emoji": "🗣️", "grammar": "in English 表示用英语；What's this 问近处事物。", "tip": "回答 It's a/an + 词。", "tts": true },
+        { "en": "May I come in?", "zh": "我可以进来吗？", "ipa": "/meɪ aɪ kʌm ɪn/", "emoji": "🚪", "grammar": "May I + 动词原形，礼貌地请求许可。", "tip": "回答 Yes, please. / Come in, please.", "tts": true },
+        { "en": "Sit down, please.", "zh": "请坐下。", "ipa": "/sɪt daʊn pliːz/", "emoji": "🪑", "grammar": "Sit down 动词短语开头；please 表示礼貌。", "tip": "起立是 Stand up.", "tts": true },
+        { "en": "Listen to the teacher.", "zh": "听老师讲。", "ipa": "/ˈlɪsn tə ðə ˈtiːtʃər/", "emoji": "👩‍🏫", "grammar": "Listen to + 人/物，to 不能省略。", "tip": "❌ Listen the teacher 是错的，必须加 to。", "tts": true },
+        { "en": "Raise your hand.", "zh": "举起你的手。", "ipa": "/reɪz jɔːr hænd/", "emoji": "✋", "grammar": "Raise 动词原形；your hand 你的手。", "tip": "放下手是 Put down your hand.", "tts": true },
+        { "en": "I like my school.", "zh": "我喜欢我的学校。", "ipa": "/aɪ laɪk maɪ skuːl/", "emoji": "🏫", "grammar": "like + 名词；my school 我的学校。", "tip": "school 学校；classroom 教室。", "tts": true }
+      ]
+    },
+    {
+      "id": "time_date",
+      "type": "topic",
+      "title": "时间日期",
+      "emoji": "🕐",
+      "gradeBand": "p4",
+      "desc": "时间与日期的表达",
+      "patterns": ["What time is it?", "It's + 时间", "Today is + 星期"],
+      "sentences": [
+        { "en": "What time is it?", "zh": "几点了？", "ipa": "/wɒt taɪm ɪz ɪt/", "emoji": "🕐", "grammar": "What time 提问钟点；it 指代时间。", "tip": "回答 It's + 数字 o'clock.", "tts": true },
+        { "en": "It's eight o'clock.", "zh": "八点了。", "ipa": "/ɪts eɪt əˈklɒk/", "emoji": "🕗", "grammar": "o'clock 用于整点；It's = It is。", "tip": "非整点说 It's eight ten.（8:10）", "tts": true },
+        { "en": "Today is Monday.", "zh": "今天是星期一。", "ipa": "/təˈdeɪ ɪz ˈmʌndeɪ/", "emoji": "📅", "grammar": "Today 今天；Monday 星期一，首字母大写。", "tip": "星期名词永远大写首字母。", "tts": true },
+        { "en": "My birthday is in June.", "zh": "我的生日在六月。", "ipa": "/maɪ ˈbɜːθdeɪ ɪz ɪn dʒuːn/", "emoji": "🎂", "grammar": "月份前用 in；June 六月。", "tip": "具体某天用 on：on June 1st.", "tts": true },
+        { "en": "It's time for class.", "zh": "上课时间到了。", "ipa": "/ɪts taɪm fɔːr klɑːs/", "emoji": "🔔", "grammar": "It's time for + 名词，表示……时间到。", "tip": "接动词用 It's time to + 原形：to go.", "tts": true },
+        { "en": "We have lunch at twelve.", "zh": "我们十二点吃午饭。", "ipa": "/wiː hæv lʌntʃ ət twelv/", "emoji": "🍱", "grammar": "具体时刻前用 at；have lunch 吃午饭。", "tip": "时间介词：in（月/年）on（某天）at（时刻）。", "tts": true },
+        { "en": "What day is it today?", "zh": "今天星期几？", "ipa": "/wɒt deɪ ɪz ɪt təˈdeɪ/", "emoji": "📆", "grammar": "What day 提问星期；today 今天。", "tip": "回答 It's + 星期.", "tts": true },
+        { "en": "The party is on Sunday.", "zh": "派对在星期日。", "ipa": "/ðə ˈpɑːti ɪz ɒn ˈsʌndeɪ/", "emoji": "🎉", "grammar": "具体星期前用 on；Sunday 星期日。", "tip": "周末 weekend = Saturday + Sunday.", "tts": true }
+      ]
+    },
+    {
+      "id": "food_drink",
+      "type": "topic",
+      "title": "食物与饮料",
+      "emoji": "🍎",
+      "gradeBand": "p3",
+      "desc": "食物饮料与点餐用语",
+      "patterns": ["I'd like + 食物", "Do you like + 食物?", "I'm + 感受"],
+      "sentences": [
+        { "en": "I'd like some water.", "zh": "我想要一些水。", "ipa": "/aɪd laɪk sʌm ˈwɔːtər/", "emoji": "💧", "grammar": "I'd like = I would like，礼貌表达想要；some 一些。", "tip": "water 不可数，不加 -s，也不用 a。", "tts": true },
+        { "en": "Do you like pears?", "zh": "你喜欢梨吗？", "ipa": "/duː juː laɪk peəz/", "emoji": "🍐", "grammar": "一般疑问句 Do + 主语 you + like 原形。", "tip": "肯定答 Yes, I do. 否定 No, I don't.", "tts": true },
+        { "en": "I'm hungry.", "zh": "我饿了。", "ipa": "/aɪm ˈhʌŋɡri/", "emoji": "🍽️", "grammar": "hungry 形容词饿的，I'm = I am。", "tip": "渴了是 I'm thirsty.", "tts": true },
+        { "en": "I like apples.", "zh": "我喜欢苹果。", "ipa": "/aɪ laɪk ˈæplz/", "emoji": "🍎", "grammar": "like + 复数名词；apple 加 -s。", "tip": "泛指一类食物用复数或不可数。", "tts": true },
+        { "en": "An egg for breakfast.", "zh": "一个鸡蛋作早餐。", "ipa": "/ən eɡ fɔːr ˈbrekfəst/", "emoji": "🥚", "grammar": "An 用于元音音素开头的 egg 前；for 表示作为。", "tip": "breakfast 不可数概念，不用 a breakfast 泛指。", "tts": true },
+        { "en": "Can I have juice?", "zh": "我可以喝点果汁吗？", "ipa": "/kæn aɪ hæv dʒuːs/", "emoji": "🧃", "grammar": "Can I + 原形 have，礼貌请求。", "tip": "juice 果汁不可数，不说 a juice（除非指一杯）。", "tts": true },
+        { "en": "The milk is cold.", "zh": "牛奶是凉的。", "ipa": "/ðə mɪlk ɪz kəʊld/", "emoji": "🥛", "grammar": "milk 不可数，谓语用单数 is。", "tip": "不可数名词没有复数形式。", "tts": true },
+        { "en": "No, thank you.", "zh": "不用了，谢谢。", "ipa": "/nəʊ θæŋk juː/", "emoji": "🙅", "grammar": "委婉拒绝的固定客套语。", "tip": "接受用 Yes, please.", "tts": true }
+      ]
+    },
+    {
+      "id": "animals_nature",
+      "type": "topic",
+      "title": "动物与自然",
+      "emoji": "🐼",
+      "gradeBand": "p3",
+      "desc": "动物与自然景物",
+      "patterns": ["Look at + 动物", "It's a/an + 动物", "The + 景物 + is + 形容词"],
+      "sentences": [
+        { "en": "Look at the panda!", "zh": "看那只熊猫！", "ipa": "/lʊk ət ðə ˈpændə/", "emoji": "🐼", "grammar": "Look at + 名词，表示看……；the 特指。", "tip": "at 不能省：❌ Look the panda 是错的。", "tts": true },
+        { "en": "It's a big tree.", "zh": "那是一棵大树。", "ipa": "/ɪts ə bɪɡ triː/", "emoji": "🌳", "grammar": "a 用于辅音音素前；big 形容词修饰 tree。", "tip": "tree 树，复数 trees。", "tts": true },
+        { "en": "The sky is blue.", "zh": "天空是蓝色的。", "ipa": "/ðə skaɪ ɪz bluː/", "emoji": "🔵", "grammar": "sky 单数，配 is；blue 表语形容词。", "tip": "独一无二的事物前用 the：the sun / moon / sky.", "tts": true },
+        { "en": "I see a red bird.", "zh": "我看见一只红色的鸟。", "ipa": "/aɪ siː ə red bɜːd/", "emoji": "🐦", "grammar": "see 看见；a 不定指一只。", "tip": "过去式是 saw（I saw），现在用 see。", "tts": true },
+        { "en": "The cat is small.", "zh": "这只猫很小。", "ipa": "/ðə kæt ɪz smɔːl/", "emoji": "🐱", "grammar": "cat 单数配 is；small 小的。", "tip": "复数 The cats are small.", "tts": true },
+        { "en": "A fish can swim.", "zh": "鱼会游泳。", "ipa": "/ə fɪʃ kæn swɪm/", "emoji": "🐟", "grammar": "can + 原形 swim；a fish 泛指鱼类。", "tip": "fish 单复同形，不用 fishes 表示复数鱼。", "tts": true },
+        { "en": "The sun is hot.", "zh": "太阳很热。", "ipa": "/ðə sʌn ɪz hɒt/", "emoji": "☀️", "grammar": "the sun 独一无二；hot 热的。", "tip": "月亮 the moon，地球 the earth。", "tts": true },
+        { "en": "We love nature.", "zh": "我们热爱大自然。", "ipa": "/wiː lʌv ˈneɪtʃər/", "emoji": "🌿", "grammar": "love + 名词；nature 不可数。", "tip": "nature 前一般不加 a/an。", "tts": true }
+      ]
+    },
+    {
+      "id": "hobbies_activities",
+      "type": "topic",
+      "title": "爱好与活动",
+      "emoji": "⚽",
+      "gradeBand": "p4",
+      "desc": "爱好与日常活动",
+      "patterns": ["I like + 动名词", "Can you + 动词?", "Let's + 动词"],
+      "sentences": [
+        { "en": "I like singing.", "zh": "我喜欢唱歌。", "ipa": "/aɪ laɪk ˈsɪŋɪŋ/", "emoji": "🎤", "grammar": "like + 动名词 singing（动词加 -ing）表示爱好。", "tip": "也可说 I like to sing.", "tts": true },
+        { "en": "Can you swim?", "zh": "你会游泳吗？", "ipa": "/kæn juː swɪm/", "emoji": "🏊", "grammar": "Can you + 原形 swim，询问能力。", "tip": "会 → Yes, I can. 不会 → No, I can't.", "tts": true },
+        { "en": "Let's play football.", "zh": "我们一起踢足球吧。", "ipa": "/lets pleɪ ˈfʊtbɔːl/", "emoji": "⚽", "grammar": "Let's = Let us，后接动词原形 play。", "tip": "提议活动最常用 Let's + 原形。", "tts": true },
+        { "en": "I can draw a picture.", "zh": "我会画一幅画。", "ipa": "/aɪ kæn drɔː ə ˈpɪktʃər/", "emoji": "🎨", "grammar": "can + 原形 draw；a picture 一幅画。", "tip": "draw 画；paint 通常用颜料画。", "tts": true },
+        { "en": "She likes dancing.", "zh": "她喜欢跳舞。", "ipa": "/ʃiː laɪks ˈdɑːnsɪŋ/", "emoji": "💃", "grammar": "三单 she 后 like 加 -s；dancing 动名词。", "tip": "三单 he/she/it 动词加 -s/-es。", "tts": true },
+        { "en": "We go to the park.", "zh": "我们去公园。", "ipa": "/wiː ɡəʊ tə ðə pɑːk/", "emoji": "🌳", "grammar": "go to + 地点；the park 公园。", "tip": "回家是 go home（无 to）。", "tts": true },
+        { "en": "I want to read a book.", "zh": "我想读一本书。", "ipa": "/aɪ wɒnt tə riːd ə bʊk/", "emoji": "📚", "grammar": "want to + 原形 read；to 不能省略。", "tip": "❌ want read 是错的，必须 want to。", "tts": true },
+        { "en": "He plays basketball.", "zh": "他打篮球。", "ipa": "/hiː pleɪz ˈbɑːskɪtbɔːl/", "emoji": "🏀", "grammar": "三单 he 后 play 加 -es（以 y 结尾）；basketball 单数概念。", "tip": "运动前不加 the：play basketball.", "tts": true }
+      ]
+    },
+    {
+      "id": "position_preps",
+      "type": "topic",
+      "title": "方位与介词",
+      "emoji": "🧭",
+      "gradeBand": "p4",
+      "desc": "方位与介词",
+      "patterns": ["The + 物 + is + 介词 + the + 物", "Where is + 物?", "It's + 介词 + 物"],
+      "sentences": [
+        { "en": "The book is on the desk.", "zh": "书在桌子上。", "ipa": "/ðə bʊk ɪz ɒn ðə desk/", "emoji": "📚", "grammar": "on 表示在……上（接触）；desk 书桌单数配 is。", "tip": "在桌子上方悬空用 above，表面接触用 on。", "tts": true },
+        { "en": "Where is my car?", "zh": "我的小汽车在哪里？", "ipa": "/weər ɪz maɪ kɑːr/", "emoji": "🚗", "grammar": "Where 提问地点；my car 单数配 is。", "tip": "复数 Where are my cars?", "tts": true },
+        { "en": "It's next to the box.", "zh": "它在盒子旁边。", "ipa": "/ɪts nekst tə ðə bɒks/", "emoji": "📦", "grammar": "next to 紧挨着；it's = it is。", "tip": "在……里面 in，在……下面 under。", "tts": true },
+        { "en": "The cat is under the chair.", "zh": "猫在椅子下面。", "ipa": "/ðə kæt ɪz ˈʌndər ðə tʃeər/", "emoji": "🪑", "grammar": "under 在……下方；chair 单数配 is。", "tip": "上面 on / 下面 under / 旁边 next to。", "tts": true },
+        { "en": "The ball is in the box.", "zh": "球在盒子里。", "ipa": "/ðə bɔːl ɪz ɪn ðə bɒks/", "emoji": "📦", "grammar": "in 在……内部；box 单数配 is。", "tip": "into 强调进入动作，in 表静态位置。", "tts": true },
+        { "en": "The picture is above the bed.", "zh": "画在床的上方。", "ipa": "/ðə ˈpɪktʃər ɪz əˈbʌv ðə bed/", "emoji": "🛏️", "grammar": "above 在正上方（不接触）；bed 单数。", "tip": "over 也表上方，常指垂直覆盖。", "tts": true },
+        { "en": "Put it on the table.", "zh": "把它放在桌上。", "ipa": "/pʊt ɪt ɒn ðə ˈteɪbl/", "emoji": "🪟", "grammar": "祈使句 Put + 宾语 it + 介词短语。", "tip": "put 后接宾语再接地点。", "tts": true },
+        { "en": "The school is near my home.", "zh": "学校在我家附近。", "ipa": "/ðə skuːl ɪz nɪər maɪ həʊm/", "emoji": "🏠", "grammar": "near 在……附近；my home 我的家。", "tip": "far from 表示离……远。", "tts": true }
+      ]
+    },
+    {
+      "id": "be_verbs",
+      "type": "grammar",
+      "title": "be 动词与代词",
+      "emoji": "🔤",
+      "gradeBand": "p3",
+      "desc": "be 动词 am/is/are 与代词搭配",
+      "patterns": ["I am / He-She-It is / We-You-They are", "主语 + am/is/are + 表语"],
+      "sentences": [
+        { "en": "I am a student.", "zh": "我是一名学生。", "ipa": "/aɪ æm ə ˈstjuːdnt/", "emoji": "🧑‍🎓", "grammar": "I 永远配 am；a student 单数表语。", "tip": "❌ I is 是错的；am 只跟 I。", "tts": true },
+        { "en": "He is my brother.", "zh": "他是我的哥哥。", "ipa": "/hiː ɪz maɪ ˈbrʌðər/", "emoji": "👦", "grammar": "单数男性 he 配 is。", "tip": "三单代词 he/she/it 都用 is。", "tts": true },
+        { "en": "She is a teacher.", "zh": "她是一名老师。", "ipa": "/ʃiː ɪz ə ˈtiːtʃər/", "emoji": "👩", "grammar": "单数女性 she 配 is；teacher 前用 a。", "tip": "职业前加 a/an：a teacher.", "tts": true },
+        { "en": "It is a cat.", "zh": "它是一只猫。", "ipa": "/ɪt ɪz ə kæt/", "emoji": "🐱", "grammar": "it 指代动物/事物，配 is。", "tip": "不知性别的动物用 it。", "tts": true },
+        { "en": "You are my friend.", "zh": "你是我的朋友。", "ipa": "/juː ɑːr maɪ frend/", "emoji": "🤝", "grammar": "you 单复数都配 are。", "tip": "we/they/you 都用 are。", "tts": true },
+        { "en": "We are friends.", "zh": "我们是朋友。", "ipa": "/wiː ɑːr frendz/", "emoji": "👯", "grammar": "we 复数配 are；friend 加 -s。", "tip": "多人用复数 friends。", "tts": true },
+        { "en": "They are students.", "zh": "他们是学生。", "ipa": "/ðeɪ ɑːr ˈstjuːdnts/", "emoji": "🧑‍🎓", "grammar": "they 复数配 are；student 加 -s。", "tip": "they 可指他/她/它们。", "tts": true },
+        { "en": "Are you happy?", "zh": "你开心吗？", "ipa": "/ɑːr juː ˈhæpi/", "emoji": "😊", "grammar": "疑问句 be 提前：Are + you + 表语。", "tip": "肯定答 Yes, I am. 否定 No, I'm not.", "tts": true }
+      ]
+    },
+    {
+      "id": "modals",
+      "type": "grammar",
+      "title": "情态动词 can/must/should",
+      "emoji": "💪",
+      "gradeBand": "p4",
+      "desc": "情态动词 can/must/should 的用法",
+      "patterns": ["can/must/should + 动词原形", "主语 + can/must/should + 动原"],
+      "sentences": [
+        { "en": "I can ride a bike.", "zh": "我会骑自行车。", "ipa": "/aɪ kæn raɪd ə baɪk/", "emoji": "🚲", "grammar": "can + 原形 ride，表示能力会。", "tip": "can 后永远接原形，❌ can rides 是错的。", "tts": true },
+        { "en": "You must wear a coat.", "zh": "你必须穿外套。", "ipa": "/juː mʌst weər ə kəʊt/", "emoji": "🧥", "grammar": "must + 原形 wear，表示必须。", "tip": "must 的否定 mustn't 表示禁止。", "tts": true },
+        { "en": "We should eat vegetables.", "zh": "我们应该吃蔬菜。", "ipa": "/wiː ʃʊd iːt ˈvedʒtəblz/", "emoji": "🥦", "grammar": "should + 原形 eat，表示应该。", "tip": "should 比 must 语气弱。", "tts": true },
+        { "en": "He can swim fast.", "zh": "他能游得很快。", "ipa": "/hiː kæn swɪm fɑːst/", "emoji": "🏊", "grammar": "三单 he 后 can 不变（情态动词无三单）；fast 副词。", "tip": "情态动词 can/must/should 永远不 >加 -s。", "tts": true },
+        { "en": "Can she dance?", "zh": "她会跳舞吗？", "ipa": "/kæn ʃiː dɑːns/", "emoji": "💃", "grammar": "疑问句 Can + she + 原形 dance。", "tip": "肯定 Yes, she can.", "tts": true },
+        { "en": "I must go home now.", "zh": "我现在必须回家了。", "ipa": "/aɪ mʌst ɡəʊ həʊm naʊ/", "emoji": "🏠", "grammar": "must + go 原形；now 时间状语。", "tip": "go home 不加 to。", "tts": true },
+        { "en": "They should be quiet.", "zh": "他们应该安静。", "ipa": "/ðeɪ ʃʊd biː ˈkwaɪət/", "emoji": "🤫", "grammar": "should + be 原形；quiet 形容词。", "tip": "be 也是原形，跟在 should 后。", "tts": true },
+        { "en": "You can do it!", "zh": "你能做到！", "ipa": "/juː kæn duː ɪt/", "emoji": "💡", "grammar": "can + do 原形；it 指代那件事。", "tip": "鼓励用语，do 用原形。", "tts": true }
+      ]
+    },
+    {
+      "id": "there_be",
+      "type": "grammar",
+      "title": "There be 存在句",
+      "emoji": "📍",
+      "gradeBand": "p4",
+      "desc": "There be 存在句与就近原则",
+      "patterns": ["There is + 单数", "There are + 复数", "Is/Are there + 名词?"],
+      "sentences": [
+        { "en": "There is a book on the desk.", "zh": "桌子上有一本书。", "ipa": "/ðeər ɪz ə bʊk ɒn ðə desk/", "emoji": "📖", "grammar": "There is + 单数名词，表示存在有。", "tip": "句首 There 不表示那里，是固定句式。", "tts": true },
+        { "en": "There are two cats.", "zh": "有两只猫。", "ipa": "/ðeər ɑːr tuː kæts/", "emoji": "🐱", "grammar": "There are + 复数名词。", "tip": "复数用 are，单数用 is。", "tts": true },
+        { "en": "Is there a park near here?", "zh": "这附近有公园吗？", "ipa": "/ɪz ðeər ə pɑːk nɪər hɪər/", "emoji": "🌳", "grammar": "单数疑问 Is there + a + 名词。", "tip": "回答 Yes, there is. / No, there isn't.", "tts": true },
+        { "en": "Are there any apples?", "zh": "有一些苹果吗？", "ipa": "/ɑːr ðeər ˈeni ˈæplz/", "emoji": "🍎", "grammar": "复数疑问 Are there + any + 复数。", "tip": "疑问/否定用 any，肯定用 some。", "tts": true },
+        { "en": "There is some milk.", "zh": "有一些牛奶。", "ipa": "/ðeər ɪz sʌm mɪlk/", "emoji": "🥛", "grammar": "milk 不可数，视为单数，用 There is。", "tip": "不可数名词永远配 is / a little。", "tts": true },
+        { "en": "There are three dogs in the garden.", "zh": "花园里有三只狗。", "ipa": "/ðeər ɑːr θriː dɒɡz ɪn ðə ˈɡɑːdn/", "emoji": "🐶", "grammar": "复数 dogs 配 There are；in the garden 地点。", "tip": "地点放句末。", "tts": true },
+        { "en": "There is a pen and two books.", "zh": "有一支笔和两本书。", "ipa": "/ðeər ɪz ə pen ənd tuː bʊks/", "emoji": "🖊️", "grammar": "就近原则——靠近的 a pen 单数，用 There is。", "tip": "多个主语看第一个（最近的）决定单复。", "tts": true },
+        { "en": "There isn't a bank.", "zh": "没有银行。", "ipa": "/ðeər ˈɪznt ə bæŋk/", "emoji": "🏦", "grammar": "单数否定 There isn't + a + 名词。", "tip": "复数否定 There aren't any...", "tts": true }
+      ]
+    },
+    {
+      "id": "imperatives",
+      "type": "grammar",
+      "title": "祈使句",
+      "emoji": "📣",
+      "gradeBand": "p3",
+      "desc": "祈使句（命令/请求/建议）",
+      "patterns": ["动词原形 + 其他", "Don't + 动词原形", "Please + 动词原形"],
+      "sentences": [
+        { "en": "Open the door.", "zh": "打开门。", "ipa": "/ˈəʊpən ðə dɔːr/", "emoji": "🚪", "grammar": "祈使句以动词原形 Open 开头，省略主语 you。", "tip": "对象是你，但不说出 you。", "tts": true },
+        { "en": "Don't run in class.", "zh": "别在教室里跑。", "ipa": "/dəʊnt rʌn ɪn klɑːs/", "emoji": "🏃", "grammar": "否定祈使 Don't + 原形 run。", "tip": "❌ Don't to run 是错的，Don't 后接原形。", "tts": true },
+        { "en": "Be quiet, please.", "zh": "请安静。", "ipa": "/biː ˈkwaɪət pliːz/", "emoji": "🤫", "grammar": "be 原形开头（be 型祈使）；please 礼貌。", "tip": "Be + 形容词 表示保持……状态。", "tts": true },
+        { "en": "Please sit down.", "zh": "请坐下。", "ipa": "/pliːz sɪt daʊn/", "emoji": "🪑", "grammar": "Please 可放句首或句尾，后接原形。", "tip": "放句尾时前加逗号：Sit down, please.", "tts": true },
+        { "en": "Close your eyes.", "zh": "闭上你的眼睛。", "ipa": "/kləʊz jɔːr aɪz/", "emoji": "👀", "grammar": "Close 原形开头；eyes 复数。", "tip": "eye 单数，双眼用 eyes。", "tts": true },
+        { "en": "Let me help you.", "zh": "让我来帮你。", "ipa": "/let miː help juː/", "emoji": "🤝", "grammar": "Let + 宾语 me + 原形 help。", "tip": "Let's 是 Let us（咱们），Let me 是让我。", "tts": true },
+        { "en": "Don't be late.", "zh": "别迟到。", "ipa": "/dəʊnt biː leɪt/", "emoji": "⏰", "grammar": "Don't + be + 形容词 late。", "tip": "be 型否定也要加 Don't。", "tts": true },
+        { "en": "Read after me.", "zh": "跟我读。", "ipa": "/riːd ˈɑːftər miː/", "emoji": "📖", "grammar": "Read 原形开头；after me 跟我。", "tip": "after 表示在……之后。", "tts": true }
+      ]
+    },
+    {
+      "id": "questions",
+      "type": "grammar",
+      "title": "疑问句",
+      "emoji": "❓",
+      "gradeBand": "p3",
+      "desc": "疑问句 what/where/who/why/how",
+      "patterns": ["What/Where/Who/Why/How + 助动词 + 主语?", "特殊疑问词 + 句子"],
+      "sentences": [
+        { "en": "What is this?", "zh": "这是什么？", "ipa": "/wɒt ɪz ðɪs/", "emoji": "❓", "grammar": "What + is + this，What 提问事物。", "tip": "回答 It's a/an + 物。", "tts": true },
+        { "en": "Where do you live?", "zh": "你住在哪里？", "ipa": "/weər duː juː lɪv/", "emoji": "🏠", "grammar": "Where + do + you + 原形 live，提问地点。", "tip": "三单 Where does he live?", "tts": true },
+        { "en": "Who is that boy?", "zh": "那个男孩是谁？", "ipa": "/huː ɪz ðæt bɔɪ/", "emoji": "👦", "grammar": "Who + is + 单数名词，提问人。", "tip": "回答 He is + 名字。", "tts": true },
+        { "en": "Why do you like pandas?", "zh": "你为什么喜欢熊猫？", "ipa": "/waɪ duː juː laɪk ˈpændəz/", "emoji": "🐼", "grammar": "Why + do + you + 原形 like，提问原因。", "tip": "回答 Because + 原因。", "tts": true },
+        { "en": "How do you go to school?", "zh": "你怎么去上学？", "ipa": "/haʊ duː juː ɡəʊ tə skuːl/", "emoji": "🚌", "grammar": "How 提问方式；do + you + 原形 go。", "tip": "回答 By bus / On foot.", "tts": true },
+        { "en": "What color do you like?", "zh": "你喜欢什么颜色？", "ipa": "/wɒt ˈkʌlər duː juː laɪk/", "emoji": "🎨", "grammar": "What color + do + you + like。", "tip": "回答 I like + 颜色.", "tts": true },
+        { "en": "When is your birthday?", "zh": "你的生日是什么时候？", "ipa": "/wen ɪz jɔːr ˈbɜːθdeɪ/", "emoji": "🎂", "grammar": "When 提问时间；is 配单数 birthday。", "tip": "回答 It's in/on + 时间.", "tts": true },
+        { "en": "How old are you?", "zh": "你几岁了？", "ipa": "/haʊ əʊld ɑːr juː/", "emoji": "🎂", "grammar": "How old 提问年龄；are 配 you。", "tip": "回答 I'm + 数字 + years old.", "tts": true }
+      ]
+    },
+    {
+      "id": "present_simple",
+      "type": "grammar",
+      "title": "一般现在时",
+      "emoji": "🔁",
+      "gradeBand": "p5",
+      "desc": "一般现在时（三单、频度、否定疑问）",
+      "patterns": ["主语 + 动词原形 / 三单 -s", "don't/doesn't + 原形", "Do/Does + 主语 + 原形?"],
+      "sentences": [
+        { "en": "She goes to school by bus.", "zh": "她乘公交上学。", "ipa": "/ʃiː ɡəʊz tə skuːl baɪ bʌs/", "emoji": "🚌", "grammar": "三单 she 后 go 加 -es（以 o 结尾）；by bus 方式。", "tip": "三单 he/she/it 动词加 -s/-es。", "tts": true },
+        { "en": "I eat an apple every day.", "zh": "我每天吃一个苹果。", "ipa": "/aɪ iːt ən ˈæpl ˈevri deɪ/", "emoji": "🍎", "grammar": "第一人称 I 用原形 eat；every day 表示频率。", "tip": "习惯用一般现在时。", "tts": true },
+        { "en": "He doesn't like tea.", "zh": "他不喜欢茶。", "ipa": "/hiː ˈdʌznt laɪk tiː/", "emoji": "🍵", "grammar": "三单否定 doesn't + 原形 like（like 去 -s）。", "tip": "doesn't 后动词必用原形。", "tts": true },
+        { "en": "They play football on Sundays.", "zh": "他们星期天踢足球。", "ipa": "/ðeɪ pleɪ ˈfʊtbɔːl ɒn ˈsʌndeɪz/", "emoji": "⚽", "grammar": "复数 they 用原形 play；on Sundays 每个周日。", "tip": "星期复数表示每逢。", "tts": true },
+        { "en": "Do you like music?", "zh": "你喜欢音乐吗？", "ipa": "/duː juː laɪk ˈmjuːzɪk/", "emoji": "🎵", "grammar": "疑问 Do + you + 原形 like。", "tip": "三单用 Does she like...?", "tts": true },
+        { "en": "The sun rises in the east.", "zh": "太阳从东方升起。", "ipa": "/ðə sʌn ˈraɪzɪz ɪn ði iːst/", "emoji": "🌅", "grammar": "真理用一般现在时；三单 rises。", "tip": "客观真理永远用一般现在时。", "tts": true },
+        { "en": "My father watches TV at night.", "zh": "我爸爸晚上看电视。", "ipa": "/maɪ ˈfɑːðər ˈwɒtʃɪz ˌtiːˈviː ət naɪt/", "emoji": "📺", "grammar": "三单 watch 以 ch 结尾加 -es；at night 晚上。", "tip": "以 s/x/ch/sh/o 结尾三单加 -es。", "tts": true },
+        { "en": "We don't have a dog.", "zh": "我们没有狗。", "ipa": "/wiː dəʊnt hæv ə dɒɡ/", "emoji": "🐕", "grammar": "复数否定 don't + 原形 have。", "tip": "have 三单是 has；否定 doesn't have。", "tts": true }
+      ]
+    },
+    {
+      "id": "present_cont",
+      "type": "grammar",
+      "title": "现在进行时",
+      "emoji": "⏳",
+      "gradeBand": "p5",
+      "desc": "现在进行时 am/is/are + doing",
+      "patterns": ["主语 + am/is/are + 动词-ing", "now / look! 为标志"],
+      "sentences": [
+        { "en": "I am reading a book.", "zh": "我正在读书。", "ipa": "/aɪ æm ˈriːdɪŋ ə bʊk/", "emoji": "📖", "grammar": "主语 I + am + read 的 -ing；表现在进行。", "tip": "易漏 be：❌ I reading 错，必须 I am reading.", "tts": true },
+        { "en": "She is watching TV.", "zh": "她正在看电视。", "ipa": "/ʃiː ɪz ˈwɒtʃɪŋ ˌtiːˈviː/", "emoji": "📺", "grammar": "三单 she + is + watch-ing。", "tip": "watch 去 ch 加 -ing：watching.", "tts": true },
+        { "en": "They are playing football.", "zh": "他们正在踢足球。", "ipa": "/ðeɪ ɑːr ˈpleɪɪŋ ˈfʊtbɔːl/", "emoji": "⚽", "grammar": "复数 they + are + play-ing。", "tip": "进行时必须带 be + ing，缺一不可。", "tts": true },
+        { "en": "Look! The bird is flying.", "zh": "看！鸟正在飞。", "ipa": "/lʊk ðə bɜːd ɪz ˈflaɪɪŋ/", "emoji": "🐦", "grammar": "Look! 提示此刻正在发生；is flying。", "tip": "去 e 加 -ing：fly → flying.", "tts": true },
+        { "en": "He is eating an egg.", "zh": "他正在吃鸡蛋。", "ipa": "/hiː ɪz ˈiːtɪŋ ən eɡ/", "emoji": "🥚", "grammar": "三单 he + is + eat-ing；an egg 一个蛋。", "tip": "直接加 -ing：eating（非双写）。", "tts": true },
+        { "en": "We are not sleeping.", "zh": "我们没在睡觉。", "ipa": "/wiː ɑːr nɒt ˈsliːpɪŋ/", "emoji": "😴", "grammar": "进行时否定 be + not + -ing。", "tip": "缩略 We aren't sleeping.", "tts": true },
+        { "en": "Is she crying?", "zh": "她在哭吗？", "ipa": "/ɪz ʃiː ˈkraɪɪŋ/", "emoji": "😢", "grammar": "疑问 be 提前：Is + she + crying。", "tip": "回答 Yes, she is. / No, she isn't.", "tts": true },
+        { "en": "The children are running.", "zh": "孩子们正在跑。", "ipa": "/ðə ˈtʃɪldrən ɑːr ˈrʌnɪŋ/", "emoji": "🏃", "grammar": "children 复数配 are；run 双写 n 加 -ing。", "tip": "重读闭音节结尾双写末字母：run → running.", "tts": true }
+      ]
+    },
+    {
+      "id": "past_simple",
+      "type": "grammar",
+      "title": "一般过去时",
+      "emoji": "🕰️",
+      "gradeBand": "p6",
+      "desc": "一般过去时（规则/不规则过去式）",
+      "patterns": ["主语 + 动词过去式", "Did + 主语 + 原形?", "didn't + 原形"],
+      "sentences": [
+        { "en": "I went to the park yesterday.", "zh": "我昨天去了公园。", "ipa": "/aɪ went tə ðə pɑːk ˈjestədeɪ/", "emoji": "🌳", "grammar": "go 的不规则过去式 went；yesterday 昨天。", "tip": "过去式不随人称变：he went 也是 went。", "tts": true },
+        { "en": "He played basketball.", "zh": "他打了篮球。", "ipa": "/hiː pleɪd ˈbɑːskɪtbɔːl/", "emoji": "🏀", "grammar": "规则动词 play + -ed → played。", "tip": "过去式动词不再加 -s（played 已是过去）。", "tts": true },
+        { "en": "Did you watch the film?", "zh": "你看了那部电影吗？", "ipa": "/dɪd juː wɒtʃ ðə fɪlm/", "emoji": "🎬", "grammar": "过去疑问 Did + 主语 + 原形 watch。", "tip": "Did 后动词用原形，❌ watched 错。", "tts": true },
+        { "en": "She didn't like the cake.", "zh": "她不喜欢那个蛋糕。", "ipa": "/ʃiː ˈdɪdnt laɪk ðə keɪk/", "emoji": "🍰", "grammar": "过去否定 didn't + 原形 like。", "tip": "didn't 后动词用原形。", "tts": true },
+        { "en": "We ate noodles for lunch.", "zh": "我们午饭吃了面条。", "ipa": "/wiː eɪt ˈnuːdlz fɔːr lʌntʃ/", "emoji": "🍜", "grammar": "eat 不规则过去式 ate；for lunch 作午饭。", "tip": "eat → ate → eaten（完成时用 eaten）。", "tts": true },
+        { "en": "They were at home.", "zh": "他们当时在家。", "ipa": "/ðeɪ wɜːr ət həʊm/", "emoji": "🏠", "grammar": "are 的过去式 were；at home 在家。", "tip": "am/is 过去式 was，are 过去式 were。", "tts": true },
+        { "en": "I saw a big dog.", "zh": "我看见一只大狗。", "ipa": "/aɪ sɔː ə bɪɡ dɒɡ/", "emoji": "🐕", "grammar": "see 不规则过去式 saw。", "tip": "see → saw → seen.", "tts": true },
+        { "en": "He bought a book.", "zh": "他买了一本书。", "ipa": "/hiː bɔːt ə bʊk/", "emoji": "📚", "grammar": "buy 不规则过去式 bought。", "tip": "过去式 bought 含不发音的 -gh。", "tts": true }
+      ]
+    },
+    {
+      "id": "future_simple",
+      "type": "grammar",
+      "title": "一般将来时",
+      "emoji": "🚀",
+      "gradeBand": "p6",
+      "desc": "一般将来时 will / be going to",
+      "patterns": ["will + 动词原形", "be going to + 动词原形"],
+      "sentences": [
+        { "en": "I will go to Beijing.", "zh": "我将去北京。", "ipa": "/aɪ wɪl ɡəʊ tə ˈbeɪdʒɪŋ/", "emoji": "🏙️", "grammar": "will + 原形 go 表示将来。", "tip": "will 可用于所有人称，后接原形。", "tts": true },
+        { "en": "She is going to read a book.", "zh": "她打算读一本书。", "ipa": "/ʃiː ɪz ˈɡəʊɪŋ tə riːd ə bʊk/", "emoji": "📖", "grammar": "be going to + 原形 read，表示打算/计划。", "tip": "is 随主语变：I am / He is / They are going to.", "tts": true },
+        { "en": "We are going to have a party.", "zh": "我们要举办派对。", "ipa": "/wiː ɑːr ˈɡəʊɪŋ tə hæv ə ˈpɑːti/", "emoji": "🎉", "grammar": "are going to + have；have a party 办派对。", "tip": "going to 更强调事先打算。", "tts": true },
+        { "en": "He will be a doctor.", "zh": "他将成为一名医生。", "ipa": "/hiː wɪl biː ə ˈdɒktər/", "emoji": "🩺", "grammar": "will + be 原形；a doctor 职业。", "tip": "will be 表示将来状态。", "tts": true },
+        { "en": "Will it rain tomorrow?", "zh": "明天会下雨吗？", "ipa": "/wɪl ɪt reɪn təˈmɒrəʊ/", "emoji": "🌧️", "grammar": "将来疑问 Will + it + 原形 rain。", "tip": "回答 Yes, it will.", "tts": true },
+        { "en": "I won't eat candy.", "zh": "我不会吃糖果。", "ipa": "/aɪ wəʊnt iːt ˈkændi/", "emoji": "🍬", "grammar": "will not 缩略 won't + 原形 eat。", "tip": "won't = will not，后接原形。", "tts": true },
+        { "en": "They will visit their grandma.", "zh": "他们将要去看望奶奶。", "ipa": "/ðeɪ wɪl ˈvɪzɪt ðeər ˈɡrænmɑː/", "emoji": "👵", "grammar": "will + 原形 visit；their 他们的。", "tip": "三单代词不影响 will（will 无三单）。", "tts": true },
+        { "en": "Are you going to swim?", "zh": "你打算去游泳吗？", "ipa": "/ɑːr juː ˈɡəʊɪŋ tə swɪm/", "emoji": "🏊", "grammar": "be going to 疑问 be 提前：Are you going to + swim。", "tip": "回答 Yes, I am.", "tts": true }
+      ]
+    },
+    {
+      "id": "comparatives",
+      "type": "grammar",
+      "title": "比较级与最高级",
+      "emoji": "📏",
+      "gradeBand": "p6",
+      "desc": "比较级与最高级",
+      "patterns": ["A + be + 形容词 -er + than B", "A + be + the + 形容词 -est", "more/most + 多音节形副"],
+      "sentences": [
+        { "en": "Tom is taller than me.", "zh": "汤姆比我高。", "ipa": "/tɒm ɪz ˈtɔːlər ðæn miː/", "emoji": "📏", "grammar": "单音节 tall 加 -er 变比较级；than 引出比较对象。", "tip": "以 -er 结尾形容词直接加 -er：tall → taller.", "tts": true },
+        { "en": "This apple is bigger.", "zh": "这个苹果更大。", "ipa": "/ðɪs ˈæpl ɪz ˈbɪɡər/", "emoji": "🍎", "grammar": "big 双写 g 加 -er（重读闭音节）；bigger 比较级。", "tip": "大 bigger，最大 biggest。", "tts": true },
+        { "en": "He is the tallest boy.", "zh": "他是最高的男孩。", "ipa": "/hiː ɪz ðə ˈtɔːlɪst bɔɪ/", "emoji": "🧒", "grammar": "tall 加 -est 变最高级；the 最高级前必加。", "tip": "最高级前一般加 the。", "tts": true },
+        { "en": "She is more careful.", "zh": "她更细心。", "ipa": "/ʃiː ɪz mɔːr ˈkeəfl/", "emoji": "🧐", "grammar": "多音节 careful 用 more 构成比较级。", "tip": "长词用 more/most，不自己加 -er。", "tts": true },
+        { "en": "My bag is heavier than yours.", "zh": "我的书包比你的重。", "ipa": "/maɪ bæɡ ɪz ˈheviər ðæn jɔːz/", "emoji": "🎒", "grammar": "heavy 变 y 为 i 加 -er：heavier；yours 名词性物主代词。", "tip": "辅音+y 结尾变 i 加 -er/-est。", "tts": true },
+        { "en": "This is the best cake.", "zh": "这是最好的蛋糕。", "ipa": "/ðɪs ɪz ðə best keɪk/", "emoji": "🍰", "grammar": "good/well 不规则最高级 best；the 必加。", "tip": "good → better → best（不规则）。", "tts": true },
+        { "en": "Cats run faster than dogs.", "zh": "猫比狗跑得快。", "ipa": "/kæts rʌn ˈfɑːstər ðæn dɒɡz/", "emoji": "🐱", "grammar": "fast 规则加 -er；faster 副词比较级修饰 run。", "tip": "副词比较级也用 -er（fast → faster）。", "tts": true },
+        { "en": "He is the most popular student.", "zh": "他是最受欢迎的学生。", "ipa": "/hiː ɪz ðə məʊst ˈpɒpjələr ˈstjuːdnt/", "emoji": "⭐", "grammar": "多音节 popular 用 most 构成最高级。", "tip": "most + 原级，前加 the。", "tts": true }
+      ]
+    },
+    {
+      "id": "present_perfect",
+      "type": "grammar",
+      "title": "现在完成时（衔接）",
+      "emoji": "✅",
+      "gradeBand": "g7",
+      "desc": "现在完成时 have/has + done",
+      "patterns": ["have/has + 过去分词", "ever / never / just"],
+      "sentences": [
+        { "en": "I have finished my homework.", "zh": "我已经做完作业了。", "ipa": "/aɪ hæv ˈfɪnɪʃt maɪ ˈhəʊmwɜːk/", "emoji": "📝", "grammar": "have + finished（finish 过去分词）；表现在完成。", "tip": "第一/二/三人称复数用 have，三单用 has.", "tts": true },
+        { "en": "He has gone to school.", "zh": "他去学校了（还没回）。", "ipa": "/hiː hæz ɡɒn tə skuːl/", "emoji": "🏫", "grammar": "三单 has + gone（go 的过去分词）。", "tip": "gone 表示去了未归；been 表示去过已回.", "tts": true },
+        { "en": "Have you ever been to Beijing?", "zh": "你去过北京吗？", "ipa": "/hæv juː ˈevər biːn tə ˈbeɪdʒɪŋ/", "emoji": "🏙️", "grammar": "ever 曾；Have you been to + 地点。", "tip": "been to 表示去过（经历）。", "tts": true },
+        { "en": "She hasn't eaten breakfast.", "zh": "她还没吃早饭。", "ipa": "/ʃiː ˈhæznt ˈiːtn ˈbrekfəst/", "emoji": "🥐", "grammar": "三单否定 hasn't + 过去分词 eaten。", "tip": "hasn't = has not，后接过去分词。", "tts": true },
+        { "en": "We have just arrived.", "zh": "我们刚刚到达。", "ipa": "/wiː hæv dʒʌst əˈraɪvd/", "emoji": "✈️", "grammar": "just 刚刚，用于完成时；have + arrived。", "tip": "just 常放 have 和过去分词之间。", "tts": true },
+        { "en": "I have never seen snow.", "zh": "我从未见过雪。", "ipa": "/aɪ hæv ˈnevər siːn snəʊ/", "emoji": "❄️", "grammar": "never 从未；have + seen（see 过去分词）。", "tip": "seen 不单独作谓语，必配 have/has.", "tts": true },
+        { "en": "Has she read this book?", "zh": "她读过这本书吗？", "ipa": "/hæz ʃiː red ðɪs bʊk/", "emoji": "📚", "grammar": "三单疑问 Has + she + 过去分词 read。", "tip": "read 过去分词拼写同原形，读音 /red/.", "tts": true },
+        { "en": "They have lived here for 3 years.", "zh": "他们已在这里住了三年。", "ipa": "/ðeɪ hæv lɪvd hɪər fɔːr θriː jɪəz/", "emoji": "🏠", "grammar": "for + 时间段，配完成时；have + lived。", "tip": "since + 时间点（since 2020）.", "tts": true }
+      ]
+    },
+    {
+      "id": "clauses",
+      "type": "grammar",
+      "title": "从句入门（衔接）",
+      "emoji": "🔗",
+      "gradeBand": "g8",
+      "desc": "if 条件句与 that 宾语从句",
+      "patterns": ["If + 一般现在时, 主句", "I know (that) + 句子"],
+      "sentences": [
+        { "en": "If it rains, we stay at home.", "zh": "如果下雨，我们待在家。", "ipa": "/ɪf ɪt reɪnz wiː steɪ ət həʊm/", "emoji": "🌧️", "grammar": "if 条件句，条件用一般现在时 rains 表将来。", "tip": "if 从句不用 will 表条件：❌ If it will rain 错.", "tts": true },
+        { "en": "I know that he is honest.", "zh": "我知道他是诚实的。", "ipa": "/aɪ nəʊ ðæt hiː ɪz ˈɒnɪst/", "emoji": "🤝", "grammar": "that 引导宾语从句，that 可省略；is honest 作 know 的宾语。", "tip": "宾语从句时态随主句。", "tts": true },
+        { "en": "If you are hungry, eat something.", "zh": "如果你饿了，吃点东西。", "ipa": "/ɪf juː ɑːr ˈhʌŋɡri iːt ˈsʌmθɪŋ/", "emoji": "🍎", "grammar": "if 条件句；主句祈使 eat 原形。", "tip": "主句可用将来时或祈使。", "tts": true },
+        { "en": "She says that she likes music.", "zh": "她说她喜欢音乐。", "ipa": "/ʃiː sez ðæt ʃiː laɪks ˈmjuːzɪk/", "emoji": "🎵", "grammar": "that 引导宾语；likes 三单。", "tip": "say 后 that 从句说明说话内容。", "tts": true },
+        { "en": "We will go if it is sunny.", "zh": "如果天晴我们就去。", "ipa": "/wiː wɪl ɡəʊ ɪf ɪt ɪz ˈsʌni/", "emoji": "☀️", "grammar": "主句将来时 will go；if 从句现一单 is。", "tip": "主将从现——主句将来，if 从句现在时。", "tts": true },
+        { "en": "I think that English is fun.", "zh": "我觉得英语很有趣。", "ipa": "/aɪ θɪŋk ðæt ˈɪŋɡlɪʃ ɪz fʌn/", "emoji": "🔤", "grammar": "that 引导宾语从句；is fun 作 think 宾语。", "tip": "think 后 that 常省略。", "tts": true },
+        { "en": "If he studies hard, he will pass.", "zh": "如果他努力学习，就会及格。", "ipa": "/ɪf hiː ˈstʌdiz hɑːd hiː wɪl pɑːs/", "emoji": "📚", "grammar": "if 从句现一单 studies（三单）；主句 will pass。", "tip": "条件从句三单动词加 -es。", "tts": true },
+        { "en": "The teacher knows that we are ready.", "zh": "老师知道我们准备好了。", "ipa": "/ðə ˈtiːtʃər nəʊz ðæt wiː ɑːr ˈredi/", "emoji": "✅", "grammar": "that 引导宾语；we are ready 从句。", "tip": "主句 knows 三单，从句时态一致。", "tts": true }
+      ]
+    }
+  ]
+}

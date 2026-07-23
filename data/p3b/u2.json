@@ -1,0 +1,151 @@
+{
+  "book": "p3b",
+  "unit": "u2",
+  "title": "Unit 2 My family",
+  "subtitle": "家人 · 称呼 · 介绍",
+  "words": [
+    {
+      "en": "father",
+      "zh": "爸爸",
+      "ph": "/ˈfɑːðə(r)/",
+      "phonics": "fa-ther",
+      "ex": "This is my father.",
+      "exzh": "这是我的爸爸。"
+    },
+    {
+      "en": "mother",
+      "zh": "妈妈",
+      "ph": "/ˈmʌðə(r)/",
+      "phonics": "mo-ther",
+      "ex": "This is my mother.",
+      "exzh": "这是我的妈妈。"
+    },
+    {
+      "en": "man",
+      "zh": "男人",
+      "ph": "/mæn/",
+      "phonics": "m-an",
+      "ex": "That man is tall.",
+      "exzh": "那个男人很高。"
+    },
+    {
+      "en": "woman",
+      "zh": "女人",
+      "ph": "/ˈwʊmən/",
+      "phonics": "wo-man",
+      "ex": "That woman is my teacher.",
+      "exzh": "那位女士是我的老师。"
+    },
+    {
+      "en": "grandfather",
+      "zh": "爷爷",
+      "ph": "/ˈɡrænfɑːðə(r)/",
+      "phonics": "grand-fa-ther",
+      "ex": "My grandfather is old.",
+      "exzh": "我的爷爷年纪大了。"
+    },
+    {
+      "en": "grandmother",
+      "zh": "奶奶",
+      "ph": "/ˈɡrænmʌðə(r)/",
+      "phonics": "grand-mo-ther",
+      "ex": "My grandmother is kind.",
+      "exzh": "我的奶奶很和蔼。"
+    },
+    {
+      "en": "sister",
+      "zh": "姐妹",
+      "ph": "/ˈsɪstə(r)/",
+      "phonics": "sis-ter",
+      "ex": "She is my sister.",
+      "exzh": "她是我的妹妹。"
+    },
+    {
+      "en": "brother",
+      "zh": "兄弟",
+      "ph": "/ˈbrʌðə(r)/",
+      "phonics": "bro-ther",
+      "ex": "He is my brother.",
+      "exzh": "他是我的哥哥。"
+    },
+    {
+      "en": "family",
+      "zh": "家庭",
+      "ph": "/ˈfæməli/",
+      "phonics": "fa-mi-ly",
+      "ex": "I love my family.",
+      "exzh": "我爱我的家人。"
+    },
+    {
+      "en": "dad",
+      "zh": "爸爸",
+      "ph": "/dæd/",
+      "phonics": "d-a-d",
+      "ex": "Hi, Dad!",
+      "exzh": "嗨，爸爸！"
+    },
+    {
+      "en": "mum",
+      "zh": "妈妈",
+      "ph": "/mʌm/",
+      "phonics": "m-u-m",
+      "ex": "Hi, Mum!",
+      "exzh": "嗨，妈妈！"
+    }
+  ],
+  "dialogue": [
+    { "en": "This is my family.", "zh": "这是我的家人。" },
+    { "en": "Who is that man?", "zh": "那个男人是谁？" },
+    { "en": "He is my father.", "zh": "他是我的爸爸。" },
+    { "en": "Who is that woman?", "zh": "那位女士是谁？" },
+    { "en": "She is my mother.", "zh": "她是我的妈妈。" },
+    { "en": "You have a big family!", "zh": "你的家庭真大！" }
+  ],
+  "grammar": [
+    {
+      "point": "This is ... 介绍家人",
+      "desc": "用 This is my + 家人 来介绍自己的家庭成员。",
+      "ex": "This is my father. 这是我的爸爸。"
+    },
+    {
+      "point": "Who is that ...? 询问身份",
+      "desc": "用 Who is that man / woman? 询问远处的人是谁，用 He's / She's ... 来回答。",
+      "ex": "— Who is that woman? — She is my mother."
+    },
+    {
+      "point": "he / she 的区分",
+      "desc": "he 指男性（爸爸、兄弟），she 指女性（妈妈、姐妹）。",
+      "ex": "He is my brother. She is my sister."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["father", "mother", "brother"],
+      "answer": 0,
+      "audio": "father"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：爷爷",
+      "options": ["grandfather", "sister", "woman"],
+      "answer": 0,
+      "zh": "爷爷"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["sister", "brother", "mother"],
+      "answer": 1,
+      "audio": "brother"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：奶奶",
+      "options": ["grandmother", "father", "man"],
+      "answer": 0,
+      "zh": "奶奶"
+    }
+  ]
+}

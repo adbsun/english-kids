@@ -1,0 +1,143 @@
+{
+  "book": "p4a",
+  "unit": "u2",
+  "title": "Unit 2 My schoolbag",
+  "subtitle": "书包 · 课本 · 物品",
+  "words": [
+    {
+      "en": "schoolbag",
+      "zh": "书包",
+      "ph": "/ˈskuːlbæɡ/",
+      "phonics": "school-bag",
+      "ex": "My schoolbag is heavy.",
+      "exzh": "我的书包很重。"
+    },
+    {
+      "en": "maths book",
+      "zh": "数学书",
+      "ph": "/mæθs bʊk/",
+      "phonics": "maths book",
+      "ex": "I have a maths book.",
+      "exzh": "我有一本数学书。"
+    },
+    {
+      "en": "English book",
+      "zh": "英语书",
+      "ph": "/ˈɪŋɡlɪʃ bʊk/",
+      "phonics": "Eng-lish book",
+      "ex": "The English book is red.",
+      "exzh": "英语书是红色的。"
+    },
+    {
+      "en": "Chinese book",
+      "zh": "语文书",
+      "ph": "/ˌtʃaɪˈniːz bʊk/",
+      "phonics": "Chi-nese book",
+      "ex": "I like my Chinese book.",
+      "exzh": "我喜欢我的语文书。"
+    },
+    {
+      "en": "storybook",
+      "zh": "故事书",
+      "ph": "/ˈstɔːribʊk/",
+      "phonics": "sto-ry-book",
+      "ex": "I have a storybook.",
+      "exzh": "我有一本故事书。"
+    },
+    {
+      "en": "candy",
+      "zh": "糖果",
+      "ph": "/ˈkændi/",
+      "phonics": "can-dy",
+      "ex": "I have some candy.",
+      "exzh": "我有一些糖果。"
+    },
+    {
+      "en": "notebook",
+      "zh": "笔记本",
+      "ph": "/ˈnəʊtbʊk/",
+      "phonics": "note-book",
+      "ex": "Where is my notebook?",
+      "exzh": "我的笔记本在哪里？"
+    },
+    {
+      "en": "toy",
+      "zh": "玩具",
+      "ph": "/tɔɪ/",
+      "phonics": "t-oy",
+      "ex": "I have a toy.",
+      "exzh": "我有一个玩具。"
+    },
+    {
+      "en": "key",
+      "zh": "钥匙",
+      "ph": "/kiː/",
+      "phonics": "k-ey",
+      "ex": "I have two keys.",
+      "exzh": "我有两把钥匙。"
+    },
+    {
+      "en": "cute",
+      "zh": "可爱的",
+      "ph": "/kjuːt/",
+      "phonics": "c-u-te",
+      "ex": "It is a cute panda.",
+      "exzh": "它是一只可爱的熊猫。"
+    }
+  ],
+  "dialogue": [
+    { "en": "What is in your schoolbag?", "zh": "你的书包里有什么？" },
+    { "en": "I have an English book.", "zh": "我有一本英语书。" },
+    { "en": "I have a maths book and a notebook.", "zh": "我有一本数学书和一个笔记本。" },
+    { "en": "Do you have a storybook?", "zh": "你有故事书吗？" },
+    { "en": "Yes, I do. It is cute.", "zh": "是的，我有。它很可爱。" },
+    { "en": "Let's read!", "zh": "我们读书吧！" }
+  ],
+  "grammar": [
+    {
+      "point": "What is in ...? 询问内容",
+      "desc": "用 What is in your + 物品? 询问里面有什么。",
+      "ex": "— What is in your schoolbag? — I have a notebook."
+    },
+    {
+      "point": "a / an 的使用",
+      "desc": "元音音素开头的词前用 an（如 an English book），辅音音素开头用 a（如 a maths book）。",
+      "ex": "an apple, a book."
+    },
+    {
+      "point": "I have ... 表达拥有",
+      "desc": "用 I have + a/an + 物品 说明自己拥有某物。",
+      "ex": "I have a cute toy. 我有一个可爱的玩具。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["schoolbag", "notebook", "storybook"],
+      "answer": 0,
+      "audio": "schoolbag"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：数学书",
+      "options": ["Chinese book", "maths book", "English book"],
+      "answer": 1,
+      "zh": "数学书"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["candy", "key", "toy"],
+      "answer": 2,
+      "audio": "toy"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：可爱的",
+      "options": ["cute", "key", "candy"],
+      "answer": 0,
+      "zh": "可爱的"
+    }
+  ]
+}

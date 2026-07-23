@@ -1,0 +1,237 @@
+{
+  "book": "g7a",
+  "unit": "u4",
+  "title": "Unit 4 Where’s my schoolbag?",
+  "subtitle": "家具房间 · 方位介词 · 物品位置",
+  "words": [
+    {
+      "en": "where",
+      "zh": "在哪里",
+      "ph": "/weə(r)/",
+      "phonics": "wh-e-re",
+      "ex": "Where is my book?",
+      "exzh": "我的书在哪里？"
+    },
+    {
+      "en": "table",
+      "zh": "桌子",
+      "ph": "/ˈteɪbl/",
+      "phonics": "t-a-ble",
+      "ex": "The cup is on the table.",
+      "exzh": "杯子在桌子上。"
+    },
+    {
+      "en": "bed",
+      "zh": "床",
+      "ph": "/bed/",
+      "phonics": "b-e-d",
+      "ex": "I sleep in my bed.",
+      "exzh": "我睡在我的床上。"
+    },
+    {
+      "en": "bookcase",
+      "zh": "书架；书柜",
+      "ph": "/ˈbʊkkeɪs/",
+      "phonics": "b-oo-k-ca-se",
+      "ex": "Books are in the bookcase.",
+      "exzh": "书在书柜里。"
+    },
+    {
+      "en": "sofa",
+      "zh": "沙发",
+      "ph": "/ˈsəʊfə/",
+      "phonics": "so-fa",
+      "ex": "The cat is on the sofa.",
+      "exzh": "猫在沙发上。"
+    },
+    {
+      "en": "chair",
+      "zh": "椅子",
+      "ph": "/tʃeə(r)/",
+      "phonics": "ch-air",
+      "ex": "Please sit on the chair.",
+      "exzh": "请坐在椅子上。"
+    },
+    {
+      "en": "on",
+      "zh": "在……上",
+      "ph": "/ɒn/",
+      "phonics": "o-n",
+      "ex": "The book is on the desk.",
+      "exzh": "书在书桌上。"
+    },
+    {
+      "en": "in",
+      "zh": "在……里",
+      "ph": "/ɪn/",
+      "phonics": "i-n",
+      "ex": "My pen is in the box.",
+      "exzh": "我的钢笔在盒子里。"
+    },
+    {
+      "en": "under",
+      "zh": "在……下",
+      "ph": "/ˈʌndə(r)/",
+      "phonics": "u-n-der",
+      "ex": "The ball is under the chair.",
+      "exzh": "球在椅子下面。"
+    },
+    {
+      "en": "come",
+      "zh": "来；来到",
+      "ph": "/kʌm/",
+      "phonics": "c-o-me",
+      "ex": "Come and see my room.",
+      "exzh": "来看看我的房间。"
+    },
+    {
+      "en": "desk",
+      "zh": "书桌",
+      "ph": "/desk/",
+      "phonics": "d-e-s-k",
+      "ex": "My schoolbag is on the desk.",
+      "exzh": "我的书包在书桌上。"
+    },
+    {
+      "en": "room",
+      "zh": "房间",
+      "ph": "/ruːm/",
+      "phonics": "r-oo-m",
+      "ex": "This is my room.",
+      "exzh": "这是我的房间。"
+    },
+    {
+      "en": "their",
+      "zh": "他（她、它）们的",
+      "ph": "/ðeə(r)/",
+      "phonics": "th-eir",
+      "ex": "Their books are new.",
+      "exzh": "他们的书是新的。"
+    },
+    {
+      "en": "know",
+      "zh": "知道；了解",
+      "ph": "/nəʊ/",
+      "phonics": "k-n-ow",
+      "ex": "I don't know.",
+      "exzh": "我不知道。"
+    },
+    {
+      "en": "clock",
+      "zh": "时钟",
+      "ph": "/klɒk/",
+      "phonics": "c-l-o-ck",
+      "ex": "The clock is on the wall.",
+      "exzh": "时钟在墙上。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Where is my schoolbag?",
+      "zh": "我的书包在哪里？"
+    },
+    {
+      "en": "It's under the table.",
+      "zh": "它在桌子下面。"
+    },
+    {
+      "en": "Where are my books?",
+      "zh": "我的书在哪里？"
+    },
+    {
+      "en": "They are on the sofa.",
+      "zh": "它们在沙发上。"
+    },
+    {
+      "en": "Is the ruler in the box?",
+      "zh": "尺子在盒子里吗？"
+    },
+    {
+      "en": "No, it's on the desk.",
+      "zh": "不，它在书桌上。"
+    },
+    {
+      "en": "Come on! We are late.",
+      "zh": "快点！我们要迟到了。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "where 问位置",
+      "desc": "用 Where is / are...? 询问物品位置。",
+      "ex": "Where is my pen? It's in the bookcase."
+    },
+    {
+      "point": "方位介词",
+      "desc": "on（上）、in（里）、under（下）表示物品与参照物的位置关系。",
+      "ex": "The cat is under the chair."
+    },
+    {
+      "point": "there be 就近一致",
+      "desc": "There is + 单数 / There are + 复数 表示“有”。",
+      "ex": "There is a bed and two chairs."
+    },
+    {
+      "point": "复数答语",
+      "desc": "问复数物品用 they 回答。",
+      "ex": "Where are the books? They are on the desk."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Where is my schoolbag?",
+      "question": "听到的是？",
+      "options": [
+        "我的书包在哪里？",
+        "我的书在哪里？",
+        "我的钢笔在哪里？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "It is under the table.",
+      "question": "听到的是？",
+      "options": [
+        "它在桌子上。",
+        "它在桌子下面。",
+        "它在桌子里面。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "在……下",
+      "question": "“在……下”的英文是？",
+      "options": [
+        "under",
+        "upper",
+        "until"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "沙发",
+      "question": "“沙发”的英文是？",
+      "options": [
+        "sofa",
+        "soft",
+        "soap"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "书架；书柜",
+      "question": "“书架”的英文是？",
+      "options": [
+        "bookcase",
+        "book",
+        "bookshelf"
+      ],
+      "answer": 0
+    }
+  ]
+}

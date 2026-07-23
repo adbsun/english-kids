@@ -1,0 +1,37 @@
+{
+  "book": "p3a",
+  "unit": "u6",
+  "title": "Unit 6 Happy birthday!",
+  "subtitle": "数字 1-10 · 生日祝福",
+  "words": [
+    { "en": "one", "zh": "一", "ph": "/wʌn/", "phonics": "o-ne", "ex": "I have one book.", "exzh": "我有一本书。" },
+    { "en": "two", "zh": "二", "ph": "/tuː/", "phonics": "t-wo", "ex": "I see two cats.", "exzh": "我看见两只猫。" },
+    { "en": "three", "zh": "三", "ph": "/θriː/", "phonics": "t-h-r-ee", "ex": "Three dogs.", "exzh": "三只狗。" },
+    { "en": "four", "zh": "四", "ph": "/fɔːr/", "phonics": "f-ou-r", "ex": "I have four rulers.", "exzh": "我有四把尺子。" },
+    { "en": "five", "zh": "五", "ph": "/faɪv/", "phonics": "f-i-ve", "ex": "Five birds.", "exzh": "五只鸟。" },
+    { "en": "six", "zh": "六", "ph": "/sɪks/", "phonics": "s-i-x", "ex": "Six eggs.", "exzh": "六个鸡蛋。" },
+    { "en": "seven", "zh": "七", "ph": "/ˈsevn/", "phonics": "s-e-ve-n", "ex": "Seven cakes.", "exzh": "七个蛋糕。" },
+    { "en": "eight", "zh": "八", "ph": "/eɪt/", "phonics": "e-i-gh-t", "ex": "I am eight.", "exzh": "我八岁。" },
+    { "en": "nine", "zh": "九", "ph": "/naɪn/", "phonics": "n-i-ne", "ex": "Nine balloons.", "exzh": "九个气球。" },
+    { "en": "ten", "zh": "十", "ph": "/ten/", "phonics": "t-e-n", "ex": "Ten plates.", "exzh": "十个盘子。" }
+  ],
+  "dialogue": [
+    { "en": "Happy birthday!", "zh": "生日快乐！" },
+    { "en": "Thank you!", "zh": "谢谢！" },
+    { "en": "How old are you?", "zh": "你几岁了？" },
+    { "en": "I'm six.", "zh": "我六岁。" },
+    { "en": "This is a gift for you.", "zh": "这是给你的礼物。" },
+    { "en": "Let's eat the birthday cake!", "zh": "我们吃生日蛋糕吧！" }
+  ],
+  "grammar": [
+    { "point": "数字表达", "desc": "用 one 到 ten 数数或表示数量。", "ex": "I have three books." },
+    { "point": "询问年龄", "desc": "用 How old are you? 询问对方年龄。", "ex": "How old are you?" },
+    { "point": "生日祝福", "desc": "用 Happy birthday! 祝别人生日快乐。", "ex": "Happy birthday!" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Happy birthday!", "question": "听到的是？", "options": ["生日快乐！", "新年快乐！", "谢谢你！"], "answer": 0 },
+    { "type": "listen_choose", "audio": "How old are you?", "question": "听到的是？", "options": ["你叫什么名字？", "你几岁了？", "你好吗？"], "answer": 1 },
+    { "type": "choose_word", "zh": "八", "question": "“八”的英文是？", "options": ["eight", "seven", "nine"], "answer": 0 },
+    { "type": "choose_word", "zh": "十", "question": "“十”的英文是？", "options": ["ten", "six", "five"], "answer": 0 }
+  ]
+}

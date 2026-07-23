@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u14",
+  "title": "Unit 14 I remember meeting all of you in Grade 7.",
+  "subtitle": "毕业回忆 · remember doing · 成长与展望",
+  "words": [
+    {
+      "en": "survey",
+      "zh": "调查；测量",
+      "ph": "/səˈveɪ/",
+      "phonics": "s-ur-vey",
+      "ex": "We did a survey about study habits.",
+      "exzh": "我们做了一项关于学习习惯的调查。"
+    },
+    {
+      "en": "standard",
+      "zh": "标准；水平",
+      "ph": "/ˈstændəd/",
+      "phonics": "s-t-a-n-d-a-r-d",
+      "ex": "The school has high standards.",
+      "exzh": "这所学校标准很高。"
+    },
+    {
+      "en": "row",
+      "zh": "一排；一列",
+      "ph": "/rəʊ/",
+      "phonics": "r-ow",
+      "ex": "We sat in the same row in class.",
+      "exzh": "上课时我们坐在同一排。"
+    },
+    {
+      "en": "keyboard",
+      "zh": "键盘",
+      "ph": "/ˈkiːbɔːd/",
+      "phonics": "k-ey-b-o-a-r-d",
+      "ex": "He shared a keyboard with his deskmate.",
+      "exzh": "他和同桌共用一个键盘。"
+    },
+    {
+      "en": "method",
+      "zh": "方法；措施",
+      "ph": "/ˈmeθəd/",
+      "phonics": "m-e-th-o-d",
+      "ex": "She has a good study method.",
+      "exzh": "她有一个好的学习方法。"
+    },
+    {
+      "en": "instruction",
+      "zh": "指示；命令；用法说明",
+      "ph": "/ɪnˈstrʌkʃn/",
+      "phonics": "i-n-s-t-ru-cti-o-n",
+      "ex": "The teacher gave clear instructions.",
+      "exzh": "老师给出了清晰的指示。"
+    },
+    {
+      "en": "double",
+      "zh": "两倍的；加倍",
+      "ph": "/ˈdʌbl/",
+      "phonics": "d-o-u-ble",
+      "ex": "He made a double effort to improve.",
+      "exzh": "他加倍努力来进步。"
+    },
+    {
+      "en": "shall",
+      "zh": "将要；应该",
+      "ph": "/ʃæl/",
+      "phonics": "sh-a-ll",
+      "ex": "Shall we take a photo together?",
+      "exzh": "我们一起拍张照好吗？"
+    },
+    {
+      "en": "overcome",
+      "zh": "克服；战胜",
+      "ph": "/ˌəʊvəˈkʌm/",
+      "phonics": "o-ver-co-me",
+      "ex": "I overcame my fear of speaking.",
+      "exzh": "我克服了对公开演讲的恐惧。"
+    },
+    {
+      "en": "graduate",
+      "zh": "毕业；毕业生",
+      "ph": "/ˈɡrædʒueɪt/",
+      "phonics": "g-ra-du-a-te",
+      "ex": "We will graduate next summer.",
+      "exzh": "我们明年夏天将毕业。"
+    },
+    {
+      "en": "degree",
+      "zh": "学位；度数",
+      "ph": "/dɪˈɡriː/",
+      "phonics": "d-e-g-ree",
+      "ex": "He hopes to get a college degree.",
+      "exzh": "他希望获得大学学位。"
+    },
+    {
+      "en": "manager",
+      "zh": "经理；管理者",
+      "ph": "/ˈmænɪdʒə(r)/",
+      "phonics": "m-a-na-ger",
+      "ex": "Her dream is to be a manager.",
+      "exzh": "她的梦想是成为一名经理。"
+    },
+    {
+      "en": "task",
+      "zh": "任务；工作",
+      "ph": "/tɑːsk/",
+      "phonics": "t-a-sk",
+      "ex": "We finished the task on time.",
+      "exzh": "我们按时完成了任务。"
+    },
+    {
+      "en": "separate",
+      "zh": "分开的；单独的；分离",
+      "ph": "/ˈseprət/",
+      "phonics": "se-pa-ra-te",
+      "ex": "We were put into separate groups.",
+      "exzh": "我们被分到了不同的组。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I remember meeting all of you in Grade 7.",
+      "zh": "我记得七年级时见过你们所有人。"
+    },
+    {
+      "en": "We were in the same row and shared one keyboard.",
+      "zh": "我们在同一排，共用一个键盘。"
+    },
+    {
+      "en": "Our teacher gave us clear instructions for every task.",
+      "zh": "老师给我们每个任务都给出了清晰的指示。"
+    },
+    {
+      "en": "I overcame my fear of speaking in public here.",
+      "zh": "我在这里克服了对公开演讲的恐惧。"
+    },
+    {
+      "en": "Shall we take a photo to remember this day?",
+      "zh": "我们拍张照纪念这一天好吗？"
+    },
+    {
+      "en": "The standard of our school helped us grow with method.",
+      "zh": "我们学校的标准用方法帮助我们成长。"
+    },
+    {
+      "en": "Next year we will graduate and start a new journey.",
+      "zh": "明年我们将毕业，开始新的旅程。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "remember doing 记得做过某事",
+      "desc": "remember doing 表示「记得曾经做过某事」（动作已发生）；区别于 remember to do（记得要去做）。",
+      "ex": "I remember meeting all of you in Grade 7."
+    },
+    {
+      "point": "remember to do 记得要去做",
+      "desc": "remember to do 表示「记得要去做某事」（动作尚未发生）。",
+      "ex": "Remember to bring your photo tomorrow."
+    },
+    {
+      "point": "shall + 动词原形（提议/将来）",
+      "desc": "shall 用于第一、三人称疑问句表示提议或征询意见。",
+      "ex": "Shall we take a photo together?"
+    },
+    {
+      "point": "overcome + 名词 克服",
+      "desc": "overcome 表示「克服、战胜」困难、恐惧等。",
+      "ex": "I overcame my fear of speaking."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I remember meeting all of you in Grade 7.",
+      "question": "听到的是？",
+      "options": [
+        "我记得七年级时见过你们所有人。",
+        "我们被分到了不同的组。",
+        "我们明年将毕业。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "调查",
+      "question": "“调查”的英文是？",
+      "options": [
+        "survey",
+        "standard",
+        "row"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Shall we take a photo together?",
+      "question": "听到的是？",
+      "options": [
+        "老师给出了清晰的指示。",
+        "我们一起拍张照好吗？",
+        "我克服了对演讲的恐惧。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "键盘",
+      "question": "“键盘”的英文是？",
+      "options": [
+        "keyboard",
+        "method",
+        "degree"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "克服",
+      "question": "“克服”的英文是？",
+      "options": [
+        "overcome",
+        "graduate",
+        "task"
+      ],
+      "answer": 0
+    }
+  ]
+}

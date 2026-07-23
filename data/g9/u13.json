@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u13",
+  "title": "Unit 13 We’re trying to save the earth!",
+  "subtitle": "环保行动 · 污染与回收 · 现在进行时",
+  "words": [
+    {
+      "en": "litter",
+      "zh": "垃圾；乱扔",
+      "ph": "/ˈlɪtə(r)/",
+      "phonics": "l-i-tt-er",
+      "ex": "Don't litter in the park.",
+      "exzh": "别在公园里乱扔垃圾。"
+    },
+    {
+      "en": "bottom",
+      "zh": "底部；最下部",
+      "ph": "/ˈbɒtəm/",
+      "phonics": "b-o-tt-o-m",
+      "ex": "The river bottom is full of bottles.",
+      "exzh": "河底满是瓶子。"
+    },
+    {
+      "en": "fisherman",
+      "zh": "渔民；钓鱼的人",
+      "ph": "/ˈfɪʃəmən/",
+      "phonics": "f-i-sh-er-m-a-n",
+      "ex": "The fishermen went out to sea early.",
+      "exzh": "渔民们一早就出海了。"
+    },
+    {
+      "en": "coal",
+      "zh": "煤；煤块",
+      "ph": "/kəʊl/",
+      "phonics": "c-oa-l",
+      "ex": "Burning coal causes air pollution.",
+      "exzh": "烧煤会造成空气污染。"
+    },
+    {
+      "en": "ugly",
+      "zh": "丑陋的；难看的",
+      "ph": "/ˈʌɡli/",
+      "phonics": "u-g-ly",
+      "ex": "The polluted river looks ugly.",
+      "exzh": "那条被污染的河看起来很难看。"
+    },
+    {
+      "en": "advantage",
+      "zh": "优点；有利条件",
+      "ph": "/ədˈvɑːntɪdʒ/",
+      "phonics": "a-d-v-a-n-t-age",
+      "ex": "Reusing bags has many advantages.",
+      "exzh": "重复使用袋子有很多优点。"
+    },
+    {
+      "en": "cost",
+      "zh": "花费；成本",
+      "ph": "/kɒst/",
+      "phonics": "c-o-st",
+      "ex": "The cost of clean energy is going down.",
+      "exzh": "清洁能源的成本正在下降。"
+    },
+    {
+      "en": "recycle",
+      "zh": "回收利用；再利用",
+      "ph": "/ˌriːˈsaɪkl/",
+      "phonics": "re-cy-cle",
+      "ex": "We should recycle paper and glass.",
+      "exzh": "我们应该回收纸张和玻璃。"
+    },
+    {
+      "en": "gate",
+      "zh": "大门",
+      "ph": "/ɡeɪt/",
+      "phonics": "g-a-te",
+      "ex": "The gate of the factory was closed.",
+      "exzh": "工厂的大门关着。"
+    },
+    {
+      "en": "bottle",
+      "zh": "瓶子",
+      "ph": "/ˈbɒtl/",
+      "phonics": "b-o-tt-le",
+      "ex": "Please put the empty bottle in the bin.",
+      "exzh": "请把空瓶子放进垃圾桶。"
+    },
+    {
+      "en": "industry",
+      "zh": "工业；行业",
+      "ph": "/ˈɪndəstri/",
+      "phonics": "i-n-d-u-st-ry",
+      "ex": "The industry should follow the law.",
+      "exzh": "工业应该遵守法律。"
+    },
+    {
+      "en": "law",
+      "zh": "法律；法规",
+      "ph": "/lɔː/",
+      "phonics": "l-a-w",
+      "ex": "The new law protects the river.",
+      "exzh": "新法规保护了这条河。"
+    },
+    {
+      "en": "afford",
+      "zh": "负担得起；买得起",
+      "ph": "/əˈfɔːd/",
+      "phonics": "a-ff-o-r-d",
+      "ex": "We can't afford to waste water.",
+      "exzh": "我们浪费不起水。"
+    },
+    {
+      "en": "reusable",
+      "zh": "可重复使用的",
+      "ph": "/ˌriːˈjuːzəbl/",
+      "phonics": "re-u-sa-ble",
+      "ex": "Bring a reusable bag when shopping.",
+      "exzh": "购物时带一个可重复使用的袋子。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "We're trying to save the earth. It's our duty.",
+      "zh": "我们在努力拯救地球。这是我们的责任。"
+    },
+    {
+      "en": "We should not litter. The river bottom is full of bottles.",
+      "zh": "我们不应该乱扔垃圾。河底满是瓶子。"
+    },
+    {
+      "en": "Fishermen say there are fewer fish because of the pollution.",
+      "zh": "渔民说因为污染，鱼更少了。"
+    },
+    {
+      "en": "We can recycle paper, plastic and glass every day.",
+      "zh": "我们可以每天回收纸张、塑料和玻璃。"
+    },
+    {
+      "en": "Using reusable bags has many advantages.",
+      "zh": "使用可重复使用的袋子有很多优点。"
+    },
+    {
+      "en": "The cost of clean energy is going down.",
+      "zh": "清洁能源的成本正在下降。"
+    },
+    {
+      "en": "The gate of the factory is closed. The law protects the river now.",
+      "zh": "工厂的大门关着。法律保护这条河了。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "be trying to do 正在努力做某事",
+      "desc": "现在进行时表示此刻正在进行的环保行动，try to do 意为「努力做」。",
+      "ex": "We're trying to save the earth."
+    },
+    {
+      "point": "should (not) + 动词原形",
+      "desc": "should 表示「应该」，否定 should not (shouldn't) 表示「不应该」。",
+      "ex": "We should not litter."
+    },
+    {
+      "point": "can 表能力 / 建议",
+      "desc": "can 后接动词原形，表示「能够做某事」或提出可行的环保建议。",
+      "ex": "We can recycle paper every day."
+    },
+    {
+      "point": "because of + 名词",
+      "desc": "表示原因，后接名词或名词短语，区别于 because + 句子。",
+      "ex": "There are fewer fish because of the pollution."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "We're trying to save the earth.",
+      "question": "听到的是？",
+      "options": [
+        "我们在努力拯救地球。",
+        "我们不应该乱扔垃圾。",
+        "我们可以每天回收。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "回收利用",
+      "question": "“回收利用”的英文是？",
+      "options": [
+        "recycle",
+        "litter",
+        "bottle"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "We should not litter.",
+      "question": "听到的是？",
+      "options": [
+        "工厂的大门关着。",
+        "我们不应该乱扔垃圾。",
+        "使用袋子有很多优点。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "渔民",
+      "question": "“渔民”的英文是？",
+      "options": [
+        "fisherman",
+        "coal",
+        "gate"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "可重复使用的",
+      "question": "“可重复使用的”的英文是？",
+      "options": [
+        "reusable",
+        "ugly",
+        "advantage"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+{
+  "book": "g7a",
+  "unit": "u2",
+  "title": "Unit 2 This is my sister.",
+  "subtitle": "家人 · 照片 · 介绍",
+  "words": [
+    {
+      "en": "sister",
+      "zh": "姐妹",
+      "ph": "/ˈsɪstə(r)/",
+      "phonics": "sis-ter",
+      "ex": "This is my sister.",
+      "exzh": "这是我的妹妹。"
+    },
+    {
+      "en": "mother",
+      "zh": "母亲",
+      "ph": "/ˈmʌðə(r)/",
+      "phonics": "mo-ther",
+      "ex": "This is my mother.",
+      "exzh": "这是我的妈妈。"
+    },
+    {
+      "en": "father",
+      "zh": "父亲",
+      "ph": "/ˈfɑːðə(r)/",
+      "phonics": "fa-ther",
+      "ex": "This is my father.",
+      "exzh": "这是我的爸爸。"
+    },
+    {
+      "en": "parent",
+      "zh": "父/母亲",
+      "ph": "/ˈpeərənt/",
+      "phonics": "pa-rent",
+      "ex": "My parents are teachers.",
+      "exzh": "我的父母是老师。"
+    },
+    {
+      "en": "brother",
+      "zh": "兄弟",
+      "ph": "/ˈbrʌðə(r)/",
+      "phonics": "bro-ther",
+      "ex": "This is my brother.",
+      "exzh": "这是我的哥哥。"
+    },
+    {
+      "en": "grandmother",
+      "zh": "祖母",
+      "ph": "/ˈɡrænmʌðə(r)/",
+      "phonics": "grand-mo-ther",
+      "ex": "This is my grandmother.",
+      "exzh": "这是我的奶奶。"
+    },
+    {
+      "en": "grandfather",
+      "zh": "祖父",
+      "ph": "/ˈɡrænfɑːðə(r)/",
+      "phonics": "grand-fa-ther",
+      "ex": "This is my grandfather.",
+      "exzh": "这是我的爷爷。"
+    },
+    {
+      "en": "grandparent",
+      "zh": "祖父母",
+      "ph": "/ˈɡrænpeərənt/",
+      "phonics": "gran-d-pa-rent",
+      "ex": "My grandparents are kind.",
+      "exzh": "我的祖父母很和蔼。"
+    },
+    {
+      "en": "family",
+      "zh": "家庭",
+      "ph": "/ˈfæməli/",
+      "phonics": "fa-mi-ly",
+      "ex": "This is my family.",
+      "exzh": "这是我的家庭。"
+    },
+    {
+      "en": "these",
+      "zh": "这些",
+      "ph": "/ðiːz/",
+      "phonics": "th-ee-se",
+      "ex": "These are my parents.",
+      "exzh": "这些是我的父母。"
+    },
+    {
+      "en": "those",
+      "zh": "那些",
+      "ph": "/ðəʊz/",
+      "phonics": "th-o-se",
+      "ex": "Those are my brothers.",
+      "exzh": "那些是我的兄弟。"
+    },
+    {
+      "en": "who",
+      "zh": "谁",
+      "ph": "/huː/",
+      "phonics": "wh-o",
+      "ex": "Who is she?",
+      "exzh": "她是谁？"
+    },
+    {
+      "en": "they",
+      "zh": "他们",
+      "ph": "/ðeɪ/",
+      "phonics": "th-ey",
+      "ex": "They are my friends.",
+      "exzh": "他们是我的朋友。"
+    },
+    {
+      "en": "aunt",
+      "zh": "阿姨",
+      "ph": "/ɑːnt/",
+      "phonics": "a-u-n-t",
+      "ex": "This is my aunt.",
+      "exzh": "这是我的阿姨。"
+    },
+    {
+      "en": "uncle",
+      "zh": "叔叔",
+      "ph": "/ˈʌŋkl/",
+      "phonics": "u-n-cle",
+      "ex": "This is my uncle.",
+      "exzh": "这是我的叔叔。"
+    },
+    {
+      "en": "cousin",
+      "zh": "堂兄",
+      "ph": "/ˈkʌzn/",
+      "phonics": "cou-sin",
+      "ex": "He is my cousin.",
+      "exzh": "他是我的堂兄。"
+    },
+    {
+      "en": "daughter",
+      "zh": "女儿",
+      "ph": "/ˈdɔːtə(r)/",
+      "phonics": "dau-gh-ter",
+      "ex": "She is my daughter.",
+      "exzh": "她是我的女儿。"
+    },
+    {
+      "en": "son",
+      "zh": "儿子",
+      "ph": "/sʌn/",
+      "phonics": "s-o-n",
+      "ex": "He is my son.",
+      "exzh": "他是我的儿子。"
+    },
+    {
+      "en": "photo",
+      "zh": "照片",
+      "ph": "/ˈfəʊtəʊ/",
+      "phonics": "pho-to",
+      "ex": "Here is a photo of my family.",
+      "exzh": "这是一张我的全家福。"
+    },
+    {
+      "en": "picture",
+      "zh": "图画",
+      "ph": "/ˈpɪktʃə(r)/",
+      "phonics": "pic-ture",
+      "ex": "This is a nice picture.",
+      "exzh": "这是一张好看的照片。"
+    },
+    {
+      "en": "girl",
+      "zh": "女孩",
+      "ph": "/ɡɜːl/",
+      "phonics": "g-i-rl",
+      "ex": "The girl is my sister.",
+      "exzh": "这个女孩是我妹妹。"
+    },
+    {
+      "en": "dog",
+      "zh": "狗",
+      "ph": "/dɒɡ/",
+      "phonics": "d-o-g",
+      "ex": "This is my dog.",
+      "exzh": "这是我的狗。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Look at the photo of my family.", "zh": "看这张我的全家福。" },
+    { "en": "Who is the girl?", "zh": "这个女孩是谁？" },
+    { "en": "She is my sister.", "zh": "她是我的妹妹。" },
+    { "en": "Are these your parents?", "zh": "这两位是你的父母吗？" },
+    { "en": "Yes, they are. This is my mother and that is my father.", "zh": "是的。这是我的妈妈，那是我的爸爸。" },
+    { "en": "Who is the boy?", "zh": "那个男孩是谁？" },
+    { "en": "He is my brother, and those are my grandparents.", "zh": "他是我的哥哥，那些是我的祖父母。" }
+  ],
+  "grammar": [
+    {
+      "point": "指示代词 this / that / these / those",
+      "desc": "this/that 指单数，these/those 指复数；this/these 指近处的人或物，that/those 指远处的人或物。",
+      "ex": "This is my sister. These are my parents."
+    },
+    {
+      "point": "介绍他人的句型 This is ... / These are ...",
+      "desc": "向别人介绍某人或某物时用 This is ...（单数）或 These are ...（复数），不用 He/She is ... 来初次介绍。",
+      "ex": "This is my brother. These are my grandparents."
+    },
+    {
+      "point": "who 引导的特殊疑问句",
+      "desc": "询问人物身份用 Who ...? be 动词随主语的人称和数变化；回答常用 He/She/They is/are ...。",
+      "ex": "Who is she? She is my aunt. Who are they? They are my cousins."
+    },
+    {
+      "point": "家庭成员词汇归类",
+      "desc": "parent 指父/母亲，grandparent 指祖父母；掌握 brother/sister/cousin/son/daughter 等亲属称谓，注意单复数与对应中文。",
+      "ex": "My grandparents are kind. He is my cousin."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择正确的句子",
+      "options": ["This is my sister.", "This is my brother.", "This is my mother."],
+      "answer": 0,
+      "audio": "This is my sister."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 grandmother 的中文意思",
+      "options": ["祖母", "祖父", "孙女"],
+      "answer": 0,
+      "zh": "grandmother"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的句子",
+      "options": ["Who is the girl?", "Who is the boy?", "Who is she?"],
+      "answer": 0,
+      "audio": "Who is the girl?"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 cousin 的中文意思",
+      "options": ["堂兄/妹", "兄弟", "叔叔"],
+      "answer": 0,
+      "zh": "cousin"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择正确译文",
+      "options": ["这些是我的父母。", "那些是我的祖父母。", "这些是我的祖父母。"],
+      "answer": 2,
+      "audio": "These are my grandparents."
+    }
+  ]
+}

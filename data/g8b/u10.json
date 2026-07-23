@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u10",
+  "title": "Unit 10 I’ve had this bike for three years.",
+  "subtitle": "现在完成时持续 · 旧物回忆",
+  "words": [
+    {
+      "en": "yard",
+      "zh": "院子",
+      "ph": "/jɑːrd/",
+      "phonics": "y-a-r-d",
+      "ex": "We had a yard sale.",
+      "exzh": "我们办了一场庭院拍卖。"
+    },
+    {
+      "en": "sweet",
+      "zh": "甜的",
+      "ph": "/swiːt/",
+      "phonics": "s-w-ee-t",
+      "ex": "The bread smells sweet.",
+      "exzh": "这面包闻起来很香。"
+    },
+    {
+      "en": "memory",
+      "zh": "记忆",
+      "ph": "/ˈmeməri/",
+      "phonics": "me-mo-ry",
+      "ex": "It brings back good memories.",
+      "exzh": "它唤起了美好回忆。"
+    },
+    {
+      "en": "cent",
+      "zh": "分（美币）",
+      "ph": "/sent/",
+      "phonics": "c-e-n-t",
+      "ex": "The toy costs 50 cents.",
+      "exzh": "这个玩具要 50 美分。"
+    },
+    {
+      "en": "toy",
+      "zh": "玩具",
+      "ph": "/tɔɪ/",
+      "phonics": "t-oy",
+      "ex": "I've had this toy for years.",
+      "exzh": "这个玩具我有很多年了。"
+    },
+    {
+      "en": "bear",
+      "zh": "熊",
+      "ph": "/ber/",
+      "phonics": "b-ea-r",
+      "ex": "She loves her teddy bear.",
+      "exzh": "她爱她的泰迪熊。"
+    },
+    {
+      "en": "maker",
+      "zh": "制造者",
+      "ph": "/ˈmeɪkər/",
+      "phonics": "ma-ker",
+      "ex": "He is a toy maker.",
+      "exzh": "他是一名玩具制造者。"
+    },
+    {
+      "en": "scarf",
+      "zh": "围巾",
+      "ph": "/skɑːrf/",
+      "phonics": "s-ca-r-f",
+      "ex": "She wore a red scarf.",
+      "exzh": "她戴了一条红围巾。"
+    },
+    {
+      "en": "soft",
+      "zh": "柔软的",
+      "ph": "/sɔːft/",
+      "phonics": "s-o-ft",
+      "ex": "The bear is soft.",
+      "exzh": "这只熊很柔软。"
+    },
+    {
+      "en": "check",
+      "zh": "检查",
+      "ph": "/tʃek/",
+      "phonics": "ch-e-ck",
+      "ex": "Check your old things.",
+      "exzh": "检查你的旧物。"
+    },
+    {
+      "en": "own",
+      "zh": "拥有",
+      "ph": "/oʊn/",
+      "phonics": "o-w-n",
+      "ex": "I own a small bike.",
+      "exzh": "我拥有一辆小自行车。"
+    },
+    {
+      "en": "honest",
+      "zh": "诚实的",
+      "ph": "/ˈɑːnɪst/",
+      "phonics": "ho-nest",
+      "ex": "He is an honest boy.",
+      "exzh": "他是个诚实的男孩。"
+    },
+    {
+      "en": "consider",
+      "zh": "考虑",
+      "ph": "/kənˈsɪdər/",
+      "phonics": "con-si-der",
+      "ex": "I consider selling it.",
+      "exzh": "我考虑把它卖掉。"
+    },
+    {
+      "en": "opposite",
+      "zh": "对面的",
+      "ph": "/ˈɑːpəzɪt/",
+      "phonics": "o-p-po-site",
+      "ex": "The park is opposite my home.",
+      "exzh": "公园在我家对面。"
+    },
+    {
+      "en": "especially",
+      "zh": "尤其",
+      "ph": "/ɪˈspeʃəli/",
+      "phonics": "es-pe-cial-ly",
+      "ex": "I love toys, especially bears.",
+      "exzh": "我喜欢玩具，尤其是熊。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I've had this bike for three years.",
+      "zh": "这辆自行车我买了三年了。"
+    },
+    {
+      "en": "Have you ever had a yard sale?",
+      "zh": "你办过庭院拍卖吗？"
+    },
+    {
+      "en": "Yes, we sold old toys.",
+      "zh": "办过，我们卖掉了旧玩具。"
+    },
+    {
+      "en": "I've kept this bear since I was a child.",
+      "zh": "这只熊我从小时候就一直留着。"
+    },
+    {
+      "en": "It brings back sweet memories.",
+      "zh": "它唤起了甜蜜的回忆。"
+    },
+    {
+      "en": "Let's check our old things.",
+      "zh": "我们检查一下旧物吧。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "for / since 与完成时",
+      "desc": "用 have/has + 过去分词 + for + 时间段 / since + 时间点 表持续。",
+      "ex": "I've had this bike for three years."
+    },
+    {
+      "point": "for 与 since 区别",
+      "desc": "for 接时间段（three years），since 接时间点（last year）。",
+      "ex": "I've lived here since 2019."
+    },
+    {
+      "point": "延续性动词",
+      "desc": "与 for/since 连用须用延续性动词，如 keep, live, have。",
+      "ex": "I've kept this bear for years."
+    },
+    {
+      "point": "现在完成时表经历",
+      "desc": "have/has + 过去分词 也可表过去经历，如 have a yard sale。",
+      "ex": "Have you ever had a yard sale?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I have had this bike for three years.",
+      "question": "听到的是？",
+      "options": [
+        "这辆自行车我买了三年了。",
+        "我们办了庭院拍卖。",
+        "我留着这只熊。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "院子",
+      "question": "“院子”的英文是？",
+      "options": [
+        "yard",
+        "toy",
+        "scarf"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "记忆",
+      "question": "“记忆”的英文是？",
+      "options": [
+        "memory",
+        "cent",
+        "soft"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "It brings back sweet memories.",
+      "question": "听到的是？",
+      "options": [
+        "它唤起了甜蜜的回忆。",
+        "这只熊很柔软。",
+        "她戴了一条红围巾。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "柔软的",
+      "question": "“柔软的”的英文是？",
+      "options": [
+        "soft",
+        "sweet",
+        "check"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "book": "g7b",
+  "unit": "u6",
+  "title": "Unit 6 I’m watching TV",
+  "subtitle": "现在进行时 · 日常活动 · 正在进行的动作",
+  "words": [
+    {
+      "en": "watch",
+      "zh": "观看；注视",
+      "ph": "/wɒtʃ/",
+      "phonics": "w-a-t-ch",
+      "ex": "I am watching TV.",
+      "exzh": "我在看电视。"
+    },
+    {
+      "en": "TV",
+      "zh": "电视；电视机",
+      "ph": "/ˌtiː ˈviː/",
+      "phonics": "T V",
+      "ex": "The TV is on the table.",
+      "exzh": "电视在桌子上。"
+    },
+    {
+      "en": "read",
+      "zh": "读；阅读",
+      "ph": "/riːd/",
+      "phonics": "r- ea-d",
+      "ex": "She is reading a book.",
+      "exzh": "她正在读书。"
+    },
+    {
+      "en": "newspaper",
+      "zh": "报纸",
+      "ph": "/ˈnjuːzpeɪpə(r)/",
+      "phonics": "news-pa-per",
+      "ex": "My father reads a newspaper.",
+      "exzh": "我父亲读报纸。"
+    },
+    {
+      "en": "use",
+      "zh": "使用；运用",
+      "ph": "/juːz/",
+      "phonics": "u-se",
+      "ex": "He is using the computer.",
+      "exzh": "他正在用电脑。"
+    },
+    {
+      "en": "soup",
+      "zh": "汤",
+      "ph": "/suːp/",
+      "phonics": "s-ou-p",
+      "ex": "My mom is making soup.",
+      "exzh": "我妈妈正在做汤。"
+    },
+    {
+      "en": "wash",
+      "zh": "洗",
+      "ph": "/wɒʃ/",
+      "phonics": "w-a-sh",
+      "ex": "I am washing the dishes.",
+      "exzh": "我正在洗碗。"
+    },
+    {
+      "en": "movie",
+      "zh": "电影",
+      "ph": "/ˈmuːvi/",
+      "phonics": "mo-vie",
+      "ex": "We are watching a movie.",
+      "exzh": "我们在看电影。"
+    },
+    {
+      "en": "listen",
+      "zh": "听",
+      "ph": "/ˈlɪsn/",
+      "phonics": "li-s-ten",
+      "ex": "They are listening to music.",
+      "exzh": "他们在听音乐。"
+    },
+    {
+      "en": "just",
+      "zh": "只是；恰好",
+      "ph": "/dʒʌst/",
+      "phonics": "j-u-st",
+      "ex": "I'm just cleaning.",
+      "exzh": "我只是在打扫。"
+    },
+    {
+      "en": "clean",
+      "zh": "打扫；干净的",
+      "ph": "/kliːn/",
+      "phonics": "c-l-ee-n",
+      "ex": "He is cleaning his room.",
+      "exzh": "他正在打扫房间。"
+    },
+    {
+      "en": "sure",
+      "zh": "当然；一定",
+      "ph": "/ʃʊə(r)/",
+      "phonics": "sh-u-re",
+      "ex": "Sure, I'd love to help.",
+      "exzh": "当然，我很乐意帮忙。"
+    },
+    {
+      "en": "tomorrow",
+      "zh": "明天",
+      "ph": "/təˈmɒrəʊ/",
+      "phonics": "to-mo-rr-ow",
+      "ex": "See you tomorrow.",
+      "exzh": "明天见。"
+    },
+    {
+      "en": "pool",
+      "zh": "游泳池",
+      "ph": "/puːl/",
+      "phonics": "p-oo-l",
+      "ex": "They are swimming in the pool.",
+      "exzh": "他们在游泳池里游泳。"
+    },
+    {
+      "en": "host",
+      "zh": "主人；主持",
+      "ph": "/həʊst/",
+      "phonics": "h-o-st",
+      "ex": "He is the host of the show.",
+      "exzh": "他是节目的主持人。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What are you doing?",
+      "zh": "你在做什么？"
+    },
+    {
+      "en": "I'm watching TV.",
+      "zh": "我在看电视。"
+    },
+    {
+      "en": "Is she reading a newspaper?",
+      "zh": "她在看报纸吗？"
+    },
+    {
+      "en": "No, she's washing the dishes.",
+      "zh": "不，她在洗碗。"
+    },
+    {
+      "en": "What are they doing?",
+      "zh": "他们在做什么？"
+    },
+    {
+      "en": "They're listening to a CD.",
+      "zh": "他们在听光盘。"
+    },
+    {
+      "en": "Are you making soup?",
+      "zh": "你在做汤吗？"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "现在进行时结构",
+      "desc": "be (am/is/are) + 动词-ing 表示正在进行的动作。",
+      "ex": "I am watching TV."
+    },
+    {
+      "point": "what 问动作",
+      "desc": "用 What are you doing? 询问对方正在做什么。",
+      "ex": "What is he doing? He's reading."
+    },
+    {
+      "point": "进行时一般疑问",
+      "desc": "把 be 动词提前构成一般疑问句。",
+      "ex": "Are you cleaning? Yes, I am."
+    },
+    {
+      "point": "动词-ing 变化",
+      "desc": "一般直接加 -ing，以 e 结尾去 e 加 -ing（make→making）。",
+      "ex": "use → using, wash → washing"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I am watching TV.",
+      "question": "听到的是？",
+      "options": [
+        "我在看电视。",
+        "我在读书。",
+        "我在听音乐。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "She is washing the dishes.",
+      "question": "听到的是？",
+      "options": [
+        "她在洗碗。",
+        "她在做饭。",
+        "她在扫地。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "报纸",
+      "question": "“报纸”的英文是？",
+      "options": [
+        "newspaper",
+        "notebook",
+        "paper"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "汤",
+      "question": "“汤”的英文是？",
+      "options": [
+        "soup",
+        "soap",
+        "soon"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "电影",
+      "question": "“电影”的英文是？",
+      "options": [
+        "movie",
+        "move",
+        "more"
+      ],
+      "answer": 0
+    }
+  ]
+}

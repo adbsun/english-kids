@@ -1,0 +1,269 @@
+{
+  "book": "g7b",
+  "unit": "u1",
+  "title": "Unit 1 Can you play the guitar?",
+  "subtitle": "才艺 · 俱乐部 · 能力",
+  "words": [
+    {
+      "en": "sing",
+      "zh": "唱歌",
+      "ph": "/sɪŋ/",
+      "phonics": "s-i-ng",
+      "ex": "I can sing.",
+      "exzh": "我会唱歌。"
+    },
+    {
+      "en": "swim",
+      "zh": "游泳",
+      "ph": "/swɪm/",
+      "phonics": "s-w-i-m",
+      "ex": "Can you swim?",
+      "exzh": "你会游泳吗？"
+    },
+    {
+      "en": "dance",
+      "zh": "跳舞",
+      "ph": "/dɑːns/",
+      "phonics": "d-a-n-ce",
+      "ex": "I can dance.",
+      "exzh": "我会跳舞。"
+    },
+    {
+      "en": "draw",
+      "zh": "画画",
+      "ph": "/drɔː/",
+      "phonics": "d-r-aw",
+      "ex": "I can draw.",
+      "exzh": "我会画画。"
+    },
+    {
+      "en": "speak",
+      "zh": "说",
+      "ph": "/spiːk/",
+      "phonics": "sp-ee-k",
+      "ex": "I can speak English.",
+      "exzh": "我会说英语。"
+    },
+    {
+      "en": "join",
+      "zh": "加入",
+      "ph": "/dʒɔɪn/",
+      "phonics": "j-oi-n",
+      "ex": "Join the club!",
+      "exzh": "加入俱乐部吧！"
+    },
+    {
+      "en": "club",
+      "zh": "俱乐部",
+      "ph": "/klʌb/",
+      "phonics": "c-l-u-b",
+      "ex": "I join the art club.",
+      "exzh": "我加入美术俱乐部。"
+    },
+    {
+      "en": "tell",
+      "zh": "告诉",
+      "ph": "/tel/",
+      "phonics": "t-e-ll",
+      "ex": "Tell me a story.",
+      "exzh": "给我讲个故事。"
+    },
+    {
+      "en": "story",
+      "zh": "故事",
+      "ph": "/ˈstɔːri/",
+      "phonics": "sto-ry",
+      "ex": "I like stories.",
+      "exzh": "我喜欢故事。"
+    },
+    {
+      "en": "write",
+      "zh": "写",
+      "ph": "/raɪt/",
+      "phonics": "w-r-i-te",
+      "ex": "I can write.",
+      "exzh": "我会写字。"
+    },
+    {
+      "en": "show",
+      "zh": "展示",
+      "ph": "/ʃəʊ/",
+      "phonics": "sh-ow",
+      "ex": "Show me your picture.",
+      "exzh": "给我看你的画。"
+    },
+    {
+      "en": "talk",
+      "zh": "交谈",
+      "ph": "/tɔːk/",
+      "phonics": "t-al-k",
+      "ex": "We talk in English.",
+      "exzh": "我们用英语交谈。"
+    },
+    {
+      "en": "drum",
+      "zh": "鼓",
+      "ph": "/drʌm/",
+      "phonics": "d-r-u-m",
+      "ex": "I play the drum.",
+      "exzh": "我打鼓。"
+    },
+    {
+      "en": "piano",
+      "zh": "钢琴",
+      "ph": "/piˈænəʊ/",
+      "phonics": "pi-a-no",
+      "ex": "She plays the piano.",
+      "exzh": "她弹钢琴。"
+    },
+    {
+      "en": "violin",
+      "zh": "小提琴",
+      "ph": "/ˌvaɪəˈlɪn/",
+      "phonics": "vi-o-lin",
+      "ex": "He plays the violin.",
+      "exzh": "他拉小提琴。"
+    },
+    {
+      "en": "also",
+      "zh": "也",
+      "ph": "/ˈɔːlsəʊ/",
+      "phonics": "al-so",
+      "ex": "I also like art.",
+      "exzh": "我也喜欢美术。"
+    },
+    {
+      "en": "people",
+      "zh": "人们",
+      "ph": "/ˈpiːpl/",
+      "phonics": "peo-ple",
+      "ex": "People are kind.",
+      "exzh": "人们很友善。"
+    },
+    {
+      "en": "home",
+      "zh": "家",
+      "ph": "/həʊm/",
+      "phonics": "h-o-me",
+      "ex": "I go home.",
+      "exzh": "我回家。"
+    },
+    {
+      "en": "make",
+      "zh": "制作",
+      "ph": "/meɪk/",
+      "phonics": "m-a-ke",
+      "ex": "We make friends.",
+      "exzh": "我们交朋友。"
+    },
+    {
+      "en": "teach",
+      "zh": "教",
+      "ph": "/tiːtʃ/",
+      "phonics": "t-ee-ch",
+      "ex": "I teach English.",
+      "exzh": "我教英语。"
+    },
+    {
+      "en": "musician",
+      "zh": "音乐家",
+      "ph": "/mjuˈzɪʃn/",
+      "phonics": "mu-si-cian",
+      "ex": "He is a musician.",
+      "exzh": "他是一名音乐家。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I want to join the art club.",
+      "zh": "我想加入美术俱乐部。"
+    },
+    {
+      "en": "Can you draw?",
+      "zh": "你会画画吗？"
+    },
+    {
+      "en": "Yes, I can.",
+      "zh": "是的，我会。"
+    },
+    {
+      "en": "What about you? Can you sing?",
+      "zh": "你呢？你会唱歌吗？"
+    },
+    {
+      "en": "No, I can’t. But I can play the guitar.",
+      "zh": "不，我不会。但我会弹吉他。"
+    },
+    {
+      "en": "What club do you want to join?",
+      "zh": "你想加入什么俱乐部？"
+    },
+    {
+      "en": "I want to join the music club.",
+      "zh": "我想加入音乐俱乐部。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "情态动词 can",
+      "desc": "用 Can you + 动词? 询问能力，用 Yes/No 回答。",
+      "ex": "Can you swim?"
+    },
+    {
+      "point": "加入俱乐部",
+      "desc": "用 want to join + 俱乐部 表达意愿。",
+      "ex": "I want to join the art club."
+    },
+    {
+      "point": "乐器表达",
+      "desc": "乐器前加 the，如 play the piano / play the guitar。",
+      "ex": "I can play the guitar."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Can you swim?",
+      "question": "听到的是？",
+      "options": [
+        "你会游泳吗？",
+        "你会唱歌吗？",
+        "你会画画吗？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "加入",
+      "question": "“加入”的英文是？",
+      "options": [
+        "join",
+        "draw",
+        "talk"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "钢琴",
+      "question": "“钢琴”的英文是？",
+      "options": [
+        "piano",
+        "drum",
+        "violin"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I can play the guitar.",
+      "question": "听到的是？",
+      "options": [
+        "我会弹吉他。",
+        "我会画画。",
+        "我想加入俱乐部。"
+      ],
+      "answer": 0
+    }
+  ]
+}

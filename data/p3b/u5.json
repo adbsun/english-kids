@@ -1,0 +1,143 @@
+{
+  "book": "p3b",
+  "unit": "u5",
+  "title": "Unit 5 Do you like pears?",
+  "subtitle": "水果 · 喜好 · 食物",
+  "words": [
+    {
+      "en": "pear",
+      "zh": "梨",
+      "ph": "/peə(r)/",
+      "phonics": "p-ear",
+      "ex": "I like pears.",
+      "exzh": "我喜欢梨。"
+    },
+    {
+      "en": "apple",
+      "zh": "苹果",
+      "ph": "/ˈæpl/",
+      "phonics": "a-pple",
+      "ex": "An apple a day.",
+      "exzh": "一天一苹果。"
+    },
+    {
+      "en": "banana",
+      "zh": "香蕉",
+      "ph": "/bəˈnɑːnə/",
+      "phonics": "ba-na-na",
+      "ex": "I have a banana.",
+      "exzh": "我有一根香蕉。"
+    },
+    {
+      "en": "orange",
+      "zh": "橙子",
+      "ph": "/ˈɒrɪndʒ/",
+      "phonics": "o-range",
+      "ex": "The orange is sweet.",
+      "exzh": "橙子很甜。"
+    },
+    {
+      "en": "watermelon",
+      "zh": "西瓜",
+      "ph": "/ˈwɔːtəmelən/",
+      "phonics": "wa-ter-me-lon",
+      "ex": "I like watermelon.",
+      "exzh": "我喜欢西瓜。"
+    },
+    {
+      "en": "strawberry",
+      "zh": "草莓",
+      "ph": "/ˈstrɔːbəri/",
+      "phonics": "straw-be-rr-y",
+      "ex": "Strawberries are red.",
+      "exzh": "草莓是红色的。"
+    },
+    {
+      "en": "grape",
+      "zh": "葡萄",
+      "ph": "/ɡreɪp/",
+      "phonics": "g-ra-pe",
+      "ex": "I do not like grapes.",
+      "exzh": "我不喜欢葡萄。"
+    },
+    {
+      "en": "buy",
+      "zh": "买",
+      "ph": "/baɪ/",
+      "phonics": "b-uy",
+      "ex": "Let's buy fruit.",
+      "exzh": "我们买水果吧。"
+    },
+    {
+      "en": "fruit",
+      "zh": "水果",
+      "ph": "/fruːt/",
+      "phonics": "f-r-ui-t",
+      "ex": "Fruit is healthy.",
+      "exzh": "水果很健康。"
+    },
+    {
+      "en": "like",
+      "zh": "喜欢",
+      "ph": "/laɪk/",
+      "phonics": "l-i-ke",
+      "ex": "Do you like it?",
+      "exzh": "你喜欢它吗？"
+    }
+  ],
+  "dialogue": [
+    { "en": "Do you like pears?", "zh": "你喜欢梨吗？" },
+    { "en": "Yes, I do. I like pears.", "zh": "是的，我喜欢。我喜欢梨。" },
+    { "en": "Do you like watermelons?", "zh": "你喜欢西瓜吗？" },
+    { "en": "No, I don't. I like apples.", "zh": "不，我不喜欢。我喜欢苹果。" },
+    { "en": "Let's buy some fruit!", "zh": "我们买些水果吧！" },
+    { "en": "Great!", "zh": "太好了！" }
+  ],
+  "grammar": [
+    {
+      "point": "Do you like ...? 询问喜好",
+      "desc": "用 Do you like + 水果? 询问对方是否喜欢某物，肯定回答 Yes, I do. 否定回答 No, I don't.",
+      "ex": "— Do you like apples? — Yes, I do."
+    },
+    {
+      "point": "可数名词复数",
+      "desc": "表示多个水果时在词尾加 s，如 pear → pears, banana → bananas。",
+      "ex": "I like bananas. 我喜欢香蕉。"
+    },
+    {
+      "point": "I like / I don't like ...",
+      "desc": "用 I like + 食物 表达喜欢，用 I don't like + 食物 表达不喜欢。",
+      "ex": "I don't like grapes. 我不喜欢葡萄。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["pear", "apple", "grape"],
+      "answer": 2,
+      "audio": "grape"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：香蕉",
+      "options": ["banana", "orange", "strawberry"],
+      "answer": 0,
+      "zh": "香蕉"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["watermelon", "fruit", "buy"],
+      "answer": 0,
+      "audio": "watermelon"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：橙子",
+      "options": ["grape", "orange", "apple"],
+      "answer": 1,
+      "zh": "橙子"
+    }
+  ]
+}

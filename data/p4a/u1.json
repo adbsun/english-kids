@@ -1,0 +1,189 @@
+{
+  "book": "p4a",
+  "unit": "u1",
+  "title": "Unit 1 My classroom",
+  "subtitle": "教室 · 物品 · 位置",
+  "words": [
+    {
+      "en": "classroom",
+      "zh": "教室",
+      "ph": "/ˈklɑːsruːm/",
+      "phonics": "class-room",
+      "ex": "This is my classroom.",
+      "exzh": "这是我的教室。"
+    },
+    {
+      "en": "window",
+      "zh": "窗户",
+      "ph": "/ˈwɪndəʊ/",
+      "phonics": "win-dow",
+      "ex": "Open the window.",
+      "exzh": "打开窗户。"
+    },
+    {
+      "en": "blackboard",
+      "zh": "黑板",
+      "ph": "/ˈblækbɔːd/",
+      "phonics": "black-board",
+      "ex": "Clean the blackboard.",
+      "exzh": "擦黑板。"
+    },
+    {
+      "en": "light",
+      "zh": "灯",
+      "ph": "/laɪt/",
+      "phonics": "l-i-gh-t",
+      "ex": "Turn on the light.",
+      "exzh": "打开灯。"
+    },
+    {
+      "en": "picture",
+      "zh": "图画",
+      "ph": "/ˈpɪktʃə(r)/",
+      "phonics": "pic-ture",
+      "ex": "I see a picture.",
+      "exzh": "我看见一幅画。"
+    },
+    {
+      "en": "door",
+      "zh": "门",
+      "ph": "/dɔː(r)/",
+      "phonics": "d-oor",
+      "ex": "Close the door.",
+      "exzh": "关上门。"
+    },
+    {
+      "en": "computer",
+      "zh": "计算机",
+      "ph": "/kəmˈpjuːtə(r)/",
+      "phonics": "com-pu-ter",
+      "ex": "The computer is new.",
+      "exzh": "这台电脑是新的。"
+    },
+    {
+      "en": "fan",
+      "zh": "风扇",
+      "ph": "/fæn/",
+      "phonics": "f-a-n",
+      "ex": "The fan is blue.",
+      "exzh": "风扇是蓝色的。"
+    },
+    {
+      "en": "wall",
+      "zh": "墙壁",
+      "ph": "/wɔːl/",
+      "phonics": "w-all",
+      "ex": "The wall is white.",
+      "exzh": "墙是白色的。"
+    },
+    {
+      "en": "floor",
+      "zh": "地板",
+      "ph": "/flɔː(r)/",
+      "phonics": "f-l-oor",
+      "ex": "Sweep the floor.",
+      "exzh": "扫地。"
+    },
+    {
+      "en": "clean",
+      "zh": "打扫",
+      "ph": "/kliːn/",
+      "phonics": "c-lee-n",
+      "ex": "Let's clean the room.",
+      "exzh": "我们打扫教室吧。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Hey, Zhang Peng! We have a new classroom.",
+      "zh": "嘿，张鹏！我们有间新教室。"
+    },
+    {
+      "en": "Really? What is in the classroom?",
+      "zh": "真的吗？教室里有什么？"
+    },
+    {
+      "en": "Let's go and see!",
+      "zh": "我们去看看吧！"
+    },
+    {
+      "en": "It is so big!",
+      "zh": "好大呀！"
+    },
+    {
+      "en": "Look! My picture!",
+      "zh": "看！我的画！"
+    },
+    {
+      "en": "Where is it?",
+      "zh": "它在哪儿？"
+    },
+    {
+      "en": "It is near the window.",
+      "zh": "它在窗户旁边。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "询问位置",
+      "desc": "用 Where is it? 询问物品位置。",
+      "ex": "Where is the picture?"
+    },
+    {
+      "point": "描述位置",
+      "desc": "用 near / on / under 描述物品位置。",
+      "ex": "It is near the window."
+    },
+    {
+      "point": "提出建议",
+      "desc": "用 Let’s + 动词 提建议。",
+      "ex": "Let's clean the classroom."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Open the window.",
+      "question": "听到的是？",
+      "options": [
+        "打开窗户。",
+        "关上门。",
+        "擦黑板。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "电脑",
+      "question": "“电脑”的英文是？",
+      "options": [
+        "computer",
+        "window",
+        "door"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "黑板",
+      "question": "“黑板”的英文是？",
+      "options": [
+        "blackboard",
+        "light",
+        "fan"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Let's clean the classroom!",
+      "question": "听到的是？",
+      "options": [
+        "我们打扫教室吧！",
+        "我们去看吧！",
+        "教室好大呀！"
+      ],
+      "answer": 0
+    }
+  ]
+}

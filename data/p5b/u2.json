@@ -1,0 +1,193 @@
+{
+  "book": "p5b",
+  "unit": "u2",
+  "title": "Unit 2 My favourite season",
+  "subtitle": "季节 · 天气 · 活动",
+  "words": [
+    {
+      "en": "spring",
+      "zh": "春天",
+      "ph": "/sprɪŋ/",
+      "phonics": "sp-r-i-ng",
+      "ex": "Spring is warm.",
+      "exzh": "春天很温暖。"
+    },
+    {
+      "en": "summer",
+      "zh": "夏天",
+      "ph": "/ˈsʌmə(r)/",
+      "phonics": "su-m-mer",
+      "ex": "Summer is hot.",
+      "exzh": "夏天很热。"
+    },
+    {
+      "en": "autumn",
+      "zh": "秋天",
+      "ph": "/ˈɔːtəm/",
+      "phonics": "au-tumn",
+      "ex": "Autumn is cool.",
+      "exzh": "秋天很凉爽。"
+    },
+    {
+      "en": "winter",
+      "zh": "冬天",
+      "ph": "/ˈwɪntə(r)/",
+      "phonics": "win-ter",
+      "ex": "Winter is cold.",
+      "exzh": "冬天很冷。"
+    },
+    {
+      "en": "season",
+      "zh": "季节",
+      "ph": "/ˈsiːzn/",
+      "phonics": "sea-son",
+      "ex": "What is your favourite season?",
+      "exzh": "你最喜欢的季节是哪个？"
+    },
+    {
+      "en": "picnic",
+      "zh": "野餐",
+      "ph": "/ˈpɪknɪk/",
+      "phonics": "pi-c-nic",
+      "ex": "Let's have a picnic.",
+      "exzh": "我们去野餐吧。"
+    },
+    {
+      "en": "pick",
+      "zh": "采摘",
+      "ph": "/pɪk/",
+      "phonics": "p-i-ck",
+      "ex": "I pick apples.",
+      "exzh": "我摘苹果。"
+    },
+    {
+      "en": "snowman",
+      "zh": "雪人",
+      "ph": "/ˈsnəʊmæn/",
+      "phonics": "snow-man",
+      "ex": "Let's make a snowman.",
+      "exzh": "我们堆雪人吧。"
+    },
+    {
+      "en": "which",
+      "zh": "哪一个",
+      "ph": "/wɪtʃ/",
+      "phonics": "wh-i-ch",
+      "ex": "Which season do you like?",
+      "exzh": "你喜欢哪个季节？"
+    },
+    {
+      "en": "best",
+      "zh": "最",
+      "ph": "/best/",
+      "phonics": "b-e-s-t",
+      "ex": "I like autumn best.",
+      "exzh": "我最喜欢秋天。"
+    },
+    {
+      "en": "because",
+      "zh": "因为",
+      "ph": "/bɪˈkɒz/",
+      "phonics": "be-cau-se",
+      "ex": "I like summer because of ice cream.",
+      "exzh": "我喜欢夏天因为有冰淇淋。"
+    },
+    {
+      "en": "vacation",
+      "zh": "假期",
+      "ph": "/vəˈkeɪʃn/",
+      "phonics": "va-ca-tion",
+      "ex": "Summer vacation is long.",
+      "exzh": "暑假很长。"
+    },
+    {
+      "en": "leaf",
+      "zh": "叶子",
+      "ph": "/liːf/",
+      "phonics": "l-ee-f",
+      "ex": "The leaf is red.",
+      "exzh": "叶子是红色的。"
+    },
+    {
+      "en": "paint",
+      "zh": "画画",
+      "ph": "/peɪnt/",
+      "phonics": "p-ai-n-t",
+      "ex": "I paint a picture.",
+      "exzh": "我画一幅画。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Which season do you like best?",
+      "zh": "你最喜欢哪个季节？"
+    },
+    {
+      "en": "I like autumn best.",
+      "zh": "我最喜欢秋天。"
+    },
+    {
+      "en": "Why do you like autumn?",
+      "zh": "你为什么喜欢秋天？"
+    },
+    {
+      "en": "Because I can pick apples.",
+      "zh": "因为我可以摘苹果。"
+    },
+    {
+      "en": "I like winter. I can make a snowman.",
+      "zh": "我喜欢冬天。我可以堆雪人。"
+    },
+    {
+      "en": "That's fun! Let's have a picnic in spring. The leaves are green.",
+      "zh": "那真有趣！我们春天去野餐吧。叶子是绿色的。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "Which season do you like best?",
+      "desc": "用来询问对方最喜欢的季节，best 表示“最”。",
+      "ex": "— Which season do you like best? — I like summer best."
+    },
+    {
+      "point": "because 表示原因",
+      "desc": "用 Why 提问原因时，用 Because 开头来回答，说明喜欢某事物的理由。",
+      "ex": "— Why do you like winter? — Because I can make a snowman."
+    },
+    {
+      "point": "四季与天气",
+      "desc": "spring（温暖）、summer（炎热）、autumn（凉爽）、winter（寒冷）用来描述季节的特点。",
+      "ex": "Spring is warm and the leaves are green."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的季节。",
+      "options": ["autumn", "summer", "winter"],
+      "answer": 0,
+      "audio": "autumn"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“冬天”对应的单词。",
+      "options": ["winter", "season", "spring"],
+      "answer": 0,
+      "zh": "冬天"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["snowman", "picnic", "paint"],
+      "answer": 0,
+      "audio": "snowman"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“因为”对应的单词。",
+      "options": ["because", "which", "best"],
+      "answer": 0,
+      "zh": "因为"
+    }
+  ]
+}

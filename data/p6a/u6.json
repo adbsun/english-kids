@@ -1,0 +1,241 @@
+{
+  "book": "p6a",
+  "unit": "u6",
+  "title": "Unit 6 How do you feel?",
+  "subtitle": "情绪 · 健康 · 建议",
+  "words": [
+    {
+      "en": "angry",
+      "zh": "生气的",
+      "ph": "/ˈæŋɡri/",
+      "phonics": "a-ng-ry",
+      "ex": "Don't be angry.",
+      "exzh": "别生气。"
+    },
+    {
+      "en": "afraid",
+      "zh": "害怕的",
+      "ph": "/əˈfreɪd/",
+      "phonics": "a-fra-id",
+      "ex": "I am afraid of dogs.",
+      "exzh": "我怕狗。"
+    },
+    {
+      "en": "sad",
+      "zh": "伤心的",
+      "ph": "/sæd/",
+      "phonics": "s-a-d",
+      "ex": "I feel sad.",
+      "exzh": "我感到难过。"
+    },
+    {
+      "en": "worried",
+      "zh": "担心的",
+      "ph": "/ˈwʌrid/",
+      "phonics": "wo-r-ried",
+      "ex": "She is worried.",
+      "exzh": "她很担心。"
+    },
+    {
+      "en": "happy",
+      "zh": "开心的",
+      "ph": "/ˈhæpi/",
+      "phonics": "ha-ppy",
+      "ex": "I am so happy.",
+      "exzh": "我好开心。"
+    },
+    {
+      "en": "see a doctor",
+      "zh": "看医生",
+      "ph": "/siː ə ˈdɒktə(r)/",
+      "phonics": "s-ee a doc-tor",
+      "ex": "You should see a doctor.",
+      "exzh": "你应该去看医生。"
+    },
+    {
+      "en": "more",
+      "zh": "更多的",
+      "ph": "/mɔː(r)/",
+      "phonics": "m-or-e",
+      "ex": "One more.",
+      "exzh": "再来一个。"
+    },
+    {
+      "en": "deep",
+      "zh": "深的",
+      "ph": "/diːp/",
+      "phonics": "d-ee-p",
+      "ex": "Take a deep breath.",
+      "exzh": "深呼吸。"
+    },
+    {
+      "en": "breath",
+      "zh": "呼吸",
+      "ph": "/breθ/",
+      "phonics": "b-r-ea-th",
+      "ex": "Take a breath.",
+      "exzh": "吸一口气。"
+    },
+    {
+      "en": "count",
+      "zh": "数",
+      "ph": "/kaʊnt/",
+      "phonics": "c-ou-n-t",
+      "ex": "Count to ten.",
+      "exzh": "数到十。"
+    },
+    {
+      "en": "chase",
+      "zh": "追赶",
+      "ph": "/tʃeɪs/",
+      "phonics": "ch-a-se",
+      "ex": "The cat chases the mouse.",
+      "exzh": "猫追老鼠。"
+    },
+    {
+      "en": "mice",
+      "zh": "老鼠",
+      "ph": "/maɪs/",
+      "phonics": "m-i-ce",
+      "ex": "The mice are small.",
+      "exzh": "老鼠很小。"
+    },
+    {
+      "en": "bad",
+      "zh": "坏的",
+      "ph": "/bæd/",
+      "phonics": "b-a-d",
+      "ex": "I feel bad.",
+      "exzh": "我感到不舒服。"
+    },
+    {
+      "en": "hurt",
+      "zh": "受伤",
+      "ph": "/hɜːt/",
+      "phonics": "h-u-r-t",
+      "ex": "My leg hurts.",
+      "exzh": "我的腿受伤了。"
+    },
+    {
+      "en": "ill",
+      "zh": "生病的",
+      "ph": "/ɪl/",
+      "phonics": "i-ll",
+      "ex": "He is ill.",
+      "exzh": "他生病了。"
+    },
+    {
+      "en": "wrong",
+      "zh": "错误的",
+      "ph": "/rɒŋ/",
+      "phonics": "w-r-o-ng",
+      "ex": "What is wrong?",
+      "exzh": "怎么了？"
+    },
+    {
+      "en": "should",
+      "zh": "应该",
+      "ph": "/ʃʊd/",
+      "phonics": "sh-ou-ld",
+      "ex": "You should rest.",
+      "exzh": "你应该休息。"
+    },
+    {
+      "en": "feel",
+      "zh": "感觉",
+      "ph": "/fiːl/",
+      "phonics": "f-ee-l",
+      "ex": "How do you feel?",
+      "exzh": "你感觉怎么样？"
+    },
+    {
+      "en": "well",
+      "zh": "健康的",
+      "ph": "/wel/",
+      "phonics": "w-e-ll",
+      "ex": "I am not well.",
+      "exzh": "我身体不舒服。"
+    },
+    {
+      "en": "sit",
+      "zh": "坐",
+      "ph": "/sɪt/",
+      "phonics": "s-i-t",
+      "ex": "Sit down, please.",
+      "exzh": "请坐。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "How do you feel?",
+      "zh": "你感觉怎么样？"
+    },
+    {
+      "en": "I am sad. My cat is ill.",
+      "zh": "我很难过。我的猫生病了。"
+    },
+    {
+      "en": "Don't be angry.",
+      "zh": "别生气。"
+    },
+    {
+      "en": "The dog chases the mice. I am afraid.",
+      "zh": "狗在追老鼠。我很害怕。"
+    },
+    {
+      "en": "You should see a doctor.",
+      "zh": "你应该去看医生。"
+    },
+    {
+      "en": "You're right. I feel bad. Take a deep breath and count to ten. I feel better now.",
+      "zh": "你说得对。我感觉不舒服。深呼吸，数到十。我现在好些了。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "How do you feel? 询问感受",
+      "desc": "用来询问对方的情绪或身体状况，回答用 I am + 形容词（happy / sad / angry / worried / afraid）。",
+      "ex": "— How do you feel? — I am happy."
+    },
+    {
+      "point": "should 表示建议",
+      "desc": "should 是情态动词，后接动词原形，表示“应该”，常用来提出建议。",
+      "ex": "You should see a doctor. You should take a deep breath."
+    },
+    {
+      "point": "情绪形容词",
+      "desc": "angry（生气的）、afraid（害怕的）、sad（伤心的）、worried（担心的）、happy（开心的）用来描述情绪。",
+      "ex": "The child is worried because he is ill."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的情绪词。",
+      "options": ["angry", "happy", "worried"],
+      "answer": 0,
+      "audio": "angry"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“害怕的”对应的单词。",
+      "options": ["afraid", "sad", "ill"],
+      "answer": 0,
+      "zh": "害怕的"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的短语。",
+      "options": ["see a doctor", "take a deep breath", "count to ten"],
+      "answer": 0,
+      "audio": "see a doctor"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“应该”对应的单词。",
+      "options": ["should", "feel", "hurt"],
+      "answer": 0,
+      "zh": "应该"
+    }
+  ]
+}

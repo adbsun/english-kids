@@ -1,0 +1,151 @@
+{
+  "book": "p4b",
+  "unit": "u5",
+  "title": "Unit 5 My clothes",
+  "subtitle": "衣服 · 穿戴 · 描述",
+  "words": [
+    {
+      "en": "clothes",
+      "zh": "衣服",
+      "ph": "/kləʊðz/",
+      "phonics": "c-lo-thes",
+      "ex": "I like my clothes.",
+      "exzh": "我喜欢我的衣服。"
+    },
+    {
+      "en": "pants",
+      "zh": "裤子",
+      "ph": "/pænts/",
+      "phonics": "p-a-n-ts",
+      "ex": "My pants are blue.",
+      "exzh": "我的裤子是蓝色的。"
+    },
+    {
+      "en": "hat",
+      "zh": "帽子",
+      "ph": "/hæt/",
+      "phonics": "h-a-t",
+      "ex": "I have a red hat.",
+      "exzh": "我有一顶红色的帽子。"
+    },
+    {
+      "en": "dress",
+      "zh": "连衣裙",
+      "ph": "/dres/",
+      "phonics": "d-re-ss",
+      "ex": "The dress is pretty.",
+      "exzh": "这条连衣裙很漂亮。"
+    },
+    {
+      "en": "skirt",
+      "zh": "短裙",
+      "ph": "/skɜːt/",
+      "phonics": "sk-i-rt",
+      "ex": "I like the skirt.",
+      "exzh": "我喜欢这条短裙。"
+    },
+    {
+      "en": "coat",
+      "zh": "外套",
+      "ph": "/kəʊt/",
+      "phonics": "c-oa-t",
+      "ex": "My coat is warm.",
+      "exzh": "我的外套很暖和。"
+    },
+    {
+      "en": "sweater",
+      "zh": "毛衣",
+      "ph": "/ˈswetə(r)/",
+      "phonics": "swea-ter",
+      "ex": "The sweater is green.",
+      "exzh": "这件毛衣是绿色的。"
+    },
+    {
+      "en": "sock",
+      "zh": "袜子",
+      "ph": "/sɒk/",
+      "phonics": "s-o-ck",
+      "ex": "Where is my sock?",
+      "exzh": "我的袜子在哪里？"
+    },
+    {
+      "en": "shorts",
+      "zh": "短裤",
+      "ph": "/ʃɔːts/",
+      "phonics": "sh-or-ts",
+      "ex": "These shorts are new.",
+      "exzh": "这条短裤是新的。"
+    },
+    {
+      "en": "jacket",
+      "zh": "夹克",
+      "ph": "/ˈdʒækɪt/",
+      "phonics": "ja-ck-et",
+      "ex": "My jacket is yellow.",
+      "exzh": "我的夹克是黄色的。"
+    },
+    {
+      "en": "shirt",
+      "zh": "衬衫",
+      "ph": "/ʃɜːt/",
+      "phonics": "sh-i-rt",
+      "ex": "His shirt is white.",
+      "exzh": "他的衬衫是白色的。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Where is my shirt?", "zh": "我的衬衫在哪里？" },
+    { "en": "It is on the bed.", "zh": "它在床上。" },
+    { "en": "I like your red dress.", "zh": "我喜欢你的红色连衣裙。" },
+    { "en": "Thank you!", "zh": "谢谢你！" },
+    { "en": "My shoes are under the table.", "zh": "我的鞋在桌子下面。" },
+    { "en": "Put on your coat. It is cold.", "zh": "穿上你的外套。天冷了。" }
+  ],
+  "grammar": [
+    {
+      "point": "衣物词汇",
+      "desc": "clothes 衣服, shirt 衬衫, dress 连衣裙, skirt 短裙, coat 外套, sweater 毛衣, sock 袜子, shorts 短裤, jacket 夹克, hat 帽子, pants 裤子。",
+      "ex": "My coat is warm. 我的外套很暖和。"
+    },
+    {
+      "point": "Where is / are ...? 询问衣物位置",
+      "desc": "用 Where is + 单数衣物? 或 Where are + 复数衣物? 询问位置。",
+      "ex": "— Where are my socks? — They are on the bed."
+    },
+    {
+      "point": "颜色 + 衣物",
+      "desc": "用 颜色 + 衣物 描述衣服，如 red dress, blue pants, yellow jacket。",
+      "ex": "His shirt is white. 他的衬衫是白色的。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["dress", "skirt", "shirt"],
+      "answer": 2,
+      "audio": "shirt"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：毛衣",
+      "options": ["sweater", "coat", "sock"],
+      "answer": 0,
+      "zh": "毛衣"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["jacket", "shorts", "pants"],
+      "answer": 0,
+      "audio": "jacket"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：连衣裙",
+      "options": ["skirt", "dress", "hat"],
+      "answer": 1,
+      "zh": "连衣裙"
+    }
+  ]
+}

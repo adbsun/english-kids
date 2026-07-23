@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u9",
+  "title": "Unit 9 Have you ever been to a museum?",
+  "subtitle": "现在完成时 · 经历与地点",
+  "words": [
+    {
+      "en": "amusement",
+      "zh": "娱乐",
+      "ph": "/əˈmjuːzmənt/",
+      "phonics": "a-mu-se-ment",
+      "ex": "We went to an amusement park.",
+      "exzh": "我们去了游乐园。"
+    },
+    {
+      "en": "somewhere",
+      "zh": "某处",
+      "ph": "/ˈsʌmwer/",
+      "phonics": "some-where",
+      "ex": "Let's go somewhere fun.",
+      "exzh": "我们去个好玩的地方吧。"
+    },
+    {
+      "en": "camera",
+      "zh": "相机",
+      "ph": "/ˈkæmərə/",
+      "phonics": "ca-me-ra",
+      "ex": "Bring your camera.",
+      "exzh": "带上你的相机。"
+    },
+    {
+      "en": "invention",
+      "zh": "发明",
+      "ph": "/ɪnˈvenʃn/",
+      "phonics": "in-ven-tion",
+      "ex": "The telephone is a great invention.",
+      "exzh": "电话是一项伟大的发明。"
+    },
+    {
+      "en": "encourage",
+      "zh": "鼓励",
+      "ph": "/ɪnˈkʌrɪdʒ/",
+      "phonics": "en-cou-rage",
+      "ex": "Parents encourage their kids.",
+      "exzh": "父母鼓励孩子。"
+    },
+    {
+      "en": "social",
+      "zh": "社会的",
+      "ph": "/ˈsoʊʃl/",
+      "phonics": "so-cial",
+      "ex": "He is a social person.",
+      "exzh": "他是个善于社交的人。"
+    },
+    {
+      "en": "peaceful",
+      "zh": "和平的；安宁的",
+      "ph": "/ˈpiːsfl/",
+      "phonics": "peace-ful",
+      "ex": "The park is peaceful.",
+      "exzh": "公园很安宁。"
+    },
+    {
+      "en": "performance",
+      "zh": "表演",
+      "ph": "/pərˈfɔːrməns/",
+      "phonics": "per-for-mance",
+      "ex": "The show was a great performance.",
+      "exzh": "演出非常精彩。"
+    },
+    {
+      "en": "ride",
+      "zh": "乘坐；骑",
+      "ph": "/raɪd/",
+      "phonics": "r-i-de",
+      "ex": "Let's ride the roller coaster.",
+      "exzh": "我们坐过山车吧。"
+    },
+    {
+      "en": "province",
+      "zh": "省",
+      "ph": "/ˈprɑːvɪns/",
+      "phonics": "pro-vince",
+      "ex": "Sichuan is a big province.",
+      "exzh": "四川是一个大省。"
+    },
+    {
+      "en": "unusual",
+      "zh": "不寻常的",
+      "ph": "/ʌnˈjuːʒuəl/",
+      "phonics": "un-u-sual",
+      "ex": "It is an unusual place.",
+      "exzh": "这是个不寻常的地方。"
+    },
+    {
+      "en": "fear",
+      "zh": "害怕",
+      "ph": "/fɪr/",
+      "phonics": "f-ea-r",
+      "ex": "Don't fear the dark.",
+      "exzh": "别怕黑。"
+    },
+    {
+      "en": "whether",
+      "zh": "是否",
+      "ph": "/ˈweðər/",
+      "phonics": "whe-ther",
+      "ex": "I wonder whether it rains.",
+      "exzh": "我想知道是否下雨。"
+    },
+    {
+      "en": "safe",
+      "zh": "安全的",
+      "ph": "/seɪf/",
+      "phonics": "s-a-fe",
+      "ex": "The park is safe for kids.",
+      "exzh": "这个公园对孩子安全。"
+    },
+    {
+      "en": "simply",
+      "zh": "仅仅；简单地",
+      "ph": "/ˈsɪmpli/",
+      "phonics": "sim-ply",
+      "ex": "It is simply beautiful.",
+      "exzh": "它简直美极了。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Have you ever been to a science museum?",
+      "zh": "你去过科学博物馆吗？"
+    },
+    {
+      "en": "Yes, I have. I went last year.",
+      "zh": "去过，我去年去的。"
+    },
+    {
+      "en": "Have you ever been to another province?",
+      "zh": "你去过别的省吗？"
+    },
+    {
+      "en": "No, I've never been there.",
+      "zh": "没，我从没去过。"
+    },
+    {
+      "en": "Let's ride the big roller coaster!",
+      "zh": "我们坐那个大过山车吧！"
+    },
+    {
+      "en": "The park is peaceful and safe.",
+      "zh": "这个公园安宁又安全。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "have been to 表经历",
+      "desc": "用 have/has been to + 地点 表示“去过某地（已回）”。",
+      "ex": "I have been to a museum."
+    },
+    {
+      "point": "ever 与 never",
+      "desc": "ever 用于疑问句“曾经”，never 用于否定句“从未”。",
+      "ex": "I have never been there."
+    },
+    {
+      "point": "have gone to 区别",
+      "desc": "have gone to 表示“去了未回”，have been to 表示“去过已回”。",
+      "ex": "He has gone to the park."
+    },
+    {
+      "point": "现在完成时与 ever 搭配",
+      "desc": "Have you ever + 过去分词? 询问经历。",
+      "ex": "Have you ever ridden a horse?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Have you ever been to a science museum?",
+      "question": "听到的是？",
+      "options": [
+        "你去过科学博物馆吗？",
+        "你去过别的省吗？",
+        "我们坐过山车吧！"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "相机",
+      "question": "“相机”的英文是？",
+      "options": [
+        "camera",
+        "ride",
+        "province"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "鼓励",
+      "question": "“鼓励”的英文是？",
+      "options": [
+        "encourage",
+        "invention",
+        "performance"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "No, I have never been there.",
+      "question": "听到的是？",
+      "options": [
+        "没，我从没去过。",
+        "是的，我去年去过。",
+        "这个公园安宁又安全。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "安宁的",
+      "question": "“安宁的”的英文是？",
+      "options": [
+        "peaceful",
+        "social",
+        "unusual"
+      ],
+      "answer": 0
+    }
+  ]
+}

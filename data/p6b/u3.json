@@ -1,0 +1,209 @@
+{
+  "book": "p6b",
+  "unit": "u3",
+  "title": "Unit 3 Where did you go?",
+  "subtitle": "过去式 · 旅行 · 活动",
+  "words": [
+    {
+      "en": "went",
+      "zh": "去（过去式）",
+      "ph": "/went/",
+      "phonics": "w-e-n-t",
+      "ex": "I went to the park.",
+      "exzh": "我去了公园。"
+    },
+    {
+      "en": "camp",
+      "zh": "营地",
+      "ph": "/kæmp/",
+      "phonics": "c-a-m-p",
+      "ex": "We went camping.",
+      "exzh": "我们去野营了。"
+    },
+    {
+      "en": "fish",
+      "zh": "钓鱼",
+      "ph": "/fɪʃ/",
+      "phonics": "f-i-sh",
+      "ex": "We went fishing.",
+      "exzh": "我们去钓鱼了。"
+    },
+    {
+      "en": "rode",
+      "zh": "骑（过去式）",
+      "ph": "/rəʊd/",
+      "phonics": "r-o-de",
+      "ex": "I rode a horse.",
+      "exzh": "我骑马了。"
+    },
+    {
+      "en": "hurt",
+      "zh": "受伤",
+      "ph": "/hɜːt/",
+      "phonics": "h-u-r-t",
+      "ex": "I hurt my foot.",
+      "exzh": "我弄伤了脚。"
+    },
+    {
+      "en": "ate",
+      "zh": "吃（过去式）",
+      "ph": "/eɪt/",
+      "phonics": "a-te",
+      "ex": "I ate fresh food.",
+      "exzh": "我吃了新鲜的食物。"
+    },
+    {
+      "en": "took",
+      "zh": "拍（过去式）",
+      "ph": "/tʊk/",
+      "phonics": "t-oo-k",
+      "ex": "I took pictures.",
+      "exzh": "我拍了照片。"
+    },
+    {
+      "en": "bought",
+      "zh": "买（过去式）",
+      "ph": "/bɔːt/",
+      "phonics": "b-ou-gh-t",
+      "ex": "I bought gifts.",
+      "exzh": "我买了礼物。"
+    },
+    {
+      "en": "gift",
+      "zh": "礼物",
+      "ph": "/ɡɪft/",
+      "phonics": "g-i-f-t",
+      "ex": "A nice gift.",
+      "exzh": "一份好礼物。"
+    },
+    {
+      "en": "fell",
+      "zh": "摔倒",
+      "ph": "/fel/",
+      "phonics": "f-e-ll",
+      "ex": "I fell off the bike.",
+      "exzh": "我从自行车上摔下来。"
+    },
+    {
+      "en": "Labour Day",
+      "zh": "劳动节",
+      "ph": "/ˈleɪbə(r) deɪ/",
+      "phonics": "La-bour Day",
+      "ex": "On Labour Day.",
+      "exzh": "在劳动节。"
+    },
+    {
+      "en": "mule",
+      "zh": "骡子",
+      "ph": "/mjuːl/",
+      "phonics": "m-u-le",
+      "ex": "A naughty mule.",
+      "exzh": "一匹淘气的骡子。"
+    },
+    {
+      "en": "beach",
+      "zh": "海滩",
+      "ph": "/biːtʃ/",
+      "phonics": "b-ee-ch",
+      "ex": "We played on the beach.",
+      "exzh": "我们在海滩上玩。"
+    },
+    {
+      "en": "basket",
+      "zh": "篮子",
+      "ph": "/ˈbɑːskɪt/",
+      "phonics": "ba-sket",
+      "ex": "A big basket.",
+      "exzh": "一个大篮子。"
+    },
+    {
+      "en": "licked",
+      "zh": "舔",
+      "ph": "/lɪkt/",
+      "phonics": "l-i-cked",
+      "ex": "The dog licked me.",
+      "exzh": "狗舔了我。"
+    },
+    {
+      "en": "laughed",
+      "zh": "笑",
+      "ph": "/lɑːft/",
+      "phonics": "l-au-gh-ed",
+      "ex": "We laughed a lot.",
+      "exzh": "我们笑了很多。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Where did you go last Labour Day?",
+      "zh": "上个劳动节你去哪里了？"
+    },
+    {
+      "en": "I went to a beautiful beach.",
+      "zh": "我去了一片美丽的海滩。"
+    },
+    {
+      "en": "What did you do there?",
+      "zh": "你在那里做了什么？"
+    },
+    {
+      "en": "I went fishing and rode a horse.",
+      "zh": "我去钓鱼了，还骑了马。"
+    },
+    {
+      "en": "Did you buy gifts?",
+      "zh": "你买礼物了吗？"
+    },
+    {
+      "en": "Yes, I bought a basket and a gift. The naughty mule licked me! We laughed a lot.",
+      "zh": "是的，我买了一个篮子和一份礼物。那匹淘气的骡子舔了我！我们笑个不停。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "过去式不规则动词（出行）",
+      "desc": "go→went、ride→rode、eat→ate、take→took、buy→bought、fall→fell；hurt 原形与过去式同形。",
+      "ex": "I went camping. I rode a horse. I took pictures."
+    },
+    {
+      "point": "Where did you go? / What did you do? 过去疑问",
+      "desc": "询问过去的地点和动作，did 后用动词原形。",
+      "ex": "— Where did you go? — I went to the beach."
+    },
+    {
+      "point": "过去活动短语",
+      "desc": "went camping（去野营）、went fishing（去钓鱼）、took pictures（拍照）、bought gifts（买礼物）。",
+      "ex": "We went fishing and took pictures."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的过去式。",
+      "options": ["rode", "went", "ate"],
+      "answer": 0,
+      "audio": "rode"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“去（过去式）”对应的单词。",
+      "options": ["went", "camp", "fish"],
+      "answer": 0,
+      "zh": "去（过去式）"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["bought", "took", "fell"],
+      "answer": 0,
+      "audio": "bought"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“礼物”对应的单词。",
+      "options": ["gift", "basket", "mule"],
+      "answer": 0,
+      "zh": "礼物"
+    }
+  ]
+}

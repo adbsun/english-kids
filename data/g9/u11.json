@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u11",
+  "title": "Unit 11 Sad movies make me cry.",
+  "subtitle": "make 使役用法 · 情绪与感受",
+  "words": [
+    {
+      "en": "make",
+      "zh": "使；使得",
+      "ph": "/meɪk/",
+      "phonics": "m-a-ke",
+      "ex": "Sad movies make me cry.",
+      "exzh": "悲伤的电影让我哭。"
+    },
+    {
+      "en": "drive",
+      "zh": "迫使；驾驶",
+      "ph": "/draɪv/",
+      "phonics": "d-r-i-ve",
+      "ex": "The loud noise drives me crazy.",
+      "exzh": "吵闹的声音让我发疯。"
+    },
+    {
+      "en": "friendship",
+      "zh": "友谊；友情",
+      "ph": "/ˈfrendʃɪp/",
+      "phonics": "f-ri-e-nd-shi-p",
+      "ex": "Good friendship makes life warm.",
+      "exzh": "美好的友谊让生活温暖。"
+    },
+    {
+      "en": "king",
+      "zh": "国王",
+      "ph": "/kɪŋ/",
+      "phonics": "k-i-ng",
+      "ex": "The king had great power.",
+      "exzh": "那位国王拥有巨大的权力。"
+    },
+    {
+      "en": "power",
+      "zh": "权力；力量",
+      "ph": "/ˈpaʊə(r)/",
+      "phonics": "p-ow-er",
+      "ex": "Knowledge is a kind of power.",
+      "exzh": "知识是一种力量。"
+    },
+    {
+      "en": "bank",
+      "zh": "银行；岸",
+      "ph": "/bæŋk/",
+      "phonics": "b-a-n-k",
+      "ex": "He works in a bank by the river.",
+      "exzh": "他在河边的银行工作。"
+    },
+    {
+      "en": "fame",
+      "zh": "名声；声誉",
+      "ph": "/feɪm/",
+      "phonics": "f-a-me",
+      "ex": "Money and fame don't always bring joy.",
+      "exzh": "金钱和名声并不总是带来快乐。"
+    },
+    {
+      "en": "examine",
+      "zh": "检查；审视",
+      "ph": "/ɪɡˈzæmɪn/",
+      "phonics": "e-x-a-mi-ne",
+      "ex": "The doctor will examine the patient.",
+      "exzh": "医生将检查那位病人。"
+    },
+    {
+      "en": "palace",
+      "zh": "宫殿",
+      "ph": "/ˈpæləs/",
+      "phonics": "p-a-la-ce",
+      "ex": "The king lived in a big palace.",
+      "exzh": "国王住在一座大宫殿里。"
+    },
+    {
+      "en": "pale",
+      "zh": "苍白的；灰白的",
+      "ph": "/peɪl/",
+      "phonics": "p-a-le",
+      "ex": "He looked pale after the illness.",
+      "exzh": "病后他看起来脸色苍白。"
+    },
+    {
+      "en": "wealth",
+      "zh": "财富；富裕",
+      "ph": "/welθ/",
+      "phonics": "w-ea-l-th",
+      "ex": "Health is better than wealth.",
+      "exzh": "健康胜过财富。"
+    },
+    {
+      "en": "grey",
+      "zh": "灰色的；灰白色的",
+      "ph": "/ɡreɪ/",
+      "phonics": "g-r-ey",
+      "ex": "The sky turned grey before the rain.",
+      "exzh": "下雨前天空变成了灰色。"
+    },
+    {
+      "en": "lemon",
+      "zh": "柠檬",
+      "ph": "/ˈlemən/",
+      "phonics": "l-e-m-o-n",
+      "ex": "The lemon tastes very sour.",
+      "exzh": "柠檬尝起来很酸。"
+    },
+    {
+      "en": "uncomfortable",
+      "zh": "不舒服的；不舒适的",
+      "ph": "/ʌnˈkʌmftəbl/",
+      "phonics": "u-n-com-f-or-ta-ble",
+      "ex": "The hard chair made me uncomfortable.",
+      "exzh": "那把硬椅子让我不舒服。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Sad movies make me cry every time.",
+      "zh": "悲伤的电影每次都让我哭。"
+    },
+    {
+      "en": "Loud music makes me nervous and uncomfortable.",
+      "zh": "吵闹的音乐让我紧张又不舒服。"
+    },
+    {
+      "en": "Waiting for the result drives me crazy.",
+      "zh": "等待结果让我发疯。"
+    },
+    {
+      "en": "The king's power made him rich but not happy.",
+      "zh": "国王的权力让他富有但不快乐。"
+    },
+    {
+      "en": "Good friendship makes life meaningful and warm.",
+      "zh": "美好的友谊让生活有意义又温暖。"
+    },
+    {
+      "en": "The pale man was examined by the doctor carefully.",
+      "zh": "那个面色苍白的男人被医生仔细检查。"
+    },
+    {
+      "en": "Money and fame don't always make people happy.",
+      "zh": "金钱和名声并不总是让人快乐。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "make + 宾语 + 动词原形（使役）",
+      "desc": "make 作使役动词，表示「使某人做某事」，后接不带 to 的不定式作宾补。",
+      "ex": "Sad movies make me cry."
+    },
+    {
+      "point": "make + 宾语 + 形容词",
+      "desc": "表示「使某人/某物处于某种状态」，后接形容词作宾补。",
+      "ex": "Loud music makes me nervous."
+    },
+    {
+      "point": "drive + 宾语 + 形容词",
+      "desc": "表示「迫使某人…」，语气比 make 更强，常用于 drive sb crazy/mad。",
+      "ex": "Waiting for the result drives me crazy."
+    },
+    {
+      "point": "使役动词后接不带 to 的不定式",
+      "desc": "make/let/have 等使役动词后的不定式省略 to，但在被动语态中要还原 to。",
+      "ex": "He was made to leave the room."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Sad movies make me cry.",
+      "question": "听到的是？",
+      "options": [
+        "悲伤的电影让我哭。",
+        "吵闹的音乐让我紧张。",
+        "等待结果让我发疯。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "友谊",
+      "question": "“友谊”的英文是？",
+      "options": [
+        "friendship",
+        "palace",
+        "power"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Loud music makes me nervous.",
+      "question": "听到的是？",
+      "options": [
+        "国王的权力让他富有。",
+        "吵闹的音乐让我紧张。",
+        "美好的友谊让生活温暖。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "迫使",
+      "question": "“迫使”的英文是？",
+      "options": [
+        "drive",
+        "examine",
+        "bank"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "苍白的",
+      "question": "“苍白的”的英文是？",
+      "options": [
+        "pale",
+        "fame",
+        "king"
+      ],
+      "answer": 0
+    }
+  ]
+}

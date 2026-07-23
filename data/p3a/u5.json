@@ -1,0 +1,37 @@
+{
+  "book": "p3a",
+  "unit": "u5",
+  "title": "Unit 5 Let's eat!",
+  "subtitle": "食物与饮料 · 礼貌用餐",
+  "words": [
+    { "en": "bread", "zh": "面包", "ph": "/bred/", "phonics": "b-re-ad", "ex": "I like bread.", "exzh": "我喜欢面包。" },
+    { "en": "juice", "zh": "果汁", "ph": "/dʒuːs/", "phonics": "j-u-i-ce", "ex": "Have some juice.", "exzh": "喝点果汁。" },
+    { "en": "egg", "zh": "鸡蛋", "ph": "/eɡ/", "phonics": "e-gg", "ex": "I'd like an egg.", "exzh": "我想要一个鸡蛋。" },
+    { "en": "milk", "zh": "牛奶", "ph": "/mɪlk/", "phonics": "m-i-l-k", "ex": "Drink some milk.", "exzh": "喝点牛奶。" },
+    { "en": "water", "zh": "水", "ph": "/ˈwɔːtər/", "phonics": "w-a-ter", "ex": "I want some water.", "exzh": "我想要点水。" },
+    { "en": "cake", "zh": "蛋糕", "ph": "/keɪk/", "phonics": "c-a-ke", "ex": "Cut the cake.", "exzh": "切蛋糕。" },
+    { "en": "fish", "zh": "鱼", "ph": "/fɪʃ/", "phonics": "f-i-sh", "ex": "I like fish.", "exzh": "我喜欢鱼。" },
+    { "en": "rice", "zh": "米饭", "ph": "/raɪs/", "phonics": "r-i-ce", "ex": "Eat some rice.", "exzh": "吃点米饭。" },
+    { "en": "meat", "zh": "肉", "ph": "/miːt/", "phonics": "m-ea-t", "ex": "The meat is good.", "exzh": "肉很好吃。" },
+    { "en": "hungry", "zh": "饿的", "ph": "/ˈhʌŋɡri/", "phonics": "h-u-n-gry", "ex": "I'm hungry.", "exzh": "我饿了。" }
+  ],
+  "dialogue": [
+    { "en": "I'm hungry!", "zh": "我饿了！" },
+    { "en": "Have some bread.", "zh": "吃点面包。" },
+    { "en": "I'd like some juice, please.", "zh": "我想要点果汁。" },
+    { "en": "Here you are.", "zh": "给你。" },
+    { "en": "Thank you.", "zh": "谢谢。" },
+    { "en": "You're welcome.", "zh": "不客气。" }
+  ],
+  "grammar": [
+    { "point": "表达饥饿", "desc": "用 I'm hungry. 表示自己饿了。", "ex": "I'm hungry!" },
+    { "point": "提供食物", "desc": "用 Have some + 食物 劝对方吃或喝。", "ex": "Have some bread." },
+    { "point": "礼貌请求", "desc": "用 I'd like some + 食物, please. 礼貌地要食物。", "ex": "I'd like some juice, please." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Have some bread.", "question": "听到的是？", "options": ["吃点面包。", "喝点牛奶。", "吃点蛋糕。"], "answer": 0 },
+    { "type": "listen_choose", "audio": "I'd like some juice, please.", "question": "听到的是？", "options": ["我想要点水。", "我想要点果汁。", "我想要点牛奶。"], "answer": 1 },
+    { "type": "choose_word", "zh": "鸡蛋", "question": "“鸡蛋”的英文是？", "options": ["egg", "cake", "fish"], "answer": 0 },
+    { "type": "choose_word", "zh": "米饭", "question": "“米饭”的英文是？", "options": ["rice", "meat", "bread"], "answer": 0 }
+  ]
+}

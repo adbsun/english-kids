@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u4",
+  "title": "Unit 4 What’s the best movie theater?",
+  "subtitle": "最高级 · 电影院",
+  "words": [
+    {
+      "en": "theater",
+      "zh": "剧院",
+      "ph": "/ˈθiːətər/",
+      "phonics": "th-e-a-t-er",
+      "ex": "What's the best movie theater?",
+      "exzh": "最好的电影院是哪家？"
+    },
+    {
+      "en": "comfortable",
+      "zh": "舒适的",
+      "ph": "/ˈkʌmftərbəl/",
+      "phonics": "com-fort-able",
+      "ex": "The seats are very comfortable.",
+      "exzh": "座位非常舒适。"
+    },
+    {
+      "en": "seat",
+      "zh": "座位",
+      "ph": "/siːt/",
+      "phonics": "s-ee-t",
+      "ex": "Please take a seat.",
+      "exzh": "请坐。"
+    },
+    {
+      "en": "screen",
+      "zh": "屏幕",
+      "ph": "/skriːn/",
+      "phonics": "s-c-r-ee-n",
+      "ex": "The screen is big.",
+      "exzh": "屏幕很大。"
+    },
+    {
+      "en": "close",
+      "zh": "近的",
+      "ph": "/kloʊs/",
+      "phonics": "c-l-o-se",
+      "ex": "My home is close to school.",
+      "exzh": "我家离学校很近。"
+    },
+    {
+      "en": "ticket",
+      "zh": "票",
+      "ph": "/ˈtɪkɪt/",
+      "phonics": "ti-ck-et",
+      "ex": "I bought a movie ticket.",
+      "exzh": "我买了一张电影票。"
+    },
+    {
+      "en": "worst",
+      "zh": "最差的",
+      "ph": "/wɜːrst/",
+      "phonics": "w-or-st",
+      "ex": "This is the worst cinema.",
+      "exzh": "这是最差的电影院。"
+    },
+    {
+      "en": "cheaply",
+      "zh": "便宜地",
+      "ph": "/ˈtʃiːpli/",
+      "phonics": "ch-ea-p-l-y",
+      "ex": "You can buy it most cheaply there.",
+      "exzh": "在那儿你能最便宜地买到它。"
+    },
+    {
+      "en": "carefully",
+      "zh": "认真地",
+      "ph": "/ˈkerfəli/",
+      "phonics": "care-fu-l-ly",
+      "ex": "Listen carefully in class.",
+      "exzh": "上课认真听。"
+    },
+    {
+      "en": "reporter",
+      "zh": "记者",
+      "ph": "/rɪˈpɔːrtər/",
+      "phonics": "re-por-ter",
+      "ex": "He is a TV reporter.",
+      "exzh": "他是一名电视记者。"
+    },
+    {
+      "en": "service",
+      "zh": "服务",
+      "ph": "/ˈsɜːrvɪs/",
+      "phonics": "ser-vice",
+      "ex": "The service is the best.",
+      "exzh": "服务是最好的。"
+    },
+    {
+      "en": "choose",
+      "zh": "选择",
+      "ph": "/tʃuːz/",
+      "phonics": "ch-oo-se",
+      "ex": "We can choose the best one.",
+      "exzh": "我们可以选择最好的。"
+    },
+    {
+      "en": "pretty",
+      "zh": "相当；漂亮",
+      "ph": "/ˈprɪti/",
+      "phonics": "pr-e-tty",
+      "ex": "It is pretty good.",
+      "exzh": "它相当不错。"
+    },
+    {
+      "en": "menu",
+      "zh": "菜单",
+      "ph": "/ˈmenjuː/",
+      "phonics": "me-nu",
+      "ex": "The menu has many dishes.",
+      "exzh": "菜单上有很多菜。"
+    },
+    {
+      "en": "song",
+      "zh": "歌曲",
+      "ph": "/sɔːŋ/",
+      "phonics": "s-o-ng",
+      "ex": "This song is the most beautiful.",
+      "exzh": "这首歌最优美。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What's the best movie theater?",
+      "zh": "最好的电影院是哪家？"
+    },
+    {
+      "en": "Town Cinema is the best.",
+      "zh": "城镇电影院最好。"
+    },
+    {
+      "en": "It has the most comfortable seats.",
+      "zh": "它有最舒适的座位。"
+    },
+    {
+      "en": "Which has the biggest screen?",
+      "zh": "哪家有最大的屏幕？"
+    },
+    {
+      "en": "Screen City has the biggest screen.",
+      "zh": "银幕城有最大的屏幕。"
+    },
+    {
+      "en": "Movie World has the worst service.",
+      "zh": "电影世界服务最差。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "形容词最高级规则变化",
+      "desc": "单音节词加 -est，如 tall→tallest；多音节词前加 most，如 comfortable→most comfortable。",
+      "ex": "It is the most comfortable seat."
+    },
+    {
+      "point": "最高级句型",
+      "desc": "用 the + 最高级 + 比较范围 表示“最……”。",
+      "ex": "Town Cinema is the best."
+    },
+    {
+      "point": "副词最高级",
+      "desc": "实义动词用副词最高级，如 buy most cheaply / sing best。",
+      "ex": "You can buy tickets most cheaply there."
+    },
+    {
+      "point": "比较范围 in/of",
+      "desc": "用 in + 地点 或 of + 范围 表示比较范围。",
+      "ex": "He is the tallest student in our class."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Town Cinema is the best.",
+      "question": "听到的是？",
+      "options": [
+        "城镇电影院最好。",
+        "城镇电影院最差。",
+        "城镇电影院最近。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "舒适的",
+      "question": "“舒适的”的英文是？",
+      "options": [
+        "comfortable",
+        "screen",
+        "ticket"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "记者",
+      "question": "“记者”的英文是？",
+      "options": [
+        "reporter",
+        "service",
+        "seat"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "This cinema has the biggest screen.",
+      "question": "听到的是？",
+      "options": [
+        "这家电影院有最大的屏幕。",
+        "这家电影院有最小的屏幕。",
+        "这家电影院有最舒适的座位。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "便宜地",
+      "question": "“便宜地”的英文是？",
+      "options": [
+        "cheaply",
+        "worst",
+        "carefully"
+      ],
+      "answer": 0
+    }
+  ]
+}

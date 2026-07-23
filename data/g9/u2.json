@@ -1,0 +1,276 @@
+{
+  "book": "g9",
+  "unit": "u2",
+  "title": "Unit 2 I think that mooncakes are delicious!",
+  "subtitle": "节日 · 传统 · 文化",
+  "words": [
+    {
+      "en": "mooncake",
+      "zh": "月饼",
+      "ph": "/ˈmuːnkeɪk/",
+      "phonics": "moon-cake",
+      "ex": "I eat mooncakes.",
+      "exzh": "我吃月饼。"
+    },
+    {
+      "en": "lantern",
+      "zh": "灯笼",
+      "ph": "/ˈlæntən/",
+      "phonics": "la-n-tern",
+      "ex": "A red lantern.",
+      "exzh": "一盏红灯笼。"
+    },
+    {
+      "en": "stranger",
+      "zh": "陌生人",
+      "ph": "/ˈstreɪndʒə(r)/",
+      "phonics": "stra-ng-er",
+      "ex": "He is a stranger.",
+      "exzh": "他是个陌生人。"
+    },
+    {
+      "en": "relative",
+      "zh": "亲戚",
+      "ph": "/ˈrelətɪv/",
+      "phonics": "re-la-tive",
+      "ex": "My relatives visit.",
+      "exzh": "我的亲戚来访。"
+    },
+    {
+      "en": "pound",
+      "zh": "英镑",
+      "ph": "/paʊnd/",
+      "phonics": "p-ou-n-d",
+      "ex": "Five pounds.",
+      "exzh": "五英镑。"
+    },
+    {
+      "en": "folk",
+      "zh": "民间的",
+      "ph": "/fəʊk/",
+      "phonics": "f-o-lk",
+      "ex": "Folk music.",
+      "exzh": "民间音乐。"
+    },
+    {
+      "en": "goddess",
+      "zh": "女神",
+      "ph": "/ˈɡɒdes/",
+      "phonics": "go-dd-ess",
+      "ex": "The moon goddess.",
+      "exzh": "月亮女神。"
+    },
+    {
+      "en": "steal",
+      "zh": "偷",
+      "ph": "/stiːl/",
+      "phonics": "s-t-ee-l",
+      "ex": "Do not steal.",
+      "exzh": "不要偷东西。"
+    },
+    {
+      "en": "lay",
+      "zh": "摆放",
+      "ph": "/leɪ/",
+      "phonics": "l-a-y",
+      "ex": "Lay the table.",
+      "exzh": "摆放桌子。"
+    },
+    {
+      "en": "dessert",
+      "zh": "甜点",
+      "ph": "/dɪˈzɜːt/",
+      "phonics": "de-s-sert",
+      "ex": "I like dessert.",
+      "exzh": "我喜欢甜点。"
+    },
+    {
+      "en": "garden",
+      "zh": "花园",
+      "ph": "/ˈɡɑːdn/",
+      "phonics": "gar-den",
+      "ex": "In the garden.",
+      "exzh": "在花园里。"
+    },
+    {
+      "en": "tradition",
+      "zh": "传统",
+      "ph": "/trəˈdɪʃn/",
+      "phonics": "tra-di-tion",
+      "ex": "It is a tradition.",
+      "exzh": "这是一个传统。"
+    },
+    {
+      "en": "admire",
+      "zh": "欣赏",
+      "ph": "/ədˈmaɪə(r)/",
+      "phonics": "ad-mire",
+      "ex": "Admire the moon.",
+      "exzh": "赏月。"
+    },
+    {
+      "en": "tie",
+      "zh": "系",
+      "ph": "/taɪ/",
+      "phonics": "t-i-e",
+      "ex": "Tie a knot.",
+      "exzh": "打个结。"
+    },
+    {
+      "en": "haunted",
+      "zh": "闹鬼的",
+      "ph": "/ˈhɔːntɪd/",
+      "phonics": "hau-nted",
+      "ex": "A haunted house.",
+      "exzh": "鬼屋。"
+    },
+    {
+      "en": "ghost",
+      "zh": "幽灵",
+      "ph": "/ɡəʊst/",
+      "phonics": "g-h-o-s-t",
+      "ex": "A white ghost.",
+      "exzh": "一个白色的幽灵。"
+    },
+    {
+      "en": "trick",
+      "zh": "戏法",
+      "ph": "/trɪk/",
+      "phonics": "t-r-i-ck",
+      "ex": "Play a trick.",
+      "exzh": "恶作剧。"
+    },
+    {
+      "en": "treat",
+      "zh": "款待",
+      "ph": "/triːt/",
+      "phonics": "t-r-ee-t",
+      "ex": "Treat me kindly.",
+      "exzh": "善待我。"
+    },
+    {
+      "en": "spider",
+      "zh": "蜘蛛",
+      "ph": "/ˈspaɪdə(r)/",
+      "phonics": "spi-der",
+      "ex": "A small spider.",
+      "exzh": "一只小蜘蛛。"
+    },
+    {
+      "en": "Christmas",
+      "zh": "圣诞节",
+      "ph": "/ˈkrɪsməs/",
+      "phonics": "Christ-mas",
+      "ex": "Merry Christmas!",
+      "exzh": "圣诞快乐！"
+    },
+    {
+      "en": "novel",
+      "zh": "小说",
+      "ph": "/ˈnɒvl/",
+      "phonics": "no-vel",
+      "ex": "I read a novel.",
+      "exzh": "我读了一本小说。"
+    },
+    {
+      "en": "dead",
+      "zh": "死的",
+      "ph": "/ded/",
+      "phonics": "d-ea-d",
+      "ex": "The flower is dead.",
+      "exzh": "花枯萎了。"
+    },
+    {
+      "en": "business",
+      "zh": "生意",
+      "ph": "/ˈbɪznəs/",
+      "phonics": "busi-ness",
+      "ex": "He is busy with business.",
+      "exzh": "他在忙生意。"
+    },
+    {
+      "en": "warm",
+      "zh": "温暖的",
+      "ph": "/wɔːm/",
+      "phonics": "w-ar-m",
+      "ex": "The room is warm.",
+      "exzh": "房间很暖和。"
+    },
+    {
+      "en": "spread",
+      "zh": "传播",
+      "ph": "/spred/",
+      "phonics": "s-pr-ea-d",
+      "ex": "Spread the news.",
+      "exzh": "传播消息。"
+    }
+  ],
+  "dialogue": [
+    { "en": "I think that mooncakes are delicious!", "zh": "我觉得月饼很好吃！" },
+    { "en": "Yes, and I know the tradition of the Mid-Autumn Festival.", "zh": "是的，而且我了解中秋节的习俗。" },
+    { "en": "What do you do on that day?", "zh": "你们那天做什么？" },
+    { "en": "We admire the moon and enjoy desserts in the garden.", "zh": "我们在花园里赏月、吃甜点。" },
+    { "en": "Do you like Halloween?", "zh": "你喜欢万圣节吗？" },
+    { "en": "I think it is fun. Children play tricks or get a treat.", "zh": "我觉得很有趣。孩子们恶作剧或得到款待。" },
+    { "en": "I believe that Christmas is warm and happy too.", "zh": "我相信圣诞节也很温暖、快乐。" }
+  ],
+  "grammar": [
+    {
+      "point": "宾语从句 that / if / whether",
+      "desc": "I think / believe / know 等动词后可接 that 引导的宾语从句，that 常可省略；若从句为一般疑问句，用 if/whether 引导。",
+      "ex": "I think (that) mooncakes are delicious. I don't know if he likes it."
+    },
+    {
+      "point": "感叹句 What / How",
+      "desc": "What 后接名词（可加 a/an 与形容词），How 后接形容词或副词，用来表达强烈感情。",
+      "ex": "What delicious mooncakes! How beautiful the lantern is!"
+    },
+    {
+      "point": "节日与传统活动表达",
+      "desc": "用 admire the moon、enjoy desserts、play tricks、get a treat 等短语描述中外节日活动。",
+      "ex": "We admire the moon on the Mid-Autumn Festival. Children play tricks on Halloween."
+    },
+    {
+      "point": "并列与选择连词 and / or / but",
+      "desc": "and 表示并列或顺承，or 表示选择（常用于否定或疑问），but 表示转折。",
+      "ex": "Children play tricks or get a treat. I like warm but busy festivals."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的句子",
+      "options": ["I think that mooncakes are delicious!", "I admire the moon.", "We enjoy desserts."],
+      "answer": 0,
+      "audio": "I think that mooncakes are delicious!"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 mooncake 的中文意思",
+      "options": ["月饼", "灯笼", "女神"],
+      "answer": 0,
+      "zh": "mooncake"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择正确译文",
+      "options": ["我们在花园里赏月。", "我们在花园里吃甜点。", "我们拜访亲戚。"],
+      "answer": 0,
+      "audio": "We admire the moon in the garden."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 tradition 的中文意思",
+      "options": ["传统", "生意", "幽灵"],
+      "answer": 0,
+      "zh": "tradition"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的句子",
+      "options": ["Children get a treat.", "Children play tricks or get a treat.", "A spider is on the web."],
+      "answer": 1,
+      "audio": "Children play tricks or get a treat."
+    }
+  ]
+}

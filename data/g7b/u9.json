@@ -1,0 +1,45 @@
+{
+  "book": "g7b",
+  "unit": "u9",
+  "title": "Unit 9 What does he look like?",
+  "subtitle": "外貌描述 · 身材身高 · 五官特征",
+  "words": [
+    { "en": "look", "zh": "看；看起来", "ph": "/lʊk/", "phonics": "l-oo-k", "ex": "What does he look like?", "exzh": "他长什么样？" },
+    { "en": "height", "zh": "身高；高度", "ph": "/haɪt/", "phonics": "h-eight", "ex": "He is medium height.", "exzh": "他中等身高。" },
+    { "en": "tall", "zh": "高的", "ph": "/tɔːl/", "phonics": "t-a-ll", "ex": "My brother is very tall.", "exzh": "我哥哥很高。" },
+    { "en": "short", "zh": "矮的；短的", "ph": "/ʃɔːt/", "phonics": "sh-or-t", "ex": "She is short but cute.", "exzh": "她个子矮但很可爱。" },
+    { "en": "thin", "zh": "瘦的", "ph": "/θɪn/", "phonics": "th-i-n", "ex": "He is thin and tall.", "exzh": "他又瘦又高。" },
+    { "en": "heavy", "zh": "重的；胖的", "ph": "/ˈhevi/", "phonics": "h-ea-vy", "ex": "The boy is a little heavy.", "exzh": "这个男孩有点胖。" },
+    { "en": "build", "zh": "身材；体格", "ph": "/bɪld/", "phonics": "b-ui-ld", "ex": "She is of medium build.", "exzh": "她中等身材。" },
+    { "en": "hair", "zh": "头发", "ph": "/heə(r)/", "phonics": "h-air", "ex": "She has long black hair.", "exzh": "她有一头黑色长发。" },
+    { "en": "round", "zh": "圆形的", "ph": "/raʊnd/", "phonics": "r-ou-nd", "ex": "He has a round face.", "exzh": "他有一张圆脸。" },
+    { "en": "actor", "zh": "演员", "ph": "/ˈæktə(r)/", "phonics": "a-ct-or", "ex": "The actor is handsome.", "exzh": "那位演员很英俊。" },
+    { "en": "glasses", "zh": "眼镜", "ph": "/ˈɡlɑːsɪz/", "phonics": "g-la-ss-es", "ex": "He wears glasses.", "exzh": "他戴眼镜。" },
+    { "en": "person", "zh": "人", "ph": "/ˈpɜːsn/", "phonics": "per-son", "ex": "That person is my teacher.", "exzh": "那个人是我的老师。" },
+    { "en": "face", "zh": "脸", "ph": "/feɪs/", "phonics": "f-a-ce", "ex": "She has a small face.", "exzh": "她有一张小脸。" },
+    { "en": "little", "zh": "小的；少许", "ph": "/ˈlɪtl/", "phonics": "li-ttle", "ex": "He is a little short.", "exzh": "他有点矮。" },
+    { "en": "curly", "zh": "卷曲的", "ph": "/ˈkɜːli/", "phonics": "cur-ly", "ex": "She has curly hair.", "exzh": "她有一头卷发。" }
+  ],
+  "dialogue": [
+    { "en": "What does your friend look like?", "zh": "你的朋友长什么样？" },
+    { "en": "She is of medium height.", "zh": "她中等身高。" },
+    { "en": "Is she thin or heavy?", "zh": "她瘦还是胖？" },
+    { "en": "She is thin with long hair.", "zh": "她很瘦，留长发。" },
+    { "en": "What does he look like?", "zh": "他长什么样？" },
+    { "en": "He is tall and wears glasses.", "zh": "他很高，戴眼镜。" },
+    { "en": "Does he have a round face?", "zh": "他有一张圆脸吗？" }
+  ],
+  "grammar": [
+    { "point": "外貌问句", "desc": "用 What do/does... look like? 询问外貌。", "ex": "What does your sister look like? She is tall." },
+    { "point": "be of medium build/height", "desc": "用 be of medium build / height 描述中等身材/身高。", "ex": "He is of medium build." },
+    { "point": "with 表伴随", "desc": "用 with + 特征 附加描述，如 with glasses / with long hair。", "ex": "The girl with curly hair is my friend." },
+    { "point": "have 表拥有特征", "desc": "用 have / has + 名词 描述五官、头发等特征。", "ex": "She has a round face and big eyes." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "What does he look like?", "question": "听到的是？", "options": ["他长什么样？", "他感觉怎么样？", "他在做什么？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "She is of medium height.", "question": "听到的是？", "options": ["她很高。", "她中等身高。", "她很矮。"], "answer": 1 },
+    { "type": "choose_word", "zh": "瘦的", "question": "“瘦的”的英文是？", "options": ["thin", "then", "tin"], "answer": 0 },
+    { "type": "choose_word", "zh": "眼镜", "question": "“眼镜”的英文是？", "options": ["glasses", "glass", "grass"], "answer": 0 },
+    { "type": "choose_word", "zh": "圆形的", "question": "“圆形的”的英文是？", "options": ["round", "around", "ground"], "answer": 0 }
+  ]
+}

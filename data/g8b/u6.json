@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u6",
+  "title": "Unit 6 An old man tried to move the mountains.",
+  "subtitle": "故事传说 · 寓言",
+  "words": [
+    {
+      "en": "shoot",
+      "zh": "射击",
+      "ph": "/ʃuːt/",
+      "phonics": "sh-oo-t",
+      "ex": "The god shot the bird.",
+      "exzh": "神射中了那只鸟。"
+    },
+    {
+      "en": "stone",
+      "zh": "石头",
+      "ph": "/stoʊn/",
+      "phonics": "s-t-o-ne",
+      "ex": "He moved the stones.",
+      "exzh": "他搬走了石头。"
+    },
+    {
+      "en": "weak",
+      "zh": "虚弱的",
+      "ph": "/wiːk/",
+      "phonics": "w-ee-k",
+      "ex": "The old man was weak.",
+      "exzh": "老人很虚弱。"
+    },
+    {
+      "en": "god",
+      "zh": "神",
+      "ph": "/ɡɑːd/",
+      "phonics": "g-o-d",
+      "ex": "Yu Gong thanked the gods.",
+      "exzh": "愚公感谢众神。"
+    },
+    {
+      "en": "remind",
+      "zh": "提醒",
+      "ph": "/rɪˈmaɪnd/",
+      "phonics": "re-mind",
+      "ex": "This reminds me of a story.",
+      "exzh": "这让我想起一个故事。"
+    },
+    {
+      "en": "bit",
+      "zh": "一点（bit of）",
+      "ph": "/bɪt/",
+      "phonics": "b-i-t",
+      "ex": "He ate a bit of food.",
+      "exzh": "他吃了一点食物。"
+    },
+    {
+      "en": "silly",
+      "zh": "愚蠢的",
+      "ph": "/ˈsɪli/",
+      "phonics": "si-l-ly",
+      "ex": "Don't be so silly.",
+      "exzh": "别这么傻。"
+    },
+    {
+      "en": "instead",
+      "zh": "代替；反而",
+      "ph": "/ɪnˈsted/",
+      "phonics": "in-stead",
+      "ex": "He laughed instead of crying.",
+      "exzh": "他没哭反而笑了。"
+    },
+    {
+      "en": "object",
+      "zh": "物体；反对",
+      "ph": "/ˈɑːbdʒɪkt/",
+      "phonics": "ob-ject",
+      "ex": "It is a strange object.",
+      "exzh": "那是个奇怪的物体。"
+    },
+    {
+      "en": "hidden",
+      "zh": "隐藏的",
+      "ph": "/ˈhɪdn/",
+      "phonics": "hi-d-den",
+      "ex": "The treasure was hidden.",
+      "exzh": "宝藏被隐藏起来了。"
+    },
+    {
+      "en": "magic",
+      "zh": "魔法",
+      "ph": "/ˈmædʒɪk/",
+      "phonics": "ma-gic",
+      "ex": "The stick had magic power.",
+      "exzh": "那根棍子有魔力。"
+    },
+    {
+      "en": "stick",
+      "zh": "棍；树枝",
+      "ph": "/stɪk/",
+      "phonics": "s-t-i-ck",
+      "ex": "He used a stick to write.",
+      "exzh": "他用树枝写字。"
+    },
+    {
+      "en": "excite",
+      "zh": "使激动",
+      "ph": "/ɪkˈsaɪt/",
+      "phonics": "ex-cite",
+      "ex": "The story excites children.",
+      "exzh": "这个故事让孩子们兴奋。"
+    },
+    {
+      "en": "western",
+      "zh": "西方的",
+      "ph": "/ˈwestərn/",
+      "phonics": "we-stern",
+      "ex": "It is a western story.",
+      "exzh": "这是个西方故事。"
+    },
+    {
+      "en": "shine",
+      "zh": "发光",
+      "ph": "/ʃaɪn/",
+      "phonics": "sh-i-ne",
+      "ex": "The moon shines bright.",
+      "exzh": "月光皎洁。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Once upon a time, there was an old man.",
+      "zh": "从前，有一位老人。"
+    },
+    {
+      "en": "He tried to move the mountains.",
+      "zh": "他试图移走大山。"
+    },
+    {
+      "en": "A god was moved by his story.",
+      "zh": "一位神被他的故事感动了。"
+    },
+    {
+      "en": "The gods helped him move the stones.",
+      "zh": "众神帮他搬走了石头。"
+    },
+    {
+      "en": "This reminds me of Yu Gong.",
+      "zh": "这让我想起愚公。"
+    },
+    {
+      "en": "What a silly but brave old man!",
+      "zh": "多傻却勇敢的老人啊！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "一般过去时讲故事",
+      "desc": "用动词过去式叙述过去的故事。",
+      "ex": "An old man tried to move the mountains."
+    },
+    {
+      "point": "try to do",
+      "desc": "用 try to do 表示“尽力做某事”。",
+      "ex": "He tried to move the stones."
+    },
+    {
+      "point": "remind sb. of",
+      "desc": "用 remind sb. of sth. 表示“使某人想起……”。",
+      "ex": "This reminds me of a story."
+    },
+    {
+      "point": "instead of",
+      "desc": "用 instead of + 名词/动名词 表示“代替/而不是”。",
+      "ex": "He laughed instead of crying."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "An old man tried to move the mountains.",
+      "question": "听到的是？",
+      "options": [
+        "一位老人试图移走大山。",
+        "一位神射中了鸟儿。",
+        "老人很虚弱。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "石头",
+      "question": "“石头”的英文是？",
+      "options": [
+        "stone",
+        "stick",
+        "object"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "提醒",
+      "question": "“提醒”的英文是？",
+      "options": [
+        "remind",
+        "shoot",
+        "weak"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "This reminds me of Yu Gong.",
+      "question": "听到的是？",
+      "options": [
+        "这让我想起愚公。",
+        "这让我想起一个故事。",
+        "众神帮他搬走了石头。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "愚蠢的",
+      "question": "“愚蠢的”的英文是？",
+      "options": [
+        "silly",
+        "hidden",
+        "magic"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u9",
+  "title": "Unit 9 I like music that I can dance to.",
+  "subtitle": "定语从句 · that/which/who · 偏好表达",
+  "words": [
+    {
+      "en": "prefer",
+      "zh": "更喜欢",
+      "ph": "/prɪˈfɜː(r)/",
+      "phonics": "p-re-fe-r",
+      "ex": "I prefer music that has great lyrics.",
+      "exzh": "我更喜欢歌词很棒的音乐。"
+    },
+    {
+      "en": "lyrics",
+      "zh": "歌词",
+      "ph": "/ˈlɪrɪks/",
+      "phonics": "l-y-ri-cks",
+      "ex": "The lyrics of this song are beautiful.",
+      "exzh": "这首歌的歌词很美。"
+    },
+    {
+      "en": "Australian",
+      "zh": "澳大利亚的；澳大利亚人",
+      "ph": "/ɒˈstreɪliən/",
+      "phonics": "A-u-st-ra-li-a-n",
+      "ex": "He is an Australian singer.",
+      "exzh": "他是一位澳大利亚歌手。"
+    },
+    {
+      "en": "electronic",
+      "zh": "电子的",
+      "ph": "/ɪˌlekˈtrɒnɪk/",
+      "phonics": "e-lec-t-ro-ni-c",
+      "ex": "I like listening to electronic music.",
+      "exzh": "我喜欢听电子音乐。"
+    },
+    {
+      "en": "suppose",
+      "zh": "推断；料想",
+      "ph": "/səˈpəʊz/",
+      "phonics": "s-u-pp-o-se",
+      "ex": "I suppose he is from Australia.",
+      "exzh": "我猜想他来自澳大利亚。"
+    },
+    {
+      "en": "smooth",
+      "zh": "悦耳的；平滑的",
+      "ph": "/smuːð/",
+      "phonics": "s-m-oo-th",
+      "ex": "This song has a smooth melody.",
+      "exzh": "这首歌旋律很悦耳。"
+    },
+    {
+      "en": "spare",
+      "zh": "空闲的；抽出",
+      "ph": "/speə(r)/",
+      "phonics": "s-p-a-re",
+      "ex": "I will call you in my spare time.",
+      "exzh": "我会在空闲时给你打电话。"
+    },
+    {
+      "en": "director",
+      "zh": "导演；负责人",
+      "ph": "/dəˈrektə(r)/",
+      "phonics": "d-i-re-ct-or",
+      "ex": "He is the director of the new movie.",
+      "exzh": "他是这部新电影的导演。"
+    },
+    {
+      "en": "case",
+      "zh": "情况；实例",
+      "ph": "/keɪs/",
+      "phonics": "c-a-se",
+      "ex": "In that case, let's go home.",
+      "exzh": "既然那样，我们回家吧。"
+    },
+    {
+      "en": "war",
+      "zh": "战争；战争状态",
+      "ph": "/wɔː(r)/",
+      "phonics": "w-a-r",
+      "ex": "The film is about a long war.",
+      "exzh": "这部电影讲的是一场漫长的战争。"
+    },
+    {
+      "en": "plenty",
+      "zh": "大量；充足",
+      "ph": "/ˈplenti/",
+      "phonics": "p-le-n-ty",
+      "ex": "There is plenty of time left.",
+      "exzh": "还剩有大量时间。"
+    },
+    {
+      "en": "shut",
+      "zh": "关闭；关上",
+      "ph": "/ʃʌt/",
+      "phonics": "sh-u-t",
+      "ex": "Please shut the door quietly.",
+      "exzh": "请轻轻把门关上。"
+    },
+    {
+      "en": "sense",
+      "zh": "感觉；意识",
+      "ph": "/sens/",
+      "phonics": "s-e-n-se",
+      "ex": "Music gives me a sense of peace.",
+      "exzh": "音乐给我一种平静的感觉。"
+    },
+    {
+      "en": "stick",
+      "zh": "粘贴；坚持",
+      "ph": "/stɪk/",
+      "phonics": "s-t-i-ck",
+      "ex": "He sticks to his favourite band.",
+      "exzh": "他坚持喜欢他最爱的乐队。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What kind of music do you like?",
+      "zh": "你喜欢什么样的音乐？"
+    },
+    {
+      "en": "I like music that I can dance to.",
+      "zh": "我喜欢能跟着跳舞的音乐。"
+    },
+    {
+      "en": "I prefer music that has great lyrics.",
+      "zh": "我更喜欢歌词很棒的音乐。"
+    },
+    {
+      "en": "The Australian singer writes songs that are smooth.",
+      "zh": "那位澳大利亚歌手写的歌很悦耳。"
+    },
+    {
+      "en": "Do you know the director who made this movie?",
+      "zh": "你认识拍这部电影的导演吗？"
+    },
+    {
+      "en": "Yes, he is a man that we all respect.",
+      "zh": "认识，他是一个我们都尊敬的人。"
+    },
+    {
+      "en": "In that case, let's listen to some electronic music.",
+      "zh": "既然那样，我们听点电子音乐吧。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "定语从句（关系代词 that/which）",
+      "desc": "修饰物时可用 that 或 which 引导定语从句，在从句中作主语或宾语。",
+      "ex": "I like music that I can dance to."
+    },
+    {
+      "point": "定语从句（关系代词 who）",
+      "desc": "修饰人时用 who 引导定语从句，在从句中作主语。",
+      "ex": "He is a man who we respect."
+    },
+    {
+      "point": "prefer ... that ... 表达偏好",
+      "desc": "prefer 表示「更喜欢」，后接名词或 that 引导的定语从句说明偏好对象。",
+      "ex": "I prefer music that has great lyrics."
+    },
+    {
+      "point": "In that case 既然那样",
+      "desc": "用于承接上文，表示「在那种情况下 / 既然那样」。",
+      "ex": "In that case, let's listen to some music."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I like music that I can dance to.",
+      "question": "听到的是？",
+      "options": [
+        "我喜欢能跟着跳舞的音乐。",
+        "我更喜欢歌词很棒的音乐。",
+        "那位歌手写的歌很悦耳。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "歌词",
+      "question": "“歌词”的英文是？",
+      "options": [
+        "lyrics",
+        "director",
+        "case"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I prefer music that has great lyrics.",
+      "question": "听到的是？",
+      "options": [
+        "我认识拍这部电影的导演。",
+        "我更喜欢歌词很棒的音乐。",
+        "他是一个我们都尊敬的人。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "悦耳的；平滑的",
+      "question": "“悦耳的”的英文是？",
+      "options": [
+        "smooth",
+        "spare",
+        "Australian"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "电子的",
+      "question": "“电子的”的英文是？",
+      "options": [
+        "electronic",
+        "war",
+        "sense"
+      ],
+      "answer": 0
+    }
+  ]
+}

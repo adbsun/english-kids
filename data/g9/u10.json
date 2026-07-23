@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u10",
+  "title": "Unit 10 You’re supposed to shake hands.",
+  "subtitle": "be supposed to · 各国礼仪与习俗",
+  "words": [
+    {
+      "en": "bow",
+      "zh": "鞠躬；弯腰",
+      "ph": "/baʊ/",
+      "phonics": "b-ow",
+      "ex": "You're supposed to bow in Japan.",
+      "exzh": "在日本你应该鞠躬。"
+    },
+    {
+      "en": "kiss",
+      "zh": "亲吻；接吻",
+      "ph": "/kɪs/",
+      "phonics": "k-i-ss",
+      "ex": "People kiss each other on the cheek in Brazil.",
+      "exzh": "在巴西人们互相亲吻脸颊。"
+    },
+    {
+      "en": "greet",
+      "zh": "和…打招呼；迎接",
+      "ph": "/ɡriːt/",
+      "phonics": "g-r-ee-t",
+      "ex": "He stood up to greet the guest.",
+      "exzh": "他站起来迎接客人。"
+    },
+    {
+      "en": "value",
+      "zh": "重视；价值",
+      "ph": "/ˈvæljuː/",
+      "phonics": "v-a-lue",
+      "ex": "We should value other cultures.",
+      "exzh": "我们应该重视其他文化。"
+    },
+    {
+      "en": "capital",
+      "zh": "首都；资本",
+      "ph": "/ˈkæpɪtl/",
+      "phonics": "c-a-pi-t-a-l",
+      "ex": "The capital of France is Paris.",
+      "exzh": "法国的首都是巴黎。"
+    },
+    {
+      "en": "noon",
+      "zh": "中午；正午",
+      "ph": "/nuːn/",
+      "phonics": "n-oo-n",
+      "ex": "Let's meet at noon for lunch.",
+      "exzh": "我们中午见面吃午饭吧。"
+    },
+    {
+      "en": "mad",
+      "zh": "发疯的；生气的",
+      "ph": "/mæd/",
+      "phonics": "m-a-d",
+      "ex": "He was mad at me for being late.",
+      "exzh": "他因为我迟到而生我的气。"
+    },
+    {
+      "en": "effort",
+      "zh": "努力；尽力",
+      "ph": "/ˈefət/",
+      "phonics": "e-ff-o-rt",
+      "ex": "Learning a custom takes effort.",
+      "exzh": "学习一种习俗需要努力。"
+    },
+    {
+      "en": "passport",
+      "zh": "护照",
+      "ph": "/ˈpɑːspɔːt/",
+      "phonics": "p-a-ss-p-o-rt",
+      "ex": "Don't forget your passport when you travel.",
+      "exzh": "旅行时别忘了带护照。"
+    },
+    {
+      "en": "chalk",
+      "zh": "粉笔",
+      "ph": "/tʃɔːk/",
+      "phonics": "ch-a-l-k",
+      "ex": "The teacher wrote with a piece of chalk.",
+      "exzh": "老师用一支粉笔写字。"
+    },
+    {
+      "en": "custom",
+      "zh": "风俗；习俗",
+      "ph": "/ˈkʌstəm/",
+      "phonics": "c-u-s-t-o-m",
+      "ex": "Every country has its own customs.",
+      "exzh": "每个国家都有自己的习俗。"
+    },
+    {
+      "en": "worth",
+      "zh": "值得；有价值",
+      "ph": "/wɜːθ/",
+      "phonics": "w-or-th",
+      "ex": "The trip is well worth the time.",
+      "exzh": "这趟旅行很值得花时间。"
+    },
+    {
+      "en": "manner",
+      "zh": "方式；礼貌",
+      "ph": "/ˈmænə(r)/",
+      "phonics": "m-a-n-ner",
+      "ex": "It is good manners to say thanks.",
+      "exzh": "说谢谢是好的礼貌。"
+    },
+    {
+      "en": "empty",
+      "zh": "空的",
+      "ph": "/ˈempti/",
+      "phonics": "e-m-p-ty",
+      "ex": "The glass is empty. Let me fill it.",
+      "exzh": "杯子空了。我来把它倒满。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What are you supposed to do when you meet someone in Korea?",
+      "zh": "在韩国，你见到别人应该做什么？"
+    },
+    {
+      "en": "You're supposed to bow when you meet for the first time.",
+      "zh": "你第一次见面时应该鞠躬。"
+    },
+    {
+      "en": "In Brazil, people kiss each other on the cheek.",
+      "zh": "在巴西，人们互相亲吻脸颊。"
+    },
+    {
+      "en": "Am I supposed to arrive on time in Switzerland?",
+      "zh": "在瑞士我应该准时到达吗？"
+    },
+    {
+      "en": "Yes, you're expected to be on time. Being late is impolite.",
+      "zh": "是的，你应该准时。迟到是不礼貌的。"
+    },
+    {
+      "en": "Different countries have different customs and manners.",
+      "zh": "不同的国家有不同的习俗和礼貌。"
+    },
+    {
+      "en": "We should value and respect other cultures.",
+      "zh": "我们应该重视并尊重其他文化。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "be supposed to do 应该做某事",
+      "desc": "表示按习俗、规定或期望「应该做某事」，常用 are you supposed to ... 提问。",
+      "ex": "You're supposed to bow when you meet."
+    },
+    {
+      "point": "be expected to do 被期望做某事",
+      "desc": "表示「被期望做某事」，语气与 be supposed to 相近。",
+      "ex": "You're expected to be on time."
+    },
+    {
+      "point": "国家与首都表达",
+      "desc": "用 The capital of ... is ... 说明某国首都。",
+      "ex": "The capital of France is Paris."
+    },
+    {
+      "point": "不同文化习俗对比",
+      "desc": "用 different customs / manners 与 respect other cultures 描述文化差异与尊重。",
+      "ex": "We should value and respect other cultures."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "You're supposed to bow when you meet for the first time.",
+      "question": "听到的是？",
+      "options": [
+        "在瑞士我应该准时到达吗？",
+        "你第一次见面时应该鞠躬。",
+        "人们互相亲吻脸颊。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "鞠躬",
+      "question": "“鞠躬”的英文是？",
+      "options": [
+        "bow",
+        "kiss",
+        "greet"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "You're expected to be on time.",
+      "question": "听到的是？",
+      "options": [
+        "你应该准时到达。",
+        "你应该重视其他文化。",
+        "每个国家都有自己的习俗。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "首都",
+      "question": "“首都”的英文是？",
+      "options": [
+        "capital",
+        "noon",
+        "passport"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "重视；价值",
+      "question": "“重视”的英文是？",
+      "options": [
+        "value",
+        "effort",
+        "chalk"
+      ],
+      "answer": 0
+    }
+  ]
+}

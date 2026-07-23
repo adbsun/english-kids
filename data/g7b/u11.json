@@ -1,0 +1,45 @@
+{
+  "book": "g7b",
+  "unit": "u11",
+  "title": "Unit 11 How was your school trip?",
+  "subtitle": "过去式郊游 · 农场活动 · 经历描述",
+  "words": [
+    { "en": "milk", "zh": "挤奶；牛奶", "ph": "/mɪlk/", "phonics": "m-i-l-k", "ex": "We milked a cow on the farm.", "exzh": "我们在农场挤了牛奶。" },
+    { "en": "cow", "zh": "奶牛", "ph": "/kaʊ/", "phonics": "c-ow", "ex": "The cow is black and white.", "exzh": "这头奶牛是黑白相间的。" },
+    { "en": "horse", "zh": "马", "ph": "/hɔːs/", "phonics": "h-or-se", "ex": "I rode a horse yesterday.", "exzh": "我昨天骑了马。" },
+    { "en": "farm", "zh": "农场；务农", "ph": "/fɑːm/", "phonics": "f-ar-m", "ex": "We visited a farm.", "exzh": "我们参观了一个农场。" },
+    { "en": "grow", "zh": "种植；生长", "ph": "/ɡrəʊ/", "phonics": "g-r-ow", "ex": "They grow apples here.", "exzh": "他们在这里种苹果。" },
+    { "en": "farmer", "zh": "农民；农场主", "ph": "/ˈfɑːmə(r)/", "phonics": "far-mer", "ex": "The farmer is very kind.", "exzh": "这位农民很和善。" },
+    { "en": "quite", "zh": "相当；完全", "ph": "/kwaɪt/", "phonics": "qu-i-te", "ex": "It was quite fun.", "exzh": "那相当有趣。" },
+    { "en": "anything", "zh": "任何东西", "ph": "/ˈeniθɪŋ/", "phonics": "a-ny-th-ing", "ex": "Did you buy anything?", "exzh": "你买了什么东西吗？" },
+    { "en": "excellent", "zh": "极好的；优秀的", "ph": "/ˈeksələnt/", "phonics": "e-x-ce-llent", "ex": "The trip was excellent!", "exzh": "这次郊游太棒了！" },
+    { "en": "worry", "zh": "担心；担忧", "ph": "/ˈwʌri/", "phonics": "w-or-ry", "ex": "Don't worry about me.", "exzh": "别担心我。" },
+    { "en": "picked", "zh": "采摘（pick的过去式）", "ph": "/pɪkt/", "phonics": "p-i-cked", "ex": "We picked strawberries.", "exzh": "我们摘了草莓。" },
+    { "en": "fed", "zh": "喂养（feed的过去式）", "ph": "/fed/", "phonics": "f-e-d", "ex": "He fed the chickens.", "exzh": "他喂了鸡。" },
+    { "en": "trip", "zh": "旅行；旅游", "ph": "/trɪp/", "phonics": "tr-i-p", "ex": "Our school trip was great.", "exzh": "我们的学校郊游很棒。" },
+    { "en": "last", "zh": "最近的；上一个", "ph": "/lɑːst/", "phonics": "l-a-st", "ex": "We went there last week.", "exzh": "我们上周去了那里。" },
+    { "en": "guide", "zh": "导游；向导", "ph": "/ɡaɪd/", "phonics": "g-ui-de", "ex": "The guide showed us around.", "exzh": "导游带我们参观。" }
+  ],
+  "dialogue": [
+    { "en": "How was your school trip?", "zh": "你的学校郊游怎么样？" },
+    { "en": "It was excellent!", "zh": "太棒了！" },
+    { "en": "Did you go to the farm?", "zh": "你去农场了吗？" },
+    { "en": "Yes, we did. We milked a cow.", "zh": "是的，去了。我们挤了牛奶。" },
+    { "en": "Did you ride a horse?", "zh": "你骑马了吗？" },
+    { "en": "No, I didn't. But I fed the chickens.", "zh": "不，没有。但我喂了鸡。" },
+    { "en": "Did you buy anything?", "zh": "你买了什么东西吗？" }
+  ],
+  "grammar": [
+    { "point": "一般过去时 be", "desc": "用 was / were 描述过去的状态或情况。", "ex": "The trip was excellent." },
+    { "point": "Did 一般疑问", "desc": "用 Did you...? 询问过去动作，动词用原形，用 Yes/No + did 回答。", "ex": "Did you milk a cow? Yes, I did." },
+    { "point": "规则与不规则过去式", "desc": "play→played, go→went, ride→rode, feed→fed, pick→picked。", "ex": "We rode horses and picked apples." },
+    { "point": "anything 用于疑问", "desc": "anything 用于疑问句/否定句表示“任何东西”。", "ex": "Did you see anything interesting?" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "How was your school trip?", "question": "听到的是？", "options": ["你的学校郊游怎么样？", "你的周末怎么样？", "你的旅行在哪？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "We milked a cow.", "question": "听到的是？", "options": ["我们挤了牛奶。", "我们喂了鸡。", "我们骑了马。"], "answer": 0 },
+    { "type": "choose_word", "zh": "奶牛", "question": "“奶牛”的英文是？", "options": ["cow", "low", "how"], "answer": 0 },
+    { "type": "choose_word", "zh": "极好的；优秀的", "question": "“极好的”的英文是？", "options": ["excellent", "example", "excel"], "answer": 0 },
+    { "type": "choose_word", "zh": "农民；农场主", "question": "“农民”的英文是？", "options": ["farmer", "father", "fever"], "answer": 0 }
+  ]
+}

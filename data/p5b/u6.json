@@ -1,0 +1,209 @@
+{
+  "book": "p5b",
+  "unit": "u6",
+  "title": "Unit 6 Work quietly!",
+  "subtitle": "动作 · 规则 · 礼貌",
+  "words": [
+    {
+      "en": "doing",
+      "zh": "做",
+      "ph": "/ˈduːɪŋ/",
+      "phonics": "do-ing",
+      "ex": "What are you doing?",
+      "exzh": "你在做什么？"
+    },
+    {
+      "en": "having…class",
+      "zh": "上课",
+      "ph": "/ˈhævɪŋ klɑːs/",
+      "phonics": "ha-ving class",
+      "ex": "We are having class.",
+      "exzh": "我们在上课。"
+    },
+    {
+      "en": "eating lunch",
+      "zh": "吃午饭",
+      "ph": "/ˈiːtɪŋ lʌntʃ/",
+      "phonics": "ea-ting lunch",
+      "ex": "They are eating lunch.",
+      "exzh": "他们在吃午饭。"
+    },
+    {
+      "en": "reading a book",
+      "zh": "读书",
+      "ph": "/ˈriːdɪŋ ə bʊk/",
+      "phonics": "rea-ding a book",
+      "ex": "She is reading a book.",
+      "exzh": "她在读书。"
+    },
+    {
+      "en": "listening to music",
+      "zh": "听音乐",
+      "ph": "/ˈlɪsnɪŋ tə ˈmjuːzɪk/",
+      "phonics": "li-s-ning to mu-sic",
+      "ex": "He is listening to music.",
+      "exzh": "他在听音乐。"
+    },
+    {
+      "en": "keep",
+      "zh": "保持",
+      "ph": "/kiːp/",
+      "phonics": "k-ee-p",
+      "ex": "Keep quiet, please.",
+      "exzh": "请保持安静。"
+    },
+    {
+      "en": "keep to the right",
+      "zh": "靠右",
+      "ph": "/kiːp tə ðə raɪt/",
+      "phonics": "k-ee-p to the right",
+      "ex": "Keep to the right.",
+      "exzh": "靠右走。"
+    },
+    {
+      "en": "keep your desk clean",
+      "zh": "保持书桌整洁",
+      "ph": "/kiːp jɔː desk kliːn/",
+      "phonics": "k-ee-p your desk c-lee-n",
+      "ex": "Keep your desk clean.",
+      "exzh": "保持书桌整洁。"
+    },
+    {
+      "en": "talk quietly",
+      "zh": "小声说",
+      "ph": "/tɔːk ˈkwaɪətli/",
+      "phonics": "t-alk qui-e-t-ly",
+      "ex": "Talk quietly.",
+      "exzh": "小声说话。"
+    },
+    {
+      "en": "turn",
+      "zh": "轮流",
+      "ph": "/tɜːn/",
+      "phonics": "t-u-r-n",
+      "ex": "It is your turn.",
+      "exzh": "轮到你了。"
+    },
+    {
+      "en": "take turns",
+      "zh": "轮流",
+      "ph": "/teɪk tɜːnz/",
+      "phonics": "t-a-ke t-u-r-ns",
+      "ex": "Take turns, please.",
+      "exzh": "请轮流。"
+    },
+    {
+      "en": "bamboo",
+      "zh": "竹子",
+      "ph": "/ˌbæmˈbuː/",
+      "phonics": "bam-boo",
+      "ex": "Pandas eat bamboo.",
+      "exzh": "熊猫吃竹子。"
+    },
+    {
+      "en": "its",
+      "zh": "它的",
+      "ph": "/ɪts/",
+      "phonics": "i-ts",
+      "ex": "The dog eats its food.",
+      "exzh": "狗吃它的食物。"
+    },
+    {
+      "en": "show",
+      "zh": "给……看",
+      "ph": "/ʃəʊ/",
+      "phonics": "sh-ow",
+      "ex": "Show me your book.",
+      "exzh": "给我看你的书。"
+    },
+    {
+      "en": "anything",
+      "zh": "任何东西",
+      "ph": "/ˈeniθɪŋ/",
+      "phonics": "a-ny-th-ing",
+      "ex": "Is there anything else?",
+      "exzh": "还有其他东西吗？"
+    },
+    {
+      "en": "else",
+      "zh": "其他的",
+      "ph": "/els/",
+      "phonics": "e-l-se",
+      "ex": "What else?",
+      "exzh": "还有什么？"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What are you doing?",
+      "zh": "你在做什么？"
+    },
+    {
+      "en": "I am reading a book.",
+      "zh": "我在读书。"
+    },
+    {
+      "en": "Talk quietly, please.",
+      "zh": "请小声说话。"
+    },
+    {
+      "en": "OK. And keep your desk clean.",
+      "zh": "好的。并且保持书桌整洁。"
+    },
+    {
+      "en": "They are having class.",
+      "zh": "他们在上课。"
+    },
+    {
+      "en": "We should take turns to speak. The panda is eating bamboo. Its colour is black and white.",
+      "zh": "我们应该轮流发言。熊猫在吃竹子。它的颜色是黑白相间的。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "现在进行时 be + v-ing（完整动作短语）",
+      "desc": "having...class（上课）、eating lunch（吃午饭）、reading a book（读书）、listening to music（听音乐）是完整的动作短语，搭配 be 动词表示正在进行的动作。",
+      "ex": "He is listening to music. She is eating lunch."
+    },
+    {
+      "point": "祈使句表规则",
+      "desc": "keep / talk quietly / take turns 等以动词原形开头，表示命令或建议，常用来描述行为规范。",
+      "ex": "Keep to the right. Talk quietly."
+    },
+    {
+      "point": "指示代词 its",
+      "desc": "its 是形容词性物主代词，表示“它的”，后面要接名词。",
+      "ex": "The panda eats its bamboo."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的动作。",
+      "options": ["listening to music", "reading a book", "eating lunch"],
+      "answer": 0,
+      "audio": "listening to music"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“小声说”对应的短语。",
+      "options": ["talk quietly", "keep to the right", "take turns"],
+      "answer": 0,
+      "zh": "小声说"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的规则。",
+      "options": ["keep your desk clean", "keep to the right", "talk quietly"],
+      "answer": 0,
+      "audio": "keep your desk clean"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“轮流”对应的短语。",
+      "options": ["turn", "take turns", "show"],
+      "answer": 1,
+      "zh": "轮流"
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "book": "p5a",
+  "unit": "u2",
+  "title": "Unit 2 My week",
+  "subtitle": "星期 · 周末 · 活动",
+  "words": [
+    {
+      "en": "Monday",
+      "zh": "星期一",
+      "ph": "/ˈmʌndeɪ/",
+      "phonics": "Mo-n-day",
+      "ex": "I have English on Monday.",
+      "exzh": "我周一有英语课。"
+    },
+    {
+      "en": "Tuesday",
+      "zh": "星期二",
+      "ph": "/ˈtjuːzdeɪ/",
+      "phonics": "Tu-es-day",
+      "ex": "We play football on Tuesday.",
+      "exzh": "我们周二踢足球。"
+    },
+    {
+      "en": "Wednesday",
+      "zh": "星期三",
+      "ph": "/ˈwenzdeɪ/",
+      "phonics": "We-d-nes-day",
+      "ex": "I am busy on Wednesday.",
+      "exzh": "我周三很忙。"
+    },
+    {
+      "en": "Thursday",
+      "zh": "星期四",
+      "ph": "/ˈθɜːzdeɪ/",
+      "phonics": "Thurs-day",
+      "ex": "We have art on Thursday.",
+      "exzh": "我们周四有美术课。"
+    },
+    {
+      "en": "Friday",
+      "zh": "星期五",
+      "ph": "/ˈfraɪdeɪ/",
+      "phonics": "Fri-day",
+      "ex": "Friday is fun!",
+      "exzh": "周五真有趣！"
+    },
+    {
+      "en": "Saturday",
+      "zh": "星期六",
+      "ph": "/ˈsætədeɪ/",
+      "phonics": "Sa-tur-day",
+      "ex": "I relax on Saturday.",
+      "exzh": "我周六休息。"
+    },
+    {
+      "en": "Sunday",
+      "zh": "星期日",
+      "ph": "/ˈsʌndeɪ/",
+      "phonics": "Su-n-day",
+      "ex": "Sunday is a happy day.",
+      "exzh": "周日是很开心的一天。"
+    },
+    {
+      "en": "weekend",
+      "zh": "周末",
+      "ph": "/ˌwiːkˈend/",
+      "phonics": "wee-kend",
+      "ex": "I play on the weekend.",
+      "exzh": "我周末玩。"
+    },
+    {
+      "en": "wash",
+      "zh": "洗",
+      "ph": "/wɒʃ/",
+      "phonics": "w-a-sh",
+      "ex": "I wash my clothes.",
+      "exzh": "我洗衣服。"
+    },
+    {
+      "en": "watch",
+      "zh": "观看",
+      "ph": "/wɒtʃ/",
+      "phonics": "w-a-tch",
+      "ex": "I watch TV.",
+      "exzh": "我看电视。"
+    },
+    {
+      "en": "read",
+      "zh": "读",
+      "ph": "/riːd/",
+      "phonics": "r-ee-d",
+      "ex": "I read books.",
+      "exzh": "我读书。"
+    },
+    {
+      "en": "play",
+      "zh": "玩",
+      "ph": "/pleɪ/",
+      "phonics": "p-l-ay",
+      "ex": "I play football.",
+      "exzh": "我踢足球。"
+    },
+    {
+      "en": "often",
+      "zh": "经常",
+      "ph": "/ˈɒfn/",
+      "phonics": "o-ften",
+      "ex": "I often read.",
+      "exzh": "我经常读书。"
+    },
+    {
+      "en": "park",
+      "zh": "公园",
+      "ph": "/pɑːk/",
+      "phonics": "p-ar-k",
+      "ex": "I go to the park.",
+      "exzh": "我去公园。"
+    },
+    {
+      "en": "tired",
+      "zh": "累的",
+      "ph": "/ˈtaɪəd/",
+      "phonics": "ti-red",
+      "ex": "I am so tired.",
+      "exzh": "我好累。"
+    },
+    {
+      "en": "sport",
+      "zh": "运动",
+      "ph": "/spɔːt/",
+      "phonics": "s-p-or-t",
+      "ex": "I like sport.",
+      "exzh": "我喜欢运动。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What do you have on Wednesdays?",
+      "zh": "你们周三有什么课？"
+    },
+    {
+      "en": "We have art and music.",
+      "zh": "我们有美术和音乐。"
+    },
+    {
+      "en": "What do you do on the weekend?",
+      "zh": "你周末做什么？"
+    },
+    {
+      "en": "I often watch TV and read books.",
+      "zh": "我经常看电视和读书。"
+    },
+    {
+      "en": "Do you play sports on Saturdays?",
+      "zh": "你周六做运动吗？"
+    },
+    {
+      "en": "Yes, I play football in the park. Sunday is a happy day!",
+      "zh": "是的，我在公园踢足球。周日是很开心的一天！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "星期名称首字母大写",
+      "desc": "表示星期几的单词首字母必须大写，如 Monday、Sunday；前面常用介词 on。",
+      "ex": "I have English on Monday."
+    },
+    {
+      "point": "频度副词 often",
+      "desc": "often 表示“经常”，放在实义动词前，用来描述习惯性、经常发生的动作。",
+      "ex": "I often read books on the weekend."
+    },
+    {
+      "point": "What do you do on the weekend?",
+      "desc": "用于询问对方周末的活动安排，回答用 I often + 动词短语，使用一般现在时。",
+      "ex": "— What do you do on the weekend? — I often watch TV."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的星期。",
+      "options": ["Monday", "Tuesday", "Sunday"],
+      "answer": 1,
+      "audio": "Tuesday"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“洗”对应的单词。",
+      "options": ["watch", "wash", "read"],
+      "answer": 1,
+      "zh": "洗"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["Friday", "Wednesday", "Saturday"],
+      "answer": 2,
+      "audio": "Saturday"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“运动”对应的单词。",
+      "options": ["sport", "park", "tired"],
+      "answer": 0,
+      "zh": "运动"
+    }
+  ]
+}

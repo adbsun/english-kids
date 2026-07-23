@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u12",
+  "title": "Unit 12 Life is full of the unexpected.",
+  "subtitle": "过去完成时 · 意外的生活事件",
+  "words": [
+    {
+      "en": "unexpected",
+      "zh": "出乎意料的；意外的",
+      "ph": "/ˌʌnɪkˈspektɪd/",
+      "phonics": "u-n-e-x-pec-ted",
+      "ex": "Life is full of the unexpected.",
+      "exzh": "生活充满了意想不到的事。"
+    },
+    {
+      "en": "backpack",
+      "zh": "背包；双肩包",
+      "ph": "/ˈbækpæk/",
+      "phonics": "b-a-ck-p-a-ck",
+      "ex": "I put my books into my backpack.",
+      "exzh": "我把书放进背包里。"
+    },
+    {
+      "en": "oversleep",
+      "zh": "睡过头；睡得过久",
+      "ph": "/ˌəʊvəˈsliːp/",
+      "phonics": "o-ver-s-lee-p",
+      "ex": "I overslept and missed the bus.",
+      "exzh": "我睡过头了，错过了公交车。"
+    },
+    {
+      "en": "block",
+      "zh": "街区；堵塞",
+      "ph": "/blɒk/",
+      "phonics": "b-l-o-ck",
+      "ex": "The whole block was blocked by trucks.",
+      "exzh": "整个街区都被卡车堵住了。"
+    },
+    {
+      "en": "worker",
+      "zh": "工人；工作者",
+      "ph": "/ˈwɜːkə(r)/",
+      "phonics": "w-or-ker",
+      "ex": "The workers were fixing the road.",
+      "exzh": "工人们正在修路。"
+    },
+    {
+      "en": "stare",
+      "zh": "盯；凝视",
+      "ph": "/steə(r)/",
+      "phonics": "s-t-a-re",
+      "ex": "He stared at the burning building.",
+      "exzh": "他盯着燃烧的大楼。"
+    },
+    {
+      "en": "disbelief",
+      "zh": "不信；怀疑",
+      "ph": "/ˌdɪsbɪˈliːf/",
+      "phonics": "di-s-be-l-ief",
+      "ex": "She shook her head in disbelief.",
+      "exzh": "她怀疑地摇了摇头。"
+    },
+    {
+      "en": "above",
+      "zh": "在…上面；上面的",
+      "ph": "/əˈbʌv/",
+      "phonics": "a-b-ove",
+      "ex": "The workers above were watching us.",
+      "exzh": "上面的工人正看着我们。"
+    },
+    {
+      "en": "burn",
+      "zh": "着火；燃烧",
+      "ph": "/bɜːn/",
+      "phonics": "b-u-r-n",
+      "ex": "The old house began to burn.",
+      "exzh": "那座老房子开始燃烧。"
+    },
+    {
+      "en": "alive",
+      "zh": "活着；有生气的",
+      "ph": "/əˈlaɪv/",
+      "phonics": "a-li-ve",
+      "ex": "Luckily, everyone was still alive.",
+      "exzh": "幸运的是，每个人都还活着。"
+    },
+    {
+      "en": "airport",
+      "zh": "机场",
+      "ph": "/ˈeəpɔːt/",
+      "phonics": "a-i-r-p-o-rt",
+      "ex": "I arrived at the airport too late.",
+      "exzh": "我到机场时太晚了。"
+    },
+    {
+      "en": "cream",
+      "zh": "奶油；乳脂",
+      "ph": "/kriːm/",
+      "phonics": "c-r-ee-m",
+      "ex": "She put cream in her coffee.",
+      "exzh": "她在咖啡里加了奶油。"
+    },
+    {
+      "en": "west",
+      "zh": "向西；西方的",
+      "ph": "/west/",
+      "phonics": "w-e-st",
+      "ex": "The sun sets in the west.",
+      "exzh": "太阳在西边落下。"
+    },
+    {
+      "en": "till",
+      "zh": "直到；在…以前",
+      "ph": "/tɪl/",
+      "phonics": "t-i-ll",
+      "ex": "Wait here till I come back.",
+      "exzh": "在这里等到我回来。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "By the time I got up, I had already overslept.",
+      "zh": "等我起床时，我已经睡过头了。"
+    },
+    {
+      "en": "My backpack was gone! I stared in disbelief.",
+      "zh": "我的背包不见了！我难以置信地盯着看。"
+    },
+    {
+      "en": "The workers above were staring at the burning building.",
+      "zh": "上面的工人正盯着燃烧的大楼。"
+    },
+    {
+      "en": "Luckily, everyone was still alive after the fire.",
+      "zh": "幸运的是，火灾后每个人都还活着。"
+    },
+    {
+      "en": "I was about to give up when my friend showed up.",
+      "zh": "我正要放弃时，我的朋友出现了。"
+    },
+    {
+      "en": "Life is full of the unexpected, isn't it?",
+      "zh": "生活充满了意想不到的事，不是吗？"
+    },
+    {
+      "en": "The whole block was blocked by the fire trucks.",
+      "zh": "整个街区都被消防车堵住了。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "过去完成时 had + 过去分词",
+      "desc": "表示「过去的过去」，即某个过去动作之前已经发生的动作。",
+      "ex": "I had already overslept by the time I got up."
+    },
+    {
+      "point": "by the time + 过去时，主句用过去完成时",
+      "desc": "by the time 引导时间状语，主句动作发生在从句之前，故用过去完成时。",
+      "ex": "By the time I got up, I had overslept."
+    },
+    {
+      "point": "be full of + 名词",
+      "desc": "表示「充满…」，of 后接名词或名词短语。",
+      "ex": "Life is full of the unexpected."
+    },
+    {
+      "point": "一般过去时叙述过去事件",
+      "desc": "用一般过去时按时间顺序讲述已经发生的意外事件。",
+      "ex": "The old house began to burn."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Life is full of the unexpected.",
+      "question": "听到的是？",
+      "options": [
+        "生活充满了意想不到的事。",
+        "我的背包不见了。",
+        "每个人都还活着。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "睡过头",
+      "question": "“睡过头”的英文是？",
+      "options": [
+        "oversleep",
+        "backpack",
+        "block"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I had already overslept.",
+      "question": "听到的是？",
+      "options": [
+        "我正要放弃时朋友出现了。",
+        "我已经睡过头了。",
+        "整个街区被堵住了。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "活着",
+      "question": "“活着”的英文是？",
+      "options": [
+        "alive",
+        "burn",
+        "worker"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "盯；凝视",
+      "question": "“盯；凝视”的英文是？",
+      "options": [
+        "stare",
+        "above",
+        "disbelief"
+      ],
+      "answer": 0
+    }
+  ]
+}

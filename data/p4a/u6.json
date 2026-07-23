@@ -1,0 +1,143 @@
+{
+  "book": "p4a",
+  "unit": "u6",
+  "title": "Unit 6 Meet my family!",
+  "subtitle": "职业 · 家人 · 介绍",
+  "words": [
+    {
+      "en": "parents",
+      "zh": "父母",
+      "ph": "/ˈpeərənts/",
+      "phonics": "pa-rents",
+      "ex": "This is my parents.",
+      "exzh": "这是我的父母。"
+    },
+    {
+      "en": "cousin",
+      "zh": "堂兄",
+      "ph": "/ˈkʌzn/",
+      "phonics": "cou-sin",
+      "ex": "He is my cousin.",
+      "exzh": "他是我的堂兄。"
+    },
+    {
+      "en": "uncle",
+      "zh": "叔叔",
+      "ph": "/ˈʌŋkl/",
+      "phonics": "u-n-cle",
+      "ex": "This is my uncle.",
+      "exzh": "这是我的叔叔。"
+    },
+    {
+      "en": "aunt",
+      "zh": "阿姨",
+      "ph": "/ɑːnt/",
+      "phonics": "a-u-n-t",
+      "ex": "This is my aunt.",
+      "exzh": "这是我的阿姨。"
+    },
+    {
+      "en": "baby",
+      "zh": "婴儿",
+      "ph": "/ˈbeɪbi/",
+      "phonics": "ba-by",
+      "ex": "The baby is cute.",
+      "exzh": "这个宝宝很可爱。"
+    },
+    {
+      "en": "doctor",
+      "zh": "医生",
+      "ph": "/ˈdɒktə(r)/",
+      "phonics": "doc-tor",
+      "ex": "My father is a doctor.",
+      "exzh": "我的爸爸是一名医生。"
+    },
+    {
+      "en": "cook",
+      "zh": "厨师",
+      "ph": "/kʊk/",
+      "phonics": "c-oo-k",
+      "ex": "He is a cook.",
+      "exzh": "他是一名厨师。"
+    },
+    {
+      "en": "driver",
+      "zh": "司机",
+      "ph": "/ˈdraɪvə(r)/",
+      "phonics": "dri-ver",
+      "ex": "My uncle is a driver.",
+      "exzh": "我的叔叔是一名司机。"
+    },
+    {
+      "en": "farmer",
+      "zh": "农民",
+      "ph": "/ˈfɑːmə(r)/",
+      "phonics": "far-mer",
+      "ex": "He is a farmer.",
+      "exzh": "他是一名农民。"
+    },
+    {
+      "en": "nurse",
+      "zh": "护士",
+      "ph": "/nɜːs/",
+      "phonics": "n-u-r-se",
+      "ex": "She is a nurse.",
+      "exzh": "她是一名护士。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Meet my family!", "zh": "来认识我的家人！" },
+    { "en": "This is my father. He is a doctor.", "zh": "这是我的爸爸。他是一名医生。" },
+    { "en": "This is my uncle. He is a driver.", "zh": "这是我的叔叔。他是一名司机。" },
+    { "en": "My aunt is a nurse.", "zh": "我的阿姨是一名护士。" },
+    { "en": "My cousin is a student.", "zh": "我的堂兄是一名学生。" },
+    { "en": "We are a happy family!", "zh": "我们是一个幸福的家庭！" }
+  ],
+  "grammar": [
+    {
+      "point": "职业表达：He/She is a + 职业",
+      "desc": "用 He/She is a + 职业 介绍家人的工作。",
+      "ex": "My father is a doctor. 我的爸爸是一名医生。"
+    },
+    {
+      "point": "家庭成员词汇",
+      "desc": "parents 父母, uncle 叔叔, aunt 阿姨, cousin 堂兄, baby 婴儿，用来表示亲戚关系。",
+      "ex": "This is my aunt. 这是我的阿姨。"
+    },
+    {
+      "point": "a / an 与职业词",
+      "desc": "职业词以元音音素开头用 an（如 an engineer），其余用 a（如 a cook, a farmer）。",
+      "ex": "He is a farmer. She is a nurse."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["doctor", "driver", "nurse"],
+      "answer": 1,
+      "audio": "driver"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：农民",
+      "options": ["farmer", "cook", "uncle"],
+      "answer": 0,
+      "zh": "农民"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["aunt", "cousin", "baby"],
+      "answer": 0,
+      "audio": "aunt"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：护士",
+      "options": ["nurse", "parents", "driver"],
+      "answer": 0,
+      "zh": "护士"
+    }
+  ]
+}

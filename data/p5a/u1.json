@@ -1,0 +1,197 @@
+{
+  "book": "p5a",
+  "unit": "u1",
+  "title": "Unit 1 What's he like?",
+  "subtitle": "性格 · 外貌 · 描写",
+  "words": [
+    {
+      "en": "old",
+      "zh": "年老的",
+      "ph": "/əʊld/",
+      "phonics": "o-l-d",
+      "ex": "Our teacher is old.",
+      "exzh": "我们的老师年纪大了。"
+    },
+    {
+      "en": "young",
+      "zh": "年轻的",
+      "ph": "/jʌŋ/",
+      "phonics": "y-o-u-ng",
+      "ex": "She is young.",
+      "exzh": "她很年轻。"
+    },
+    {
+      "en": "funny",
+      "zh": "风趣的",
+      "ph": "/ˈfʌni/",
+      "phonics": "fu-n-ny",
+      "ex": "He is funny.",
+      "exzh": "他很风趣。"
+    },
+    {
+      "en": "kind",
+      "zh": "和蔼的",
+      "ph": "/kaɪnd/",
+      "phonics": "k-i-nd",
+      "ex": "She is kind.",
+      "exzh": "她很和蔼。"
+    },
+    {
+      "en": "strict",
+      "zh": "严厉的",
+      "ph": "/strɪkt/",
+      "phonics": "str-i-ct",
+      "ex": "My father is strict.",
+      "exzh": "我的爸爸很严厉。"
+    },
+    {
+      "en": "polite",
+      "zh": "有礼貌的",
+      "ph": "/pəˈlaɪt/",
+      "phonics": "po-li-te",
+      "ex": "He is polite.",
+      "exzh": "他很有礼貌。"
+    },
+    {
+      "en": "hard-working",
+      "zh": "勤奋的",
+      "ph": "/ˌhɑːd ˈwɜːkɪŋ/",
+      "phonics": "ha-rd wor-king",
+      "ex": "She is hard-working.",
+      "exzh": "她很勤奋。"
+    },
+    {
+      "en": "helpful",
+      "zh": "乐于助人的",
+      "ph": "/ˈhelpfl/",
+      "phonics": "he-lp-ful",
+      "ex": "He is helpful.",
+      "exzh": "他乐于助人。"
+    },
+    {
+      "en": "clever",
+      "zh": "聪明的",
+      "ph": "/ˈklevə(r)/",
+      "phonics": "cle-ver",
+      "ex": "The boy is clever.",
+      "exzh": "这个男孩很聪明。"
+    },
+    {
+      "en": "shy",
+      "zh": "害羞的",
+      "ph": "/ʃaɪ/",
+      "phonics": "sh-y",
+      "ex": "She is shy.",
+      "exzh": "她很害羞。"
+    },
+    {
+      "en": "know",
+      "zh": "知道",
+      "ph": "/nəʊ/",
+      "phonics": "k-now",
+      "ex": "I do not know.",
+      "exzh": "我不知道。"
+    },
+    {
+      "en": "our",
+      "zh": "我们的",
+      "ph": "/ˈaʊə(r)/",
+      "phonics": "o-u-r",
+      "ex": "This is our school.",
+      "exzh": "这是我们的学校。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Who is your English teacher?",
+      "zh": "谁是你们的英语老师？"
+    },
+    {
+      "en": "Mr Li.",
+      "zh": "李老师。"
+    },
+    {
+      "en": "Is he young?",
+      "zh": "他年轻吗？"
+    },
+    {
+      "en": "No, he isn’t. He is old.",
+      "zh": "不，他不年轻。他年纪大了。"
+    },
+    {
+      "en": "Is he funny?",
+      "zh": "他风趣吗？"
+    },
+    {
+      "en": "Yes, he is.",
+      "zh": "是的，他很风趣。"
+    },
+    {
+      "en": "Great! I like funny teachers.",
+      "zh": "太好了！我喜欢风趣的老师。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "询问特征",
+      "desc": "用 What’s he/she like? 问某人性格长相。",
+      "ex": "What is your teacher like?"
+    },
+    {
+      "point": "be 动词疑问",
+      "desc": "用 Is he/she ...? 提问用 Yes/No 回答。",
+      "ex": "Is he young?"
+    },
+    {
+      "point": "描写品质",
+      "desc": "用 kind / funny / strict 等形容词描写人物。",
+      "ex": "She is kind."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "He is very funny.",
+      "question": "听到的是？",
+      "options": [
+        "他很风趣。",
+        "他很严厉。",
+        "他很年轻。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "和蔼的",
+      "question": "“和蔼的”的英文是？",
+      "options": [
+        "kind",
+        "strict",
+        "clever"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "勤奋的",
+      "question": "“勤奋的”的英文是？",
+      "options": [
+        "hard-working",
+        "polite",
+        "shy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Is she young?",
+      "question": "听到的是？",
+      "options": [
+        "她年轻吗？",
+        "他风趣吗？",
+        "她是谁？"
+      ],
+      "answer": 0
+    }
+  ]
+}

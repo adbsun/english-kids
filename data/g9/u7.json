@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u7",
+  "title": "Unit 7 Teenagers should be allowed to choose their own clothes.",
+  "subtitle": "情态动词被动语态 · should be allowed · 规则与同意",
+  "words": [
+    {
+      "en": "smoke",
+      "zh": "吸烟；冒烟",
+      "ph": "/sməʊk/",
+      "phonics": "s-m-o-ke",
+      "ex": "Teenagers should not be allowed to smoke.",
+      "exzh": "青少年不应该被允许吸烟。"
+    },
+    {
+      "en": "pierce",
+      "zh": "扎；刺破",
+      "ph": "/pɪəs/",
+      "phonics": "p-i-er-ce",
+      "ex": "He got his ears pierced last week.",
+      "exzh": "他上周穿了耳洞。"
+    },
+    {
+      "en": "license",
+      "zh": "证；执照",
+      "ph": "/ˈlaɪsns/",
+      "phonics": "l-i-ce-n-se",
+      "ex": "You need a license to drive a car.",
+      "exzh": "你需要驾照才能开车。"
+    },
+    {
+      "en": "safety",
+      "zh": "安全",
+      "ph": "/ˈseɪfti/",
+      "phonics": "s-a-fe-ty",
+      "ex": "Safety is the most important thing.",
+      "exzh": "安全是最重要的事。"
+    },
+    {
+      "en": "earring",
+      "zh": "耳环",
+      "ph": "/ˈɪərɪŋ/",
+      "phonics": "e-a-r-r-i-ng",
+      "ex": "She is wearing a small earring.",
+      "exzh": "她戴着一只小耳环。"
+    },
+    {
+      "en": "cry",
+      "zh": "哭；叫喊",
+      "ph": "/kraɪ/",
+      "phonics": "c-r-y",
+      "ex": "The little girl began to cry loudly.",
+      "exzh": "小女孩开始大声哭起来。"
+    },
+    {
+      "en": "field",
+      "zh": "田野；场地",
+      "ph": "/fiːld/",
+      "phonics": "f-i-e-ld",
+      "ex": "They are playing on the sports field.",
+      "exzh": "他们正在运动场上玩。"
+    },
+    {
+      "en": "hug",
+      "zh": "拥抱；搂抱",
+      "ph": "/hʌɡ/",
+      "phonics": "h-u-g",
+      "ex": "My mother gave me a big hug.",
+      "exzh": "妈妈给了我一个大大的拥抱。"
+    },
+    {
+      "en": "lift",
+      "zh": "举起；抬起",
+      "ph": "/lɪft/",
+      "phonics": "l-i-ft",
+      "ex": "He lifted the heavy box with ease.",
+      "exzh": "他轻松地把那个重箱子举了起来。"
+    },
+    {
+      "en": "awful",
+      "zh": "很坏的；讨厌的",
+      "ph": "/ˈɔːfl/",
+      "phonics": "a-w-f-ul",
+      "ex": "The weather today is awful.",
+      "exzh": "今天的天气糟透了。"
+    },
+    {
+      "en": "poem",
+      "zh": "诗；韵文",
+      "ph": "/ˈpəʊɪm/",
+      "phonics": "p-o-e-m",
+      "ex": "She wrote a short poem for her mother.",
+      "exzh": "她给妈妈写了一首短诗。"
+    },
+    {
+      "en": "community",
+      "zh": "社区；社团",
+      "ph": "/kəˈmjuːnəti/",
+      "phonics": "c-o-m-m-u-ni-ty",
+      "ex": "We should help our local community.",
+      "exzh": "我们应该帮助所在的社区。"
+    },
+    {
+      "en": "chance",
+      "zh": "机会；可能性",
+      "ph": "/tʃɑːns/",
+      "phonics": "ch-a-n-ce",
+      "ex": "Every child should get a fair chance.",
+      "exzh": "每个孩子都应该得到公平的机会。"
+    },
+    {
+      "en": "educate",
+      "zh": "教育；教导",
+      "ph": "/ˈedʒukeɪt/",
+      "phonics": "e-du-ca-te",
+      "ex": "Parents should educate their children well.",
+      "exzh": "父母应该好好教育孩子。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I think teenagers should be allowed to choose their own clothes.",
+      "zh": "我认为青少年应该被允许选择自己的衣服。"
+    },
+    {
+      "en": "I disagree. They are too young to make good choices.",
+      "zh": "我不同意。他们太小了，做不出好的选择。"
+    },
+    {
+      "en": "Should sixteen-year-olds be allowed to drive?",
+      "zh": "十六岁的青少年应该被允许开车吗？"
+    },
+    {
+      "en": "No, they shouldn't. It's not safe for them.",
+      "zh": "不，不应该。对他们来说不安全。"
+    },
+    {
+      "en": "Do you think we should be allowed to get our ears pierced?",
+      "zh": "你认为我们应该被允许穿耳洞吗？"
+    },
+    {
+      "en": "No way! You are not allowed to do that at school.",
+      "zh": "不行！在学校你不允许那样做。"
+    },
+    {
+      "en": "Teenagers need their parents' support and safety.",
+      "zh": "青少年需要父母的支持和安全。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "should be allowed to do 情态被动",
+      "desc": "表示「应该被允许做某事」，是含情态动词的被动结构。",
+      "ex": "Teenagers should be allowed to choose their clothes."
+    },
+    {
+      "point": "含有情态动词的被动语态",
+      "desc": "结构为 情态动词 + be + 过去分词，must/can/should 等均可使用。",
+      "ex": "They should be allowed to drive."
+    },
+    {
+      "point": "否定被动 be not allowed to do",
+      "desc": "表示「不被允许做某事」，在 be 后加 not。",
+      "ex": "You are not allowed to do that."
+    },
+    {
+      "point": "表达同意与不同意",
+      "desc": "用 I agree / I disagree / I think ... 表达观点；disagree 表不同意。",
+      "ex": "I disagree. They are too young."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Teenagers should be allowed to choose their own clothes.",
+      "question": "听到的是？",
+      "options": [
+        "青少年应该被允许选择自己的衣服。",
+        "十六岁的人应该被允许开车吗？",
+        "在学校你不允许那样做。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "安全",
+      "question": "“安全”的英文是？",
+      "options": [
+        "safety",
+        "license",
+        "field"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "You are not allowed to do that.",
+      "question": "听到的是？",
+      "options": [
+        "你应该被允许开车。",
+        "你不被允许那样做。",
+        "他们应该得到公平的机会。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "耳环",
+      "question": "“耳环”的英文是？",
+      "options": [
+        "earring",
+        "hug",
+        "cry"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "证；执照",
+      "question": "“执照”的英文是？",
+      "options": [
+        "license",
+        "smoke",
+        "awful"
+      ],
+      "answer": 0
+    }
+  ]
+}

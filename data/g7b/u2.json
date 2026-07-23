@@ -1,0 +1,228 @@
+{
+  "book": "g7b",
+  "unit": "u2",
+  "title": "Unit 2 What time do you go to school?",
+  "subtitle": "时间 · 作息 · 频率",
+  "words": [
+    {
+      "en": "usually",
+      "zh": "通常",
+      "ph": "/ˈjuːʒuəli/",
+      "phonics": "u-sual-ly",
+      "ex": "I usually get up at six.",
+      "exzh": "我通常六点起床。"
+    },
+    {
+      "en": "get up",
+      "zh": "起床",
+      "ph": "/ɡet ʌp/",
+      "phonics": "ge-t u-p",
+      "ex": "I get up early.",
+      "exzh": "我早起。"
+    },
+    {
+      "en": "dress",
+      "zh": "穿衣",
+      "ph": "/dres/",
+      "phonics": "d-re-ss",
+      "ex": "I dress myself.",
+      "exzh": "我自己穿衣服。"
+    },
+    {
+      "en": "brush",
+      "zh": "刷",
+      "ph": "/brʌʃ/",
+      "phonics": "b-r-u-sh",
+      "ex": "Brush your teeth.",
+      "exzh": "刷牙。"
+    },
+    {
+      "en": "tooth",
+      "zh": "牙齿",
+      "ph": "/tuːθ/",
+      "phonics": "t-oo-th",
+      "ex": "I have a bad tooth.",
+      "exzh": "我有一颗坏牙。"
+    },
+    {
+      "en": "shower",
+      "zh": "淋浴",
+      "ph": "/ˈʃaʊə(r)/",
+      "phonics": "sh-ow-er",
+      "ex": "Take a shower.",
+      "exzh": "洗澡。"
+    },
+    {
+      "en": "never",
+      "zh": "从不",
+      "ph": "/ˈnevə(r)/",
+      "phonics": "ne-ver",
+      "ex": "I never watch TV.",
+      "exzh": "我从不看电视。"
+    },
+    {
+      "en": "early",
+      "zh": "早",
+      "ph": "/ˈɜːli/",
+      "phonics": "ear-ly",
+      "ex": "He gets up early.",
+      "exzh": "他起得早。"
+    },
+    {
+      "en": "job",
+      "zh": "工作",
+      "ph": "/dʒɒb/",
+      "phonics": "j-o-b",
+      "ex": "What is your job?",
+      "exzh": "你的工作是什么？"
+    },
+    {
+      "en": "work",
+      "zh": "工作",
+      "ph": "/wɜːk/",
+      "phonics": "w-or-k",
+      "ex": "I work at school.",
+      "exzh": "我在学校工作。"
+    },
+    {
+      "en": "exercise",
+      "zh": "锻炼",
+      "ph": "/ˈeksəsaɪz/",
+      "phonics": "e-x-er-cise",
+      "ex": "I exercise every day.",
+      "exzh": "我每天锻炼。"
+    },
+    {
+      "en": "best",
+      "zh": "最",
+      "ph": "/best/",
+      "phonics": "b-e-s-t",
+      "ex": "Best wishes!",
+      "exzh": "最美好的祝愿！"
+    },
+    {
+      "en": "half",
+      "zh": "一半",
+      "ph": "/hɑːf/",
+      "phonics": "h-a-l-f",
+      "ex": "Half past seven.",
+      "exzh": "七点半。"
+    },
+    {
+      "en": "past",
+      "zh": "过",
+      "ph": "/pɑːst/",
+      "phonics": "p-a-s-t",
+      "ex": "Ten past eight.",
+      "exzh": "八点十分。"
+    },
+    {
+      "en": "quarter",
+      "zh": "一刻钟",
+      "ph": "/ˈkwɔːtə(r)/",
+      "phonics": "qua-r-ter",
+      "ex": "A quarter past three.",
+      "exzh": "三点一刻。"
+    },
+    {
+      "en": "homework",
+      "zh": "作业",
+      "ph": "/ˈhəʊmwɜːk/",
+      "phonics": "home-work",
+      "ex": "I do my homework.",
+      "exzh": "我做家庭作业。"
+    },
+    {
+      "en": "clean",
+      "zh": "打扫",
+      "ph": "/kliːn/",
+      "phonics": "c-lee-n",
+      "ex": "I clean my room.",
+      "exzh": "我打扫房间。"
+    },
+    {
+      "en": "walk",
+      "zh": "步行",
+      "ph": "/wɔːk/",
+      "phonics": "w-a-lk",
+      "ex": "I walk to school.",
+      "exzh": "我步行去学校。"
+    },
+    {
+      "en": "quickly",
+      "zh": "快速地",
+      "ph": "/ˈkwɪkli/",
+      "phonics": "qui-ck-ly",
+      "ex": "He eats quickly.",
+      "exzh": "他吃得很快。"
+    }
+  ],
+  "dialogue": [
+    { "en": "What time do you usually get up?", "zh": "你通常几点起床？" },
+    { "en": "I usually get up at six thirty.", "zh": "我通常六点半起床。" },
+    { "en": "Do you take a shower in the morning?", "zh": "你早上洗澡吗？" },
+    { "en": "Yes, I brush my teeth and take a shower.", "zh": "是的，我刷牙然后洗澡。" },
+    { "en": "What time do you go to school?", "zh": "你几点去上学？" },
+    { "en": "I walk to school at half past seven.", "zh": "我七点半步行去学校。" },
+    { "en": "You never eat quickly!", "zh": "你从不狼吞虎咽！" }
+  ],
+  "grammar": [
+    {
+      "point": "询问时间的特殊疑问句 What time / When",
+      "desc": "What time 询问具体时刻，When 询问笼统时间；含实义动词时助动词 do/does 提前，主语后用动词原形。",
+      "ex": "What time do you go to school? I go at seven. When do you exercise?"
+    },
+    {
+      "point": "时间的表达（顺读法与 past / to）",
+      "desc": "顺读法直接按顺序读时与分；逆读法用 past（过）和 to（差），half past 表示\"点半\"，a quarter past 表示\"一刻过\"。",
+      "ex": "Half past six. A quarter past three. Ten to nine."
+    },
+    {
+      "point": "频度副词的位置与含义",
+      "desc": "usually（通常）、never（从不）等频度副词放在实义动词之前、be 动词之后，表示动作发生的频率。",
+      "ex": "I usually get up early. He never watches TV."
+    },
+    {
+      "point": "一般现在时描述日常作息",
+      "desc": "用一般现在时表示经常性、习惯性的动作，常与频度副词和时间状语连用。",
+      "ex": "I do my homework every day. She walks to school."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的问句",
+      "options": ["What time do you get up?", "What time do you go to school?", "When do you exercise?"],
+      "answer": 0,
+      "audio": "What time do you get up?"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 half 的中文意思",
+      "options": ["一半", "一刻钟", "过"],
+      "answer": 0,
+      "zh": "half"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择正确译文",
+      "options": ["我通常六点起床。", "我通常六点半起床。", "我从不早起。"],
+      "answer": 1,
+      "audio": "I usually get up at six thirty."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 quarter 的中文意思",
+      "options": ["一刻钟", "一半", "作业"],
+      "answer": 0,
+      "zh": "quarter"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的句子",
+      "options": ["He usually eats quickly.", "He never eats quickly.", "He eats early."],
+      "answer": 1,
+      "audio": "He never eats quickly."
+    }
+  ]
+}

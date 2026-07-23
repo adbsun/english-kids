@@ -1,0 +1,143 @@
+{
+  "book": "p3b",
+  "unit": "u3",
+  "title": "Unit 3 At the zoo",
+  "subtitle": "动物 · 外形 · 描述",
+  "words": [
+    {
+      "en": "thin",
+      "zh": "瘦的",
+      "ph": "/θɪn/",
+      "phonics": "th-i-n",
+      "ex": "The monkey is thin.",
+      "exzh": "这只猴子很瘦。"
+    },
+    {
+      "en": "fat",
+      "zh": "胖的",
+      "ph": "/fæt/",
+      "phonics": "f-a-t",
+      "ex": "The panda is fat.",
+      "exzh": "这只熊猫很胖。"
+    },
+    {
+      "en": "tall",
+      "zh": "高的",
+      "ph": "/tɔːl/",
+      "phonics": "t-all",
+      "ex": "The giraffe is tall.",
+      "exzh": "长颈鹿很高。"
+    },
+    {
+      "en": "short",
+      "zh": "矮的",
+      "ph": "/ʃɔːt/",
+      "phonics": "sh-or-t",
+      "ex": "The bear is short.",
+      "exzh": "这只熊很矮。"
+    },
+    {
+      "en": "long",
+      "zh": "长的",
+      "ph": "/lɒŋ/",
+      "phonics": "l-o-ng",
+      "ex": "The tail is long.",
+      "exzh": "尾巴很长。"
+    },
+    {
+      "en": "small",
+      "zh": "小的",
+      "ph": "/smɔːl/",
+      "phonics": "s-m-all",
+      "ex": "The bird is small.",
+      "exzh": "这只鸟很小。"
+    },
+    {
+      "en": "big",
+      "zh": "大的",
+      "ph": "/bɪɡ/",
+      "phonics": "b-i-g",
+      "ex": "The elephant is big.",
+      "exzh": "大象很大。"
+    },
+    {
+      "en": "giraffe",
+      "zh": "长颈鹿",
+      "ph": "/dʒəˈrɑːf/",
+      "phonics": "gi-raffe",
+      "ex": "Look at the giraffe.",
+      "exzh": "看那只长颈鹿。"
+    },
+    {
+      "en": "deer",
+      "zh": "鹿",
+      "ph": "/dɪə(r)/",
+      "phonics": "d-eer",
+      "ex": "The deer is cute.",
+      "exzh": "这只鹿很可爱。"
+    },
+    {
+      "en": "look",
+      "zh": "看",
+      "ph": "/lʊk/",
+      "phonics": "l-oo-k",
+      "ex": "Look at me!",
+      "exzh": "看我！"
+    }
+  ],
+  "dialogue": [
+    { "en": "Look at the giraffe!", "zh": "看那只长颈鹿！" },
+    { "en": "It is so tall.", "zh": "它好高啊。" },
+    { "en": "Look at the panda.", "zh": "看那只熊猫。" },
+    { "en": "It is fat.", "zh": "它很胖。" },
+    { "en": "The deer is small and cute.", "zh": "这只鹿又小又可爱。" },
+    { "en": "I love animals!", "zh": "我喜欢动物！" }
+  ],
+  "grammar": [
+    {
+      "point": "形容词描述外形",
+      "desc": "用 thin / fat / tall / short / long / small / big 描述动物或人物的外形特征。",
+      "ex": "The elephant is big. The monkey is thin."
+    },
+    {
+      "point": "Look at ... 引起注意",
+      "desc": "用 Look at + 动物 让对方看某物。",
+      "ex": "Look at the giraffe! 看那只长颈鹿！"
+    },
+    {
+      "point": "It is + 形容词",
+      "desc": "用 It is + 形容词 描述单数的动物或物品。",
+      "ex": "It is small. 它很小。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["tall", "small", "short"],
+      "answer": 0,
+      "audio": "tall"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：长的",
+      "options": ["long", "thin", "big"],
+      "answer": 0,
+      "zh": "长的"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["fat", "thin", "tall"],
+      "answer": 1,
+      "audio": "thin"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：长颈鹿",
+      "options": ["deer", "giraffe", "look"],
+      "answer": 1,
+      "zh": "长颈鹿"
+    }
+  ]
+}

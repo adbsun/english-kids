@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u4",
+  "title": "Unit 4 Why don’t you talk to your parents?",
+  "subtitle": "提出建议 · 人际交往",
+  "words": [
+    {
+      "en": "allow",
+      "zh": "允许",
+      "ph": "/əˈlaʊ/",
+      "phonics": "a-l-l-ow",
+      "ex": "My parents allow me to watch TV.",
+      "exzh": "我父母允许我看电视。"
+    },
+    {
+      "en": "wrong",
+      "zh": "错误的",
+      "ph": "/rɔːŋ/",
+      "phonics": "w-r-o-ng",
+      "ex": "What's wrong with you?",
+      "exzh": "你怎么了？"
+    },
+    {
+      "en": "midnight",
+      "zh": "午夜",
+      "ph": "/ˈmɪdnaɪt/",
+      "phonics": "mid-night",
+      "ex": "He studied until midnight.",
+      "exzh": "他学习到午夜。"
+    },
+    {
+      "en": "guess",
+      "zh": "猜测",
+      "ph": "/ɡes/",
+      "phonics": "g-u-e-ss",
+      "ex": "I guess you are right.",
+      "exzh": "我猜你是对的。"
+    },
+    {
+      "en": "deal",
+      "zh": "处理",
+      "ph": "/diːl/",
+      "phonics": "d-ee-l",
+      "ex": "Let's make a deal.",
+      "exzh": "我们做个交易吧。"
+    },
+    {
+      "en": "relation",
+      "zh": "关系",
+      "ph": "/rɪˈleɪʃn/",
+      "phonics": "re-la-tion",
+      "ex": "We have a good relation.",
+      "exzh": "我们关系很好。"
+    },
+    {
+      "en": "communication",
+      "zh": "沟通",
+      "ph": "/kəˌmjuːnɪˈkeɪʃn/",
+      "phonics": "com-mu-ni-ca-tion",
+      "ex": "Good communication is important.",
+      "exzh": "良好的沟通很重要。"
+    },
+    {
+      "en": "argue",
+      "zh": "争吵",
+      "ph": "/ˈɑːrɡjuː/",
+      "phonics": "ar-gue",
+      "ex": "Don't argue with your brother.",
+      "exzh": "别和你弟弟吵架。"
+    },
+    {
+      "en": "cloud",
+      "zh": "云",
+      "ph": "/klaʊd/",
+      "phonics": "c-l-ou-d",
+      "ex": "There are dark clouds.",
+      "exzh": "有乌云。"
+    },
+    {
+      "en": "elder",
+      "zh": "年长的",
+      "ph": "/ˈeldər/",
+      "phonics": "el-der",
+      "ex": "My elder sister is a doctor.",
+      "exzh": "我姐姐是一名医生。"
+    },
+    {
+      "en": "opinion",
+      "zh": "意见",
+      "ph": "/əˈpɪnjən/",
+      "phonics": "o-pin-ion",
+      "ex": "In my opinion, you should talk.",
+      "exzh": "依我看，你应该谈谈。"
+    },
+    {
+      "en": "skill",
+      "zh": "技能",
+      "ph": "/skɪl/",
+      "phonics": "s-k-i-ll",
+      "ex": "He has good study skills.",
+      "exzh": "他有良好的学习技能。"
+    },
+    {
+      "en": "pressure",
+      "zh": "压力",
+      "ph": "/ˈpreʃər/",
+      "phonics": "pre-ssure",
+      "ex": "Students have much pressure.",
+      "exzh": "学生们压力很大。"
+    },
+    {
+      "en": "compete",
+      "zh": "竞争",
+      "ph": "/kəmˈpiːt/",
+      "phonics": "com-pe-te",
+      "ex": "They compete for the prize.",
+      "exzh": "他们为奖品竞争。"
+    },
+    {
+      "en": "nervous",
+      "zh": "紧张的",
+      "ph": "/ˈnɜːrvəs/",
+      "phonics": "ner-vous",
+      "ex": "I feel nervous before tests.",
+      "exzh": "考试前我感到紧张。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I'm really tired. I have too much homework.",
+      "zh": "我真的很累，作业太多了。"
+    },
+    {
+      "en": "Why don't you talk to your parents?",
+      "zh": "你为什么不和你父母谈谈？"
+    },
+    {
+      "en": "What's wrong with you?",
+      "zh": "你怎么了？"
+    },
+    {
+      "en": "I argued with my best friend.",
+      "zh": "我和我最好的朋友吵架了。"
+    },
+    {
+      "en": "You could write him a letter.",
+      "zh": "你可以给他写封信。"
+    },
+    {
+      "en": "That's a good idea. I'll do that.",
+      "zh": "好主意，我会的。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "提建议 Why don't you...?",
+      "desc": "用 Why don't you + 动词原形? 提建议。",
+      "ex": "Why don't you talk to your parents?"
+    },
+    {
+      "point": "提建议 You should / could",
+      "desc": "用 You should / could + 动词原形 提建议。",
+      "ex": "You could write him a letter."
+    },
+    {
+      "point": "What's wrong? 问麻烦",
+      "desc": "用 What's wrong (with...)? 询问出了什么问题。",
+      "ex": "What's wrong with you?"
+    },
+    {
+      "point": "until 与状语从句",
+      "desc": "until 引导时间状语从句，表示“直到……”。",
+      "ex": "He studied until midnight."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Why don't you talk to your parents?",
+      "question": "听到的是？",
+      "options": [
+        "你为什么不和你父母谈谈？",
+        "你怎么了？",
+        "你为什么不给他写信？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "允许",
+      "question": "“允许”的英文是？",
+      "options": [
+        "allow",
+        "guess",
+        "deal"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "沟通",
+      "question": "“沟通”的英文是？",
+      "options": [
+        "communication",
+        "relation",
+        "cloud"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I argued with my best friend.",
+      "question": "听到的是？",
+      "options": [
+        "我和我最好的朋友吵架了。",
+        "我和我姐姐关系很好。",
+        "我感到很紧张。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "年长的",
+      "question": "“年长的”的英文是？",
+      "options": [
+        "elder",
+        "wrong",
+        "midnight"
+      ],
+      "answer": 0
+    }
+  ]
+}

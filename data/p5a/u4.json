@@ -1,0 +1,209 @@
+{
+  "book": "p5a",
+  "unit": "u4",
+  "title": "Unit 4 What can you do?",
+  "subtitle": "才艺 · 能力 · 活动",
+  "words": [
+    {
+      "en": "sing",
+      "zh": "唱歌",
+      "ph": "/sɪŋ/",
+      "phonics": "s-i-ng",
+      "ex": "I can sing.",
+      "exzh": "我会唱歌。"
+    },
+    {
+      "en": "song",
+      "zh": "歌曲",
+      "ph": "/sɒŋ/",
+      "phonics": "s-o-ng",
+      "ex": "I sing a song.",
+      "exzh": "我唱一首歌。"
+    },
+    {
+      "en": "dance",
+      "zh": "跳舞",
+      "ph": "/dɑːns/",
+      "phonics": "d-a-n-ce",
+      "ex": "I can dance.",
+      "exzh": "我会跳舞。"
+    },
+    {
+      "en": "draw",
+      "zh": "画画",
+      "ph": "/drɔː/",
+      "phonics": "d-r-aw",
+      "ex": "I can draw.",
+      "exzh": "我会画画。"
+    },
+    {
+      "en": "cartoon",
+      "zh": "漫画",
+      "ph": "/kɑːˈtuːn/",
+      "phonics": "car-toon",
+      "ex": "I draw cartoons.",
+      "exzh": "我画漫画。"
+    },
+    {
+      "en": "cook",
+      "zh": "烹饪",
+      "ph": "/kʊk/",
+      "phonics": "c-oo-k",
+      "ex": "I can cook.",
+      "exzh": "我会做饭。"
+    },
+    {
+      "en": "swim",
+      "zh": "游泳",
+      "ph": "/swɪm/",
+      "phonics": "s-w-i-m",
+      "ex": "I can swim.",
+      "exzh": "我会游泳。"
+    },
+    {
+      "en": "speak",
+      "zh": "说",
+      "ph": "/spiːk/",
+      "phonics": "sp-ee-k",
+      "ex": "I can speak English.",
+      "exzh": "我会说英语。"
+    },
+    {
+      "en": "party",
+      "zh": "派对",
+      "ph": "/ˈpɑːti/",
+      "phonics": "par-ty",
+      "ex": "We have a party.",
+      "exzh": "我们开派对。"
+    },
+    {
+      "en": "next",
+      "zh": "下一个",
+      "ph": "/nekst/",
+      "phonics": "n-e-xt",
+      "ex": "Next week.",
+      "exzh": "下周。"
+    },
+    {
+      "en": "wonderful",
+      "zh": "精彩的",
+      "ph": "/ˈwʌndəfl/",
+      "phonics": "wu-n-der-ful",
+      "ex": "That is wonderful!",
+      "exzh": "太棒了！"
+    },
+    {
+      "en": "learn",
+      "zh": "学习",
+      "ph": "/lɜːn/",
+      "phonics": "l-ear-n",
+      "ex": "I want to learn.",
+      "exzh": "我想学习。"
+    },
+    {
+      "en": "any",
+      "zh": "任何",
+      "ph": "/ˈeni/",
+      "phonics": "a-ny",
+      "ex": "Do you have any water?",
+      "exzh": "你有水吗？"
+    },
+    {
+      "en": "problem",
+      "zh": "问题",
+      "ph": "/ˈprɒbləm/",
+      "phonics": "pro-ble-m",
+      "ex": "No problem.",
+      "exzh": "没问题。"
+    },
+    {
+      "en": "want",
+      "zh": "想要",
+      "ph": "/wɒnt/",
+      "phonics": "w-a-n-t",
+      "ex": "I want to go.",
+      "exzh": "我想去。"
+    },
+    {
+      "en": "send",
+      "zh": "发送",
+      "ph": "/send/",
+      "phonics": "s-e-nd",
+      "ex": "I send an email.",
+      "exzh": "我发一封邮件。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What can you do for the party?",
+      "zh": "你能为派对做些什么？"
+    },
+    {
+      "en": "I can sing and dance.",
+      "zh": "我会唱歌和跳舞。"
+    },
+    {
+      "en": "Can you draw cartoons?",
+      "zh": "你会画漫画吗？"
+    },
+    {
+      "en": "Yes, I can. I can draw a panda.",
+      "zh": "是的，我会。我能画一只熊猫。"
+    },
+    {
+      "en": "Can you swim?",
+      "zh": "你会游泳吗？"
+    },
+    {
+      "en": "No, I can't. But I can cook. Let's learn together!",
+      "zh": "不，我不会。但我会做饭。我们一起学吧！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "can 表示能力",
+      "desc": "can 表示“能、会”，后接动词原形。肯定句 I can sing；否定句 I can't swim；疑问句 Can you...? ",
+      "ex": "— Can you speak English? — Yes, I can."
+    },
+    {
+      "point": "What can you do? 询问能力",
+      "desc": "用于询问对方会做什么，回答用 I can + 动词原形。",
+      "ex": "— What can you do? — I can dance and draw."
+    },
+    {
+      "point": "情态动词后接动词原形",
+      "desc": "can 是情态动词，后面必须接动词原形，不能加 s 或 ing。",
+      "ex": "He can cook.（不能说 He can cooks.）"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的动作。",
+      "options": ["dance", "draw", "swim"],
+      "answer": 0,
+      "audio": "dance"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“唱歌”对应的单词。",
+      "options": ["song", "sing", "speak"],
+      "answer": 1,
+      "zh": "唱歌"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["cook", "cartoon", "party"],
+      "answer": 0,
+      "audio": "cook"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“问题”对应的单词。",
+      "options": ["problem", "wonderful", "send"],
+      "answer": 0,
+      "zh": "问题"
+    }
+  ]
+}

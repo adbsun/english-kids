@@ -1,0 +1,245 @@
+{
+  "book": "g8a",
+  "unit": "u1",
+  "title": "Unit 1 Where did you go on vacation?",
+  "subtitle": "假期 · 过去式 · 经历",
+  "words": [
+    {
+      "en": "anyone",
+      "zh": "任何人",
+      "ph": "/ˈeniwʌn/",
+      "phonics": "a-ny-one",
+      "ex": "Did you meet anyone?",
+      "exzh": "你遇见谁了吗？"
+    },
+    {
+      "en": "anywhere",
+      "zh": "任何地方",
+      "ph": "/ˈeniweə(r)/",
+      "phonics": "a-ny-where",
+      "ex": "Did you go anywhere?",
+      "exzh": "你去哪里了吗？"
+    },
+    {
+      "en": "wonderful",
+      "zh": "精彩的",
+      "ph": "/ˈwʌndəfl/",
+      "phonics": "wu-n-der-ful",
+      "ex": "The trip was wonderful.",
+      "exzh": "旅行很棒。"
+    },
+    {
+      "en": "few",
+      "zh": "很少",
+      "ph": "/fjuː/",
+      "phonics": "f-e-w",
+      "ex": "I have few friends here.",
+      "exzh": "我在这里朋友很少。"
+    },
+    {
+      "en": "most",
+      "zh": "大多数",
+      "ph": "/məʊst/",
+      "phonics": "m-o-s-t",
+      "ex": "Most people like it.",
+      "exzh": "大多数人喜欢它。"
+    },
+    {
+      "en": "everyone",
+      "zh": "每个人",
+      "ph": "/ˈevriwʌn/",
+      "phonics": "e-ve-ry-one",
+      "ex": "Everyone is happy.",
+      "exzh": "每个人都很开心。"
+    },
+    {
+      "en": "myself",
+      "zh": "我自己",
+      "ph": "/maɪˈself/",
+      "phonics": "my-self",
+      "ex": "I enjoyed myself.",
+      "exzh": "我玩得很开心。"
+    },
+    {
+      "en": "hen",
+      "zh": "母鸡",
+      "ph": "/hen/",
+      "phonics": "h-e-n",
+      "ex": "The hen is small.",
+      "exzh": "这只母鸡很小。"
+    },
+    {
+      "en": "pig",
+      "zh": "猪",
+      "ph": "/pɪɡ/",
+      "phonics": "p-i-g",
+      "ex": "I fed a pig.",
+      "exzh": "我喂了一头猪。"
+    },
+    {
+      "en": "seem",
+      "zh": "似乎",
+      "ph": "/siːm/",
+      "phonics": "s-ee-m",
+      "ex": "It seems good.",
+      "exzh": "看起来不错。"
+    },
+    {
+      "en": "bored",
+      "zh": "无聊的",
+      "ph": "/bɔːd/",
+      "phonics": "b-or-ed",
+      "ex": "I felt bored.",
+      "exzh": "我觉得无聊。"
+    },
+    {
+      "en": "diary",
+      "zh": "日记",
+      "ph": "/ˈdaɪəri/",
+      "phonics": "di-a-ry",
+      "ex": "I keep a diary.",
+      "exzh": "我写日记。"
+    },
+    {
+      "en": "decide",
+      "zh": "决定",
+      "ph": "/dɪˈsaɪd/",
+      "phonics": "de-cide",
+      "ex": "We decided to go.",
+      "exzh": "我们决定去。"
+    },
+    {
+      "en": "try",
+      "zh": "尝试",
+      "ph": "/traɪ/",
+      "phonics": "t-r-y",
+      "ex": "I try paragliding.",
+      "exzh": "我尝试了滑翔。"
+    },
+    {
+      "en": "bird",
+      "zh": "鸟",
+      "ph": "/bɜːd/",
+      "phonics": "b-i-r-d",
+      "ex": "I saw a bird.",
+      "exzh": "我看见一只鸟。"
+    },
+    {
+      "en": "umbrella",
+      "zh": "雨伞",
+      "ph": "/ʌmˈbrelə/",
+      "phonics": "u-m-bre-lla",
+      "ex": "Take an umbrella.",
+      "exzh": "带把伞。"
+    },
+    {
+      "en": "hill",
+      "zh": "小山",
+      "ph": "/hɪl/",
+      "phonics": "h-i-ll",
+      "ex": "We climbed the hill.",
+      "exzh": "我们爬了山。"
+    },
+    {
+      "en": "hungry",
+      "zh": "饥饿的",
+      "ph": "/ˈhʌŋɡri/",
+      "phonics": "hu-ng-ry",
+      "ex": "I was hungry.",
+      "exzh": "我饿了。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Where did you go on vacation, Helen?",
+      "zh": "海伦，你假期去哪儿了？"
+    },
+    {
+      "en": "I went to the mountains with my family.",
+      "zh": "我和家人去了山区。"
+    },
+    {
+      "en": "Did you go with anyone?",
+      "zh": "你和别人一起去的吗？"
+    },
+    {
+      "en": "Yes, I went with my sister.",
+      "zh": "是的，我和姐姐一起去的。"
+    },
+    {
+      "en": "Did you do anything special?",
+      "zh": "你做了什么特别的事吗？"
+    },
+    {
+      "en": "Yes, we went paragliding. It was wonderful!",
+      "zh": "是的，我们玩了滑翔。太棒了！"
+    },
+    {
+      "en": "Sounds great!",
+      "zh": "听起来很棒！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "一般过去时",
+      "desc": "用动词过去式描述过去的事，如 go→went。",
+      "ex": "I went to the mountains."
+    },
+    {
+      "point": "复合不定代词",
+      "desc": "anyone / everyone / something 等词尾为 -one/-thing/-body。",
+      "ex": "Did you meet anyone?"
+    },
+    {
+      "point": "询问假期",
+      "desc": "用 Where did you go on vacation? 问假期去向。",
+      "ex": "Where did you go on vacation?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I went to the mountains.",
+      "question": "听到的是？",
+      "options": [
+        "我去了山区。",
+        "我去了海边。",
+        "我去了城市。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "日记",
+      "question": "“日记”的英文是？",
+      "options": [
+        "diary",
+        "umbrella",
+        "bird"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "wonderful 的意思",
+      "question": "“wonderful”的意思是？",
+      "options": [
+        "很棒的",
+        "无聊的",
+        "饥饿的"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Did you go with anyone?",
+      "question": "听到的是？",
+      "options": [
+        "你和别人一起去的吗？",
+        "你去哪儿了？",
+        "旅行怎么样？"
+      ],
+      "answer": 0
+    }
+  ]
+}

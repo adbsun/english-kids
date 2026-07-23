@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "u7",
+  "title": "Unit 7 How much are these socks?",
+  "subtitle": "服装与购物 · 价格问询 · 大小描述",
+  "words": [
+    { "en": "sock", "zh": "短袜", "ph": "/sɒk/", "phonics": "s-o-ck", "ex": "These socks are white.", "exzh": "这些短袜是白色的。" },
+    { "en": "T-shirt", "zh": "T恤衫", "ph": "/ˈtiː ʃɜːt/", "phonics": "T sh-i-r-t", "ex": "I want a blue T-shirt.", "exzh": "我想要一件蓝色T恤。" },
+    { "en": "shorts", "zh": "短裤", "ph": "/ʃɔːts/", "phonics": "sh-or-ts", "ex": "His shorts are black.", "exzh": "他的短裤是黑色的。" },
+    { "en": "sweater", "zh": "毛衣", "ph": "/ˈswetə(r)/", "phonics": "sw-ea-ter", "ex": "This sweater is warm.", "exzh": "这件毛衣很暖和。" },
+    { "en": "trousers", "zh": "裤子", "ph": "/ˈtraʊzəz/", "phonics": "tr-ou-sers", "ex": "My trousers are long.", "exzh": "我的裤子很长。" },
+    { "en": "shoe", "zh": "鞋", "ph": "/ʃuː/", "phonics": "sh-oe", "ex": "Her shoes are red.", "exzh": "她的鞋是红色的。" },
+    { "en": "skirt", "zh": "裙子", "ph": "/skɜːt/", "phonics": "sk-i-r-t", "ex": "I like this skirt.", "exzh": "我喜欢这条裙子。" },
+    { "en": "dollar", "zh": "美元", "ph": "/ˈdɒlə(r)/", "phonics": "d-o-ll-ar", "ex": "It is ten dollars.", "exzh": "它是十美元。" },
+    { "en": "big", "zh": "大的", "ph": "/bɪɡ/", "phonics": "b-i-gg", "ex": "I want a big shirt.", "exzh": "我想要一件大号的衬衫。" },
+    { "en": "small", "zh": "小的", "ph": "/smɔːl/", "phonics": "s-m-a-ll", "ex": "The bag is too small.", "exzh": "这个包太小了。" },
+    { "en": "store", "zh": "商店", "ph": "/stɔː(r)/", "phonics": "s-t-or-e", "ex": "The clothes store is new.", "exzh": "这家服装店是新的。" },
+    { "en": "sell", "zh": "出售；售卖", "ph": "/sel/", "phonics": "s-e-ll", "ex": "We sell sweaters.", "exzh": "我们卖毛衣。" },
+    { "en": "buy", "zh": "购买；买", "ph": "/baɪ/", "phonics": "b-u-y", "ex": "I want to buy shoes.", "exzh": "我想买鞋。" },
+    { "en": "all", "zh": "所有的；全部", "ph": "/ɔːl/", "phonics": "a-ll", "ex": "All the hats are nice.", "exzh": "所有的帽子都好看。" },
+    { "en": "very", "zh": "很；非常", "ph": "/ˈveri/", "phonics": "v-e-ry", "ex": "The skirt is very cheap.", "exzh": "这条裙子很便宜。" }
+  ],
+  "dialogue": [
+    { "en": "Can I help you?", "zh": "我能帮你吗？" },
+    { "en": "Yes, please. I want a T-shirt.", "zh": "是的。我想要一件T恤衫。" },
+    { "en": "How much is this T-shirt?", "zh": "这件T恤衫多少钱？" },
+    { "en": "It's nine dollars.", "zh": "它是九美元。" },
+    { "en": "How much are these socks?", "zh": "这些短袜多少钱？" },
+    { "en": "Two dollars for one pair.", "zh": "两美元一双。" },
+    { "en": "I'll take them.", "zh": "我买了。" }
+  ],
+  "grammar": [
+    { "point": "价格问句", "desc": "单数用 How much is...?，复数用 How much are...? 询问价格。", "ex": "How much is the sweater? It's ten dollars." },
+    { "point": "服装复数", "desc": "shorts、trousers、shoes 等常用复数，be 动词用 are。", "ex": "These shoes are nice." },
+    { "point": "购物用语", "desc": "店员用 Can I help you? 招呼，顾客用 I'll take it / them 表示购买。", "ex": "It's cheap. I'll take it." },
+    { "point": "大小描述", "desc": "用 big / small 描述衣服尺码。", "ex": "The T-shirt is too small." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "How much is this T-shirt?", "question": "听到的是？", "options": ["这件T恤衫多少钱？", "这条裙子多少钱？", "这双鞋多少钱？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "It is nine dollars.", "question": "听到的是？", "options": ["它是九美元。", "它是十九美元。", "它是九十美元。"], "answer": 0 },
+    { "type": "choose_word", "zh": "毛衣", "question": "“毛衣”的英文是？", "options": ["sweater", "sweat", "sweet"], "answer": 0 },
+    { "type": "choose_word", "zh": "裤子", "question": "“裤子”的英文是？", "options": ["trousers", "tower", "trouble"], "answer": 0 },
+    { "type": "choose_word", "zh": "美元", "question": "“美元”的英文是？", "options": ["dollar", "door", "dinner"], "answer": 0 }
+  ]
+}

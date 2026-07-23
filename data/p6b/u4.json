@@ -1,0 +1,193 @@
+{
+  "book": "p6b",
+  "unit": "u4",
+  "title": "Unit 4 Then and now",
+  "subtitle": "对比 · 变化 · 过去",
+  "words": [
+    {
+      "en": "dining hall",
+      "zh": "餐厅",
+      "ph": "/ˈdaɪnɪŋ hɔːl/",
+      "phonics": "di-ning hall",
+      "ex": "We eat in the dining hall.",
+      "exzh": "我们在餐厅吃饭。"
+    },
+    {
+      "en": "grass",
+      "zh": "草",
+      "ph": "/ɡrɑːs/",
+      "phonics": "g-r-a-ss",
+      "ex": "The grass is green.",
+      "exzh": "草是绿色的。"
+    },
+    {
+      "en": "gym",
+      "zh": "体育馆",
+      "ph": "/dʒɪm/",
+      "phonics": "g-y-m",
+      "ex": "Our school has a gym.",
+      "exzh": "我们学校有一个体育馆。"
+    },
+    {
+      "en": "ago",
+      "zh": "以前",
+      "ph": "/əˈɡəʊ/",
+      "phonics": "a-go",
+      "ex": "A long time ago.",
+      "exzh": "很久以前。"
+    },
+    {
+      "en": "cycling",
+      "zh": "骑自行车",
+      "ph": "/ˈsaɪklɪŋ/",
+      "phonics": "cy-cling",
+      "ex": "I like cycling.",
+      "exzh": "我喜欢骑自行车。"
+    },
+    {
+      "en": "ice-skate",
+      "zh": "滑冰",
+      "ph": "/ˈaɪs skeɪt/",
+      "phonics": "i-ce s-kate",
+      "ex": "I can ice-skate.",
+      "exzh": "我会滑冰。"
+    },
+    {
+      "en": "badminton",
+      "zh": "羽毛球",
+      "ph": "/ˈbædmɪntən/",
+      "phonics": "bad-min-ton",
+      "ex": "Let's play badminton.",
+      "exzh": "我们打羽毛球吧。"
+    },
+    {
+      "en": "different",
+      "zh": "不同的",
+      "ph": "/ˈdɪfrənt/",
+      "phonics": "di-fferent",
+      "ex": "Things are different now.",
+      "exzh": "现在情况不同了。"
+    },
+    {
+      "en": "active",
+      "zh": "活跃的",
+      "ph": "/ˈæktɪv/",
+      "phonics": "ac-tive",
+      "ex": "I am active.",
+      "exzh": "我很活跃。"
+    },
+    {
+      "en": "star",
+      "zh": "明星",
+      "ph": "/stɑː(r)/",
+      "phonics": "st-a-r",
+      "ex": "A film star.",
+      "exzh": "电影明星。"
+    },
+    {
+      "en": "easy",
+      "zh": "容易的",
+      "ph": "/ˈiːzi/",
+      "phonics": "e-asy",
+      "ex": "Maths is easy.",
+      "exzh": "数学很容易。"
+    },
+    {
+      "en": "look up",
+      "zh": "查阅",
+      "ph": "/lʊk ʌp/",
+      "phonics": "l-oo-k u-p",
+      "ex": "Look it up.",
+      "exzh": "查一查。"
+    },
+    {
+      "en": "Internet",
+      "zh": "互联网",
+      "ph": "/ˈɪntənet/",
+      "phonics": "In-ter-net",
+      "ex": "On the Internet.",
+      "exzh": "在网上。"
+    },
+    {
+      "en": "nothing",
+      "zh": "没有什么",
+      "ph": "/ˈnʌθɪŋ/",
+      "phonics": "no-thing",
+      "ex": "There is nothing.",
+      "exzh": "什么也没有。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "There was no gym in my school ten years ago.",
+      "zh": "十年前我的学校还没有体育馆。"
+    },
+    {
+      "en": "Now we have a new gym.",
+      "zh": "现在我们有了一座新体育馆。"
+    },
+    {
+      "en": "I didn't like winter before.",
+      "zh": "我以前不喜欢冬天。"
+    },
+    {
+      "en": "But now I love to ice-skate.",
+      "zh": "但现在我喜欢滑冰。"
+    },
+    {
+      "en": "I was quiet before, now I am active.",
+      "zh": "我以前很安静，现在很活跃。"
+    },
+    {
+      "en": "Things are different now. I can look up words on the Internet. Before, there was nothing.",
+      "zh": "现在情况不同了。我可以在网上查单词。以前什么也没有。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "There was / There were（过去存在）",
+      "desc": "表示过去“某处有某物”，单数用 There was，复数用 There were。",
+      "ex": "There was no gym ago. There were no computers."
+    },
+    {
+      "point": "今昔对比 before...now",
+      "desc": "用 before（以前）和 now（现在）对比变化；be 动词的过去式用 was / were。",
+      "ex": "I was short before. Now I am tall."
+    },
+    {
+      "point": "变化类形容词与活动",
+      "desc": "different（不同的）、active（活跃的）、easy（容易的）用来描述变化；cycling、ice-skate、badminton 是相关活动。",
+      "ex": "Now cycling is easy with the Internet."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的场所。",
+      "options": ["gym", "grass", "dining hall"],
+      "answer": 0,
+      "audio": "gym"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“滑冰”对应的单词。",
+      "options": ["ice-skate", "cycling", "badminton"],
+      "answer": 0,
+      "zh": "滑冰"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["Internet", "grass", "star"],
+      "answer": 0,
+      "audio": "Internet"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“不同的”对应的单词。",
+      "options": ["different", "active", "easy"],
+      "answer": 0,
+      "zh": "不同的"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "book": "p4b",
+  "unit": "u6",
+  "title": "Unit 6 Shopping",
+  "subtitle": "购物 · 价格 · 评价",
+  "words": [
+    {
+      "en": "glove",
+      "zh": "手套",
+      "ph": "/ɡlʌv/",
+      "phonics": "g-lo-ve",
+      "ex": "I need a glove.",
+      "exzh": "我需要一只手套。"
+    },
+    {
+      "en": "scarf",
+      "zh": "围巾",
+      "ph": "/skɑːf/",
+      "phonics": "s-car-f",
+      "ex": "The scarf is red.",
+      "exzh": "这条围巾是红色的。"
+    },
+    {
+      "en": "umbrella",
+      "zh": "雨伞",
+      "ph": "/ʌmˈbrelə/",
+      "phonics": "u-m-bre-lla",
+      "ex": "I have an umbrella.",
+      "exzh": "我有一把雨伞。"
+    },
+    {
+      "en": "sunglasses",
+      "zh": "太阳镜",
+      "ph": "/ˈsʌnɡlɑːsɪz/",
+      "phonics": "su-n-gla-sses",
+      "ex": "Put on your sunglasses.",
+      "exzh": "戴上你的太阳镜。"
+    },
+    {
+      "en": "pretty",
+      "zh": "漂亮的",
+      "ph": "/ˈprɪti/",
+      "phonics": "pre-tty",
+      "ex": "The dress is pretty.",
+      "exzh": "这条连衣裙很漂亮。"
+    },
+    {
+      "en": "expensive",
+      "zh": "昂贵的",
+      "ph": "/ɪkˈspensɪv/",
+      "phonics": "ex-pen-si-ve",
+      "ex": "It is too expensive.",
+      "exzh": "它太贵了。"
+    },
+    {
+      "en": "cheap",
+      "zh": "便宜的",
+      "ph": "/tʃiːp/",
+      "phonics": "ch-ee-p",
+      "ex": "It is very cheap.",
+      "exzh": "它很便宜。"
+    },
+    {
+      "en": "nice",
+      "zh": "好看的",
+      "ph": "/naɪs/",
+      "phonics": "n-i-ce",
+      "ex": "They are nice.",
+      "exzh": "它们很好看。"
+    },
+    {
+      "en": "size",
+      "zh": "尺码",
+      "ph": "/saɪz/",
+      "phonics": "s-i-ze",
+      "ex": "What size?",
+      "exzh": "什么尺码？"
+    },
+    {
+      "en": "try on",
+      "zh": "试穿",
+      "ph": "/traɪ ɒn/",
+      "phonics": "tr-y o-n",
+      "ex": "Try it on.",
+      "exzh": "试穿一下。"
+    },
+    {
+      "en": "too",
+      "zh": "太",
+      "ph": "/tuː/",
+      "phonics": "t-oo",
+      "ex": "It is too big.",
+      "exzh": "它太大了。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Can I help you?", "zh": "我能帮你吗？" },
+    { "en": "I want a scarf.", "zh": "我想要一条围巾。" },
+    { "en": "What size?", "zh": "什么尺码？" },
+    { "en": "It is too big. Can I try on that one?", "zh": "它太大了。我能试穿那一条吗？" },
+    { "en": "It is nice and cheap!", "zh": "它好看又便宜！" },
+    { "en": "I will take it.", "zh": "我买下了。" }
+  ],
+  "grammar": [
+    {
+      "point": "购物用语 Can I help you?",
+      "desc": "店员用 Can I help you? 招呼顾客，顾客用 I want / I'd like + 物品 表达想买的东西。",
+      "ex": "— Can I help you? — I want a scarf."
+    },
+    {
+      "point": "价格与评价形容词",
+      "desc": "expensive 昂贵的, cheap 便宜的, pretty 漂亮的, nice 好看的, too 太，用来评价商品。",
+      "ex": "It is too expensive. 它太贵了。"
+    },
+    {
+      "point": "尺码与试穿 try on",
+      "desc": "用 What size? 询问尺码，用 try on 表达试穿。",
+      "ex": "Try it on. 试穿一下。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["glove", "scarf", "umbrella"],
+      "answer": 1,
+      "audio": "scarf"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：便宜的",
+      "options": ["cheap", "expensive", "pretty"],
+      "answer": 0,
+      "zh": "便宜的"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["sunglasses", "size", "try on"],
+      "answer": 0,
+      "audio": "sunglasses"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：试穿",
+      "options": ["too", "try on", "nice"],
+      "answer": 1,
+      "zh": "试穿"
+    }
+  ]
+}

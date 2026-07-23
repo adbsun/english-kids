@@ -1,0 +1,45 @@
+{
+  "book": "g7b",
+  "unit": "u5",
+  "title": "Unit 5 Why do you like pandas?",
+  "subtitle": "动物与原因 · 喜好表达 · 国家来源",
+  "words": [
+    { "en": "panda", "zh": "熊猫", "ph": "/ˈpændə(r)/", "phonics": "pa-n-da", "ex": "Pandas are from China.", "exzh": "熊猫来自中国。" },
+    { "en": "zoo", "zh": "动物园", "ph": "/zuː/", "phonics": "z-oo", "ex": "We go to the zoo on Sunday.", "exzh": "我们周日去动物园。" },
+    { "en": "tiger", "zh": "老虎", "ph": "/ˈtaɪɡə(r)/", "phonics": "ti-ger", "ex": "The tiger is strong.", "exzh": "老虎很强壮。" },
+    { "en": "elephant", "zh": "大象", "ph": "/ˈelɪfənt/", "phonics": "e-le-phant", "ex": "An elephant has a long nose.", "exzh": "大象有长鼻子。" },
+    { "en": "koala", "zh": "树袋熊；考拉", "ph": "/kəʊˈɑːlə/", "phonics": "ko-a-la", "ex": "Koalas are very cute.", "exzh": "考拉很可爱。" },
+    { "en": "lion", "zh": "狮子", "ph": "/ˈlaɪən/", "phonics": "li-on", "ex": "The lion is the king of animals.", "exzh": "狮子是动物之王。" },
+    { "en": "giraffe", "zh": "长颈鹿", "ph": "/dʒəˈrɑːf/", "phonics": "gi-ra-ffe", "ex": "A giraffe is very tall.", "exzh": "长颈鹿很高。" },
+    { "en": "cute", "zh": "可爱的；机灵的", "ph": "/kjuːt/", "phonics": "c-u-te", "ex": "The baby panda is cute.", "exzh": "熊猫宝宝很可爱。" },
+    { "en": "lazy", "zh": "懒散的；懒惰的", "ph": "/ˈleɪzi/", "phonics": "la-zy", "ex": "The cat is lazy.", "exzh": "这只猫很懒。" },
+    { "en": "smart", "zh": "聪明的", "ph": "/smɑːt/", "phonics": "s-m-ar-t", "ex": "Dogs are smart.", "exzh": "狗很聪明。" },
+    { "en": "animal", "zh": "动物", "ph": "/ˈænɪml/", "phonics": "a-ni-mal", "ex": "My favorite animal is the panda.", "exzh": "我最喜欢的动物是熊猫。" },
+    { "en": "kind", "zh": "种类；友善的", "ph": "/kaɪnd/", "phonics": "k-i-nd", "ex": "What kind of animal is it?", "exzh": "它是什么种类的动物？" },
+    { "en": "scary", "zh": "吓人的；恐怖的", "ph": "/ˈskeəri/", "phonics": "sc-a-ry", "ex": "Lions look scary.", "exzh": "狮子看起来很吓人。" },
+    { "en": "beautiful", "zh": "美丽的；美好的", "ph": "/ˈbjuːtɪfl/", "phonics": "beau-ti-ful", "ex": "The giraffe is beautiful.", "exzh": "长颈鹿很漂亮。" },
+    { "en": "Australia", "zh": "澳大利亚", "ph": "/ɒˈstreɪliə/", "phonics": "Aus-tra-lia", "ex": "Koalas are from Australia.", "exzh": "考拉来自澳大利亚。" }
+  ],
+  "dialogue": [
+    { "en": "Let's see the pandas first.", "zh": "我们先看熊猫吧。" },
+    { "en": "Why do you like pandas?", "zh": "你为什么喜欢熊猫？" },
+    { "en": "Because they're cute.", "zh": "因为它们很可爱。" },
+    { "en": "Why do you like tigers?", "zh": "你为什么喜欢老虎？" },
+    { "en": "Because they are strong.", "zh": "因为它们很强壮。" },
+    { "en": "Where are elephants from?", "zh": "大象来自哪里？" },
+    { "en": "They're from Africa.", "zh": "它们来自非洲。" }
+  ],
+  "grammar": [
+    { "point": "why 问原因", "desc": "用 Why do you like...? 询问喜欢的原因，用 Because... 回答。", "ex": "Why do you like koalas? Because they're cute." },
+    { "point": "be from 表来源", "desc": "用 be from + 地点 表示“来自……”。", "ex": "Pandas are from China." },
+    { "point": "like 后接名词", "desc": "like + 可数名词复数表示泛指一类事物。", "ex": "I like lions." },
+    { "point": "what kind of", "desc": "用 What kind of...? 询问种类。", "ex": "What kind of animal is your favorite?" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Why do you like pandas?", "question": "听到的是？", "options": ["你为什么喜欢熊猫？", "你为什么喜欢老虎？", "你为什么喜欢考拉？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "Because they are cute.", "question": "听到的是？", "options": ["因为它们很强壮。", "因为它们很可爱。", "因为它们很聪明。"], "answer": 1 },
+    { "type": "choose_word", "zh": "长颈鹿", "question": "“长颈鹿”的英文是？", "options": ["giraffe", "gift", "graph"], "answer": 0 },
+    { "type": "choose_word", "zh": "聪明的", "question": "“聪明的”的英文是？", "options": ["smart", "small", "smell"], "answer": 0 },
+    { "type": "choose_word", "zh": "可爱的；机灵的", "question": "“可爱的”的英文是？", "options": ["cute", "cat", "cut"], "answer": 0 }
+  ]
+}

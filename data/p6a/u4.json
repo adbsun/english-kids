@@ -1,0 +1,177 @@
+{
+  "book": "p6a",
+  "unit": "u4",
+  "title": "Unit 4 I have a pen pal",
+  "subtitle": "爱好 · 笔友 · 活动",
+  "words": [
+    {
+      "en": "studies",
+      "zh": "学习",
+      "ph": "/ˈstʌdiz/",
+      "phonics": "stu-dies",
+      "ex": "He studies Chinese.",
+      "exzh": "他学习语文。"
+    },
+    {
+      "en": "puzzle",
+      "zh": "拼图",
+      "ph": "/ˈpʌzl/",
+      "phonics": "pu-zzle",
+      "ex": "I like puzzles.",
+      "exzh": "我喜欢拼图。"
+    },
+    {
+      "en": "hiking",
+      "zh": "远足",
+      "ph": "/ˈhaɪkɪŋ/",
+      "phonics": "hi-king",
+      "ex": "I like hiking.",
+      "exzh": "我喜欢远足。"
+    },
+    {
+      "en": "hobby",
+      "zh": "爱好",
+      "ph": "/ˈhɒbi/",
+      "phonics": "ho-bby",
+      "ex": "What is your hobby?",
+      "exzh": "你的爱好是什么？"
+    },
+    {
+      "en": "idea",
+      "zh": "主意",
+      "ph": "/aɪˈdɪə/",
+      "phonics": "i-de-a",
+      "ex": "Good idea!",
+      "exzh": "好主意！"
+    },
+    {
+      "en": "amazing",
+      "zh": "令人惊奇的",
+      "ph": "/əˈmeɪzɪŋ/",
+      "phonics": "a-ma-zing",
+      "ex": "That is amazing!",
+      "exzh": "太神奇了！"
+    },
+    {
+      "en": "shall",
+      "zh": "将要",
+      "ph": "/ʃæl/",
+      "phonics": "sh-a-ll",
+      "ex": "Shall we go?",
+      "exzh": "我们走吗？"
+    },
+    {
+      "en": "goal",
+      "zh": "目标",
+      "ph": "/ɡəʊl/",
+      "phonics": "g-oa-l",
+      "ex": "My goal is big.",
+      "exzh": "我的目标很大。"
+    },
+    {
+      "en": "join",
+      "zh": "加入",
+      "ph": "/dʒɔɪn/",
+      "phonics": "j-oi-n",
+      "ex": "Join us!",
+      "exzh": "加入我们吧！"
+    },
+    {
+      "en": "club",
+      "zh": "俱乐部",
+      "ph": "/klʌb/",
+      "phonics": "c-l-u-b",
+      "ex": "I join the art club.",
+      "exzh": "我加入美术俱乐部。"
+    },
+    {
+      "en": "share",
+      "zh": "分享",
+      "ph": "/ʃeə(r)/",
+      "phonics": "sh-are",
+      "ex": "Let's share.",
+      "exzh": "我们分享吧。"
+    },
+    {
+      "en": "jasmine",
+      "zh": "茉莉",
+      "ph": "/ˈdʒæzmɪn/",
+      "phonics": "ja-s-mine",
+      "ex": "Jasmine flowers.",
+      "exzh": "茉莉花。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What is your hobby?",
+      "zh": "你的爱好是什么？"
+    },
+    {
+      "en": "I like hiking and puzzles.",
+      "zh": "我喜欢远足和拼图。"
+    },
+    {
+      "en": "Does he like singing?",
+      "zh": "他喜欢唱歌吗？"
+    },
+    {
+      "en": "No, he studies Chinese.",
+      "zh": "不，他学习语文。"
+    },
+    {
+      "en": "Shall we join the art club?",
+      "zh": "我们要加入美术俱乐部吗？"
+    },
+    {
+      "en": "Good idea! Let's share. My pen pal grows jasmine. That is amazing!",
+      "zh": "好主意！我们分享吧。我的笔友种茉莉花。太神奇了！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "第三人称单数 studies",
+      "desc": "主语是 he / she / it 时，动词变第三人称单数；以辅音字母 + y 结尾的 study 变 studies（变 y 为 i 加 es）。",
+      "ex": "He studies Chinese every day."
+    },
+    {
+      "point": "What is your hobby? 询问爱好",
+      "desc": "hobby 是“爱好”，询问对方爱好用 What is your hobby? 回答用 I like + 动名词。",
+      "ex": "— What is your hobby? — I like hiking."
+    },
+    {
+      "point": "like + 动名词",
+      "desc": "表示长期爱好用 like + v-ing（动名词），如 hiking、singing、dancing。",
+      "ex": "She likes drawing cartoons."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["hobby", "hiking", "puzzle"],
+      "answer": 0,
+      "audio": "hobby"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“远足”对应的单词。",
+      "options": ["hiking", "club", "goal"],
+      "answer": 0,
+      "zh": "远足"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["studies", "share", "join"],
+      "answer": 0,
+      "audio": "studies"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“加入”对应的单词。",
+      "options": ["join", "idea", "amazing"],
+      "answer": 0,
+      "zh": "加入"
+    }
+  ]
+}

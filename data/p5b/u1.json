@@ -1,0 +1,229 @@
+{
+  "book": "p5b",
+  "unit": "u1",
+  "title": "Unit 1 This is my day",
+  "subtitle": "日常 · 作息 · 时间",
+  "words": [
+    {
+      "en": "eat breakfast",
+      "zh": "吃早饭",
+      "ph": "/iːt ˈbrekfəst/",
+      "phonics": "ea-t brea-k-fast",
+      "ex": "I eat breakfast at 7.",
+      "exzh": "我七点吃早饭。"
+    },
+    {
+      "en": "have…class",
+      "zh": "上课",
+      "ph": "/hæv klɑːs/",
+      "phonics": "ha-ve class",
+      "ex": "I have an English class.",
+      "exzh": "我上英语课。"
+    },
+    {
+      "en": "play sports",
+      "zh": "做运动",
+      "ph": "/pleɪ spɔːts/",
+      "phonics": "p-lay sports",
+      "ex": "I play sports after school.",
+      "exzh": "放学后我做运动。"
+    },
+    {
+      "en": "exercise",
+      "zh": "锻炼",
+      "ph": "/ˈeksəsaɪz/",
+      "phonics": "e-x-er-cise",
+      "ex": "I exercise every day.",
+      "exzh": "我每天锻炼。"
+    },
+    {
+      "en": "do morning exercises",
+      "zh": "做早操",
+      "ph": "/duː ˈmɔːnɪŋ ˈeksəsaɪzɪz/",
+      "phonics": "do mor-ning e-x-er-ci-ses",
+      "ex": "I do morning exercises.",
+      "exzh": "我做早操。"
+    },
+    {
+      "en": "eat dinner",
+      "zh": "吃晚饭",
+      "ph": "/iːt ˈdɪnə(r)/",
+      "phonics": "ea-t di-n-ner",
+      "ex": "I eat dinner at 6.",
+      "exzh": "我六点吃晚饭。"
+    },
+    {
+      "en": "clean my room",
+      "zh": "打扫房间",
+      "ph": "/kliːn maɪ ruːm/",
+      "phonics": "c-lee-n my room",
+      "ex": "I clean my room.",
+      "exzh": "我打扫我的房间。"
+    },
+    {
+      "en": "go for a walk",
+      "zh": "散步",
+      "ph": "/ɡəʊ fər ə wɔːk/",
+      "phonics": "go for a walk",
+      "ex": "I go for a walk.",
+      "exzh": "我去散步。"
+    },
+    {
+      "en": "go shopping",
+      "zh": "去购物",
+      "ph": "/ɡəʊ ˈʃɒpɪŋ/",
+      "phonics": "go sho-pping",
+      "ex": "I go shopping on Sunday.",
+      "exzh": "我周日去购物。"
+    },
+    {
+      "en": "take",
+      "zh": "上（课）",
+      "ph": "/teɪk/",
+      "phonics": "t-a-ke",
+      "ex": "I take a dancing class.",
+      "exzh": "我上舞蹈课。"
+    },
+    {
+      "en": "dancing",
+      "zh": "跳舞",
+      "ph": "/ˈdɑːnsɪŋ/",
+      "phonics": "da-n-cing",
+      "ex": "I like dancing.",
+      "exzh": "我喜欢跳舞。"
+    },
+    {
+      "en": "when",
+      "zh": "什么时候",
+      "ph": "/wen/",
+      "phonics": "wh-e-n",
+      "ex": "When do you get up?",
+      "exzh": "你几点起床？"
+    },
+    {
+      "en": "after",
+      "zh": "在……之后",
+      "ph": "/ˈɑːftə(r)/",
+      "phonics": "a-f-ter",
+      "ex": "After school.",
+      "exzh": "放学后。"
+    },
+    {
+      "en": "start",
+      "zh": "开始",
+      "ph": "/stɑːt/",
+      "phonics": "s-t-ar-t",
+      "ex": "Class starts at 8.",
+      "exzh": "八点开始上课。"
+    },
+    {
+      "en": "usually",
+      "zh": "通常",
+      "ph": "/ˈjuːʒuəli/",
+      "phonics": "u-sual-ly",
+      "ex": "I usually read books.",
+      "exzh": "我通常读书。"
+    },
+    {
+      "en": "late",
+      "zh": "迟的",
+      "ph": "/leɪt/",
+      "phonics": "l-a-te",
+      "ex": "Don't be late!",
+      "exzh": "别迟到！"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "When do you finish class in the morning?",
+      "zh": "你们上午的课几点结束？"
+    },
+    {
+      "en": "We finish class at 1 o’clock.",
+      "zh": "我们一点钟结束上午的课。"
+    },
+    {
+      "en": "Wow! When do you go back to school after lunch?",
+      "zh": "哇！午饭后你们几点回学校？"
+    },
+    {
+      "en": "At 2:30.",
+      "zh": "两点半。"
+    },
+    {
+      "en": "When do you usually eat dinner in Spain?",
+      "zh": "在西班牙你们通常几点吃晚饭？"
+    },
+    {
+      "en": "Usually at 9:30 or 10 o’clock.",
+      "zh": "通常九点半或十点。"
+    },
+    {
+      "en": "That is too late!",
+      "zh": "太晚了！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "询问时间",
+      "desc": "用 When do you + 动词? 询问日常活动时间。",
+      "ex": "When do you eat breakfast?"
+    },
+    {
+      "point": "频率副词",
+      "desc": "usually / often / sometimes 表示做事的频率。",
+      "ex": "I usually read books."
+    },
+    {
+      "point": "日常活动",
+      "desc": "用 eat breakfast / go to school 等短语说日常安排。",
+      "ex": "I go to school at 7."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I eat breakfast at seven.",
+      "question": "听到的是？",
+      "options": [
+        "我七点吃早饭。",
+        "我六点吃晚饭。",
+        "我两点上课。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "锻炼",
+      "question": "“锻炼”的英文是？",
+      "options": [
+        "exercise",
+        "dancing",
+        "walk"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "通常",
+      "question": "“通常”的英文是？",
+      "options": [
+        "usually",
+        "after",
+        "late"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Don't be late!",
+      "question": "听到的是？",
+      "options": [
+        "别迟到！",
+        "去散步吧。",
+        "我们购物吧。"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "book": "p5a",
+  "unit": "u5",
+  "title": "Unit 5 There is a big bed",
+  "subtitle": "家具 · 方位 · 房间",
+  "words": [
+    {
+      "en": "clock",
+      "zh": "钟",
+      "ph": "/klɒk/",
+      "phonics": "c-l-o-ck",
+      "ex": "The clock is on the wall.",
+      "exzh": "钟在墙上。"
+    },
+    {
+      "en": "plant",
+      "zh": "植物",
+      "ph": "/plɑːnt/",
+      "phonics": "p-l-a-n-t",
+      "ex": "I have a plant.",
+      "exzh": "我有一盆植物。"
+    },
+    {
+      "en": "bottle",
+      "zh": "瓶子",
+      "ph": "/ˈbɒtl/",
+      "phonics": "bo-ttle",
+      "ex": "A bottle of water.",
+      "exzh": "一瓶水。"
+    },
+    {
+      "en": "bike",
+      "zh": "自行车",
+      "ph": "/baɪk/",
+      "phonics": "b-i-ke",
+      "ex": "I have a bike.",
+      "exzh": "我有一辆自行车。"
+    },
+    {
+      "en": "photo",
+      "zh": "照片",
+      "ph": "/ˈfəʊtəʊ/",
+      "phonics": "pho-to",
+      "ex": "This is my photo.",
+      "exzh": "这是我的照片。"
+    },
+    {
+      "en": "front",
+      "zh": "前面",
+      "ph": "/frʌnt/",
+      "phonics": "f-r-o-n-t",
+      "ex": "In front of the desk.",
+      "exzh": "在书桌前面。"
+    },
+    {
+      "en": "between",
+      "zh": "在……之间",
+      "ph": "/bɪˈtwiːn/",
+      "phonics": "be-t-ween",
+      "ex": "Between two books.",
+      "exzh": "在两本书之间。"
+    },
+    {
+      "en": "above",
+      "zh": "在……上方",
+      "ph": "/əˈbʌv/",
+      "phonics": "a-bo-ve",
+      "ex": "Above the bed.",
+      "exzh": "在床上方。"
+    },
+    {
+      "en": "beside",
+      "zh": "在……旁边",
+      "ph": "/bɪˈsaɪd/",
+      "phonics": "be-side",
+      "ex": "Beside the window.",
+      "exzh": "在窗户旁边。"
+    },
+    {
+      "en": "behind",
+      "zh": "在……后面",
+      "ph": "/bɪˈhaɪnd/",
+      "phonics": "be-hi-nd",
+      "ex": "Behind the door.",
+      "exzh": "在门后面。"
+    },
+    {
+      "en": "there",
+      "zh": "那里",
+      "ph": "/ðeə(r)/",
+      "phonics": "th-ere",
+      "ex": "There is a cat.",
+      "exzh": "有一只猫。"
+    },
+    {
+      "en": "grandparent",
+      "zh": "祖父母",
+      "ph": "/ˈɡrænpeərənt/",
+      "phonics": "gran-d-pa-rent",
+      "ex": "My grandparent is kind.",
+      "exzh": "我的祖父母很和蔼。"
+    },
+    {
+      "en": "house",
+      "zh": "房子",
+      "ph": "/haʊs/",
+      "phonics": "h-ou-se",
+      "ex": "This is my house.",
+      "exzh": "这是我的房子。"
+    },
+    {
+      "en": "flower",
+      "zh": "花",
+      "ph": "/ˈflaʊə(r)/",
+      "phonics": "flo-wer",
+      "ex": "I like flowers.",
+      "exzh": "我喜欢花。"
+    },
+    {
+      "en": "move",
+      "zh": "移动",
+      "ph": "/muːv/",
+      "phonics": "m-o-ve",
+      "ex": "I can move it.",
+      "exzh": "我能移动它。"
+    },
+    {
+      "en": "dirty",
+      "zh": "脏的",
+      "ph": "/ˈdɜːti/",
+      "phonics": "di-r-ty",
+      "ex": "The room is dirty.",
+      "exzh": "房间很脏。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "This is my room.",
+      "zh": "这是我的房间。"
+    },
+    {
+      "en": "There is a big bed and a clock.",
+      "zh": "有一张大床和一个钟。"
+    },
+    {
+      "en": "Where is the plant?",
+      "zh": "植物在哪里？"
+    },
+    {
+      "en": "It is beside the window.",
+      "zh": "它在窗户旁边。"
+    },
+    {
+      "en": "Is there a photo above the bed?",
+      "zh": "床的上方有一张照片吗？"
+    },
+    {
+      "en": "Yes, there is. The room is dirty. Let's move the bike.",
+      "zh": "是的，有。房间很脏。我们把自行车挪一下吧。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "There is / There are",
+      "desc": "there be 句型表示“某处有某物”。单数或不可数名词用 There is，复数用 There are。",
+      "ex": "There is a clock on the desk. There are two photos on the wall."
+    },
+    {
+      "point": "方位介词",
+      "desc": "in front of（在……前面）、between（在……之间）、above（在……上方）、beside（在……旁边）、behind（在……后面）用来描述物品的位置。",
+      "ex": "The plant is between the bottle and the book."
+    },
+    {
+      "point": "Is there...? 一般疑问句",
+      "desc": "there be 的疑问句把 is / are 提到 there 前面。肯定回答 Yes, there is / are；否定回答 No, there isn't / aren't。",
+      "ex": "— Is there a bike in the room? — No, there isn't."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的方位词。",
+      "options": ["between", "behind", "beside"],
+      "answer": 0,
+      "audio": "between"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“植物”对应的单词。",
+      "options": ["plant", "bottle", "flower"],
+      "answer": 0,
+      "zh": "植物"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听句子，选出正确的描述。",
+      "options": [
+        "There is a big bed in my room.",
+        "There are two beds in my room.",
+        "There is a small bed in my room."
+      ],
+      "answer": 0,
+      "audio": "There is a big bed in my room."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“在……上方”对应的单词。",
+      "options": ["above", "front", "house"],
+      "answer": 0,
+      "zh": "在……上方"
+    }
+  ]
+}

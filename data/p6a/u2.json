@@ -1,0 +1,209 @@
+{
+  "book": "p6a",
+  "unit": "u2",
+  "title": "Unit 2 Ways to go to school",
+  "subtitle": "交通 · 安全 · 规则",
+  "words": [
+    {
+      "en": "on foot",
+      "zh": "步行",
+      "ph": "/ɒn fʊt/",
+      "phonics": "o-n foot",
+      "ex": "I go to school on foot.",
+      "exzh": "我步行去上学。"
+    },
+    {
+      "en": "by bus",
+      "zh": "乘公交",
+      "ph": "/baɪ bʌs/",
+      "phonics": "by bus",
+      "ex": "I go by bus.",
+      "exzh": "我坐公交去。"
+    },
+    {
+      "en": "by plane",
+      "zh": "乘飞机",
+      "ph": "/baɪ pleɪn/",
+      "phonics": "by plane",
+      "ex": "We go by plane.",
+      "exzh": "我们坐飞机去。"
+    },
+    {
+      "en": "by taxi",
+      "zh": "乘出租车",
+      "ph": "/baɪ ˈtæksi/",
+      "phonics": "by ta-xi",
+      "ex": "Go by taxi.",
+      "exzh": "坐出租车去。"
+    },
+    {
+      "en": "by ship",
+      "zh": "乘船",
+      "ph": "/baɪ ʃɪp/",
+      "phonics": "by ship",
+      "ex": "We go by ship.",
+      "exzh": "我们坐船去。"
+    },
+    {
+      "en": "by subway",
+      "zh": "乘地铁",
+      "ph": "/baɪ ˈsʌbweɪ/",
+      "phonics": "by su-b-way",
+      "ex": "I go by subway.",
+      "exzh": "我坐地铁去。"
+    },
+    {
+      "en": "by train",
+      "zh": "乘火车",
+      "ph": "/baɪ treɪn/",
+      "phonics": "by train",
+      "ex": "Go by train.",
+      "exzh": "坐火车去。"
+    },
+    {
+      "en": "slow",
+      "zh": "慢的",
+      "ph": "/sləʊ/",
+      "phonics": "s-l-ow",
+      "ex": "Please slow down.",
+      "exzh": "请慢一点。"
+    },
+    {
+      "en": "down",
+      "zh": "向下",
+      "ph": "/daʊn/",
+      "phonics": "d-ow-n",
+      "ex": "Slow down.",
+      "exzh": "慢下来。"
+    },
+    {
+      "en": "stop",
+      "zh": "停",
+      "ph": "/stɒp/",
+      "phonics": "s-t-o-p",
+      "ex": "Stop and wait.",
+      "exzh": "停下等一等。"
+    },
+    {
+      "en": "early",
+      "zh": "早的",
+      "ph": "/ˈɜːli/",
+      "phonics": "ear-ly",
+      "ex": "I get up early.",
+      "exzh": "我早起。"
+    },
+    {
+      "en": "helmet",
+      "zh": "头盔",
+      "ph": "/ˈhelmɪt/",
+      "phonics": "he-l-met",
+      "ex": "Wear a helmet.",
+      "exzh": "戴头盔。"
+    },
+    {
+      "en": "must",
+      "zh": "必须",
+      "ph": "/mʌst/",
+      "phonics": "m-u-s-t",
+      "ex": "You must stop.",
+      "exzh": "你必须停下。"
+    },
+    {
+      "en": "wear",
+      "zh": "穿",
+      "ph": "/weə(r)/",
+      "phonics": "w-ear",
+      "ex": "Wear a seat belt.",
+      "exzh": "系安全带。"
+    },
+    {
+      "en": "traffic",
+      "zh": "交通",
+      "ph": "/ˈtræfɪk/",
+      "phonics": "tra-ff-ic",
+      "ex": "Traffic lights are red.",
+      "exzh": "交通灯是红的。"
+    },
+    {
+      "en": "fast",
+      "zh": "快的",
+      "ph": "/fɑːst/",
+      "phonics": "f-a-s-t",
+      "ex": "Don't run fast.",
+      "exzh": "别跑太快。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "How do you come to school?",
+      "zh": "你怎么来上学？"
+    },
+    {
+      "en": "I come on foot. It's near.",
+      "zh": "我步行来。很近。"
+    },
+    {
+      "en": "I go by subway.",
+      "zh": "我坐地铁。"
+    },
+    {
+      "en": "I go by bus. You must stop at the red light.",
+      "zh": "我坐公交。你必须在红灯处停下。"
+    },
+    {
+      "en": "OK, I will wear a helmet.",
+      "zh": "好的，我会戴头盔。"
+    },
+    {
+      "en": "Don't go fast! Slow down, please.",
+      "zh": "别开太快！请慢一点。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "by + 交通工具",
+      "desc": "表示“乘坐某种交通工具”用 by + 交通工具名词（无冠词），如 by bus、by subway、by train；步行用 on foot。",
+      "ex": "I go to school by bus. He goes on foot."
+    },
+    {
+      "point": "must 表示必须",
+      "desc": "must 是情态动词，后接动词原形，表示“必须”，常用于交通规则。",
+      "ex": "You must stop at a red light. You must wear a helmet."
+    },
+    {
+      "point": "How do you come...? 询问交通方式",
+      "desc": "用 How 提问出行方式，用 by + 工具 或 on foot 来回答。",
+      "ex": "— How do you go to the park? — By bike / On foot."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的交通方式。",
+      "options": ["by subway", "by bus", "by train"],
+      "answer": 0,
+      "audio": "by subway"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“步行”对应的短语。",
+      "options": ["on foot", "by taxi", "by ship"],
+      "answer": 0,
+      "zh": "步行"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["helmet", "traffic", "early"],
+      "answer": 0,
+      "audio": "helmet"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“必须”对应的单词。",
+      "options": ["must", "wear", "stop"],
+      "answer": 0,
+      "zh": "必须"
+    }
+  ]
+}

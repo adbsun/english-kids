@@ -1,0 +1,229 @@
+{
+  "book": "g7a",
+  "unit": "su2",
+  "title": "Starter Unit 2 What’s this in English?",
+  "subtitle": "字母 Ii-Rr · 物品问询 · 指示代词",
+  "words": [
+    {
+      "en": "map",
+      "zh": "地图",
+      "ph": "/mæp/",
+      "phonics": "m-a-p",
+      "ex": "This is a map of China.",
+      "exzh": "这是一幅中国地图。"
+    },
+    {
+      "en": "key",
+      "zh": "钥匙",
+      "ph": "/kiː/",
+      "phonics": "k-ey",
+      "ex": "Where is my key?",
+      "exzh": "我的钥匙在哪里？"
+    },
+    {
+      "en": "jacket",
+      "zh": "夹克衫",
+      "ph": "/ˈdʒækɪt/",
+      "phonics": "j-a-ck-et",
+      "ex": "This is my jacket.",
+      "exzh": "这是我的夹克衫。"
+    },
+    {
+      "en": "ruler",
+      "zh": "尺子",
+      "ph": "/ˈruːlə(r)/",
+      "phonics": "r-u-ler",
+      "ex": "I have a new ruler.",
+      "exzh": "我有一把新尺子。"
+    },
+    {
+      "en": "pen",
+      "zh": "钢笔",
+      "ph": "/pen/",
+      "phonics": "p-e-n",
+      "ex": "The pen is black.",
+      "exzh": "这支钢笔是黑色的。"
+    },
+    {
+      "en": "orange",
+      "zh": "橙子；橙色",
+      "ph": "/ˈɒrɪndʒ/",
+      "phonics": "o-ran-ge",
+      "ex": "An orange is orange.",
+      "exzh": "橙子是橙色的。"
+    },
+    {
+      "en": "quilt",
+      "zh": "被子",
+      "ph": "/kwɪlt/",
+      "phonics": "qu-i-l-t",
+      "ex": "This is a red quilt.",
+      "exzh": "这是一床红被子。"
+    },
+    {
+      "en": "it",
+      "zh": "它",
+      "ph": "/ɪt/",
+      "phonics": "i-t",
+      "ex": "It is a book.",
+      "exzh": "它是一本书。"
+    },
+    {
+      "en": "this",
+      "zh": "这；这个",
+      "ph": "/ðɪs/",
+      "phonics": "th-i-s",
+      "ex": "What is this?",
+      "exzh": "这是什么？"
+    },
+    {
+      "en": "that",
+      "zh": "那；那个",
+      "ph": "/ðæt/",
+      "phonics": "th-a-t",
+      "ex": "What is that?",
+      "exzh": "那是什么？"
+    },
+    {
+      "en": "English",
+      "zh": "英语；英文",
+      "ph": "/ˈɪŋɡlɪʃ/",
+      "phonics": "E-ng-lish",
+      "ex": "What's this in English?",
+      "exzh": "这个用英语怎么说？"
+    },
+    {
+      "en": "in",
+      "zh": "用（语言）；在……里",
+      "ph": "/ɪn/",
+      "phonics": "i-n",
+      "ex": "Say it in English.",
+      "exzh": "用英语说它。"
+    },
+    {
+      "en": "spell",
+      "zh": "拼写",
+      "ph": "/spel/",
+      "phonics": "s-p-e-ll",
+      "ex": "Can you spell it?",
+      "exzh": "你能拼写它吗？"
+    },
+    {
+      "en": "please",
+      "zh": "请",
+      "ph": "/pliːz/",
+      "phonics": "p-l-ea-se",
+      "ex": "Spell it, please.",
+      "exzh": "请拼写它。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What's this in English?",
+      "zh": "这个用英语怎么说？"
+    },
+    {
+      "en": "It's a map.",
+      "zh": "它是一幅地图。"
+    },
+    {
+      "en": "Spell it, please.",
+      "zh": "请拼写它。"
+    },
+    {
+      "en": "M-A-P.",
+      "zh": "M-A-P。"
+    },
+    {
+      "en": "What's that in English?",
+      "zh": "那个用英语怎么说？"
+    },
+    {
+      "en": "It's an orange.",
+      "zh": "它是一个橙子。"
+    },
+    {
+      "en": "Can you spell it?",
+      "zh": "你能拼写它吗？"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "指示代词 this/that",
+      "desc": "用 What's this / that? 询问近处或远处物品。",
+      "ex": "What's this? It's a pen."
+    },
+    {
+      "point": "物品问询 in English",
+      "desc": "用 What's this in English? 问某物英文名称。",
+      "ex": "What's this in English? It's a key."
+    },
+    {
+      "point": "a 与 an",
+      "desc": "元音音素开头的词前用 an，如 an orange。",
+      "ex": "This is an orange."
+    },
+    {
+      "point": "字母 Ii-Rr",
+      "desc": "本单元学习字母 Ii 到 Rr 的大小写与书写。",
+      "ex": "I, J, K, L, M, N, O, P, Q, R"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "It is a map.",
+      "question": "听到的是？",
+      "options": [
+        "它是一幅地图。",
+        "它是一把尺子。",
+        "它是一本书。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Spell it, please.",
+      "question": "听到的是？",
+      "options": [
+        "请坐。",
+        "请拼写它。",
+        "请问它。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "钥匙",
+      "question": "“钥匙”的英文是？",
+      "options": [
+        "key",
+        "kite",
+        "cake"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "夹克衫",
+      "question": "“夹克衫”的英文是？",
+      "options": [
+        "jacket",
+        "packet",
+        "basket"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "请",
+      "question": "“请”的英文是？",
+      "options": [
+        "please",
+        "plant",
+        "place"
+      ],
+      "answer": 0
+    }
+  ]
+}

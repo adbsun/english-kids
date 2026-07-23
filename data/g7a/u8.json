@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "u8",
+  "title": "Unit 8 When is your birthday?",
+  "subtitle": "月份与日期 · 生日问询 · 序数词",
+  "words": [
+    { "en": "when", "zh": "什么时候", "ph": "/wen/", "phonics": "wh-e-n", "ex": "When is your birthday?", "exzh": "你的生日是什么时候？" },
+    { "en": "month", "zh": "月；月份", "ph": "/mʌnθ/", "phonics": "m-o-n-th", "ex": "There are twelve months.", "exzh": "一年有十二个月。" },
+    { "en": "January", "zh": "一月", "ph": "/ˈdʒænjuəri/", "phonics": "Ja-nu-a-ry", "ex": "January is the first month.", "exzh": "一月是第一个月。" },
+    { "en": "February", "zh": "二月", "ph": "/ˈfebruəri/", "phonics": "Fe-bru-a-ry", "ex": "My party is in February.", "exzh": "我的聚会在二月。" },
+    { "en": "birthday", "zh": "生日", "ph": "/ˈbɜːθdeɪ/", "phonics": "b-i-r-th-day", "ex": "Happy birthday to you!", "exzh": "祝你生日快乐！" },
+    { "en": "party", "zh": "聚会；派对", "ph": "/ˈpɑːti/", "phonics": "p-ar-ty", "ex": "We have a birthday party.", "exzh": "我们举办生日聚会。" },
+    { "en": "see", "zh": "看见；明白", "ph": "/siː/", "phonics": "s-ee", "ex": "See you at the party!", "exzh": "聚会上见！" },
+    { "en": "happy", "zh": "愉快的；高兴的", "ph": "/ˈhæpi/", "phonics": "h-a-pp-y", "ex": "I am happy today.", "exzh": "我今天很高兴。" },
+    { "en": "old", "zh": "老的；岁的", "ph": "/əʊld/", "phonics": "o-l-d", "ex": "How old are you?", "exzh": "你多大了？" },
+    { "en": "how", "zh": "怎样；如何", "ph": "/haʊ/", "phonics": "h-ow", "ex": "How old is your brother?", "exzh": "你弟弟多大了？" },
+    { "en": "March", "zh": "三月", "ph": "/mɑːtʃ/", "phonics": "M-a-r-ch", "ex": "March 12 is a big day.", "exzh": "三月十二日是个大日子。" },
+    { "en": "April", "zh": "四月", "ph": "/ˈeɪprəl/", "phonics": "A-p-ril", "ex": "April is warm.", "exzh": "四月很暖和。" },
+    { "en": "August", "zh": "八月", "ph": "/ˈɔːɡəst/", "phonics": "Au-gu-st", "ex": "We go to school in August.", "exzh": "我们八月开学。" },
+    { "en": "September", "zh": "九月", "ph": "/sepˈtembə(r)/", "phonics": "Sep-te-m-ber", "ex": "September is a new start.", "exzh": "九月是个新的开始。" },
+    { "en": "October", "zh": "十月", "ph": "/ɒkˈtəʊbə(r)/", "phonics": "Oc-t-o-ber", "ex": "My birthday is in October.", "exzh": "我的生日在十月。" }
+  ],
+  "dialogue": [
+    { "en": "When is your birthday?", "zh": "你的生日是什么时候？" },
+    { "en": "My birthday is on May 2nd.", "zh": "我的生日在五月二日。" },
+    { "en": "How old are you?", "zh": "你多大了？" },
+    { "en": "I'm thirteen.", "zh": "我十三岁。" },
+    { "en": "When is the school trip?", "zh": "学校郊游是什么时候？" },
+    { "en": "It's in September.", "zh": "在九月。" },
+    { "en": "Have a good time at the party!", "zh": "祝聚会玩得开心！" }
+  ],
+  "grammar": [
+    { "point": "生日问句", "desc": "用 When is your birthday? 询问生日，用 It's on + 月日 回答。", "ex": "When is your birthday? It's on June 3rd." },
+    { "point": "how old 问年龄", "desc": "用 How old are you? 询问年龄，用 I'm + 数字 回答。", "ex": "How old are you? I'm twelve." },
+    { "point": "月份前用 in", "desc": "表示“在某月”用介词 in。", "ex": "The party is in August." },
+    { "point": "具体日期用 on", "desc": "表示“在几月几日”用介词 on。", "ex": "His birthday is on October 1st." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "When is your birthday?", "question": "听到的是？", "options": ["你的生日是什么时候？", "你的派对是什么时候？", "你的聚会在哪里？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "I am thirteen.", "question": "听到的是？", "options": ["我十二岁。", "我十三岁。", "我三十岁。"], "answer": 1 },
+    { "type": "choose_word", "zh": "生日", "question": "“生日”的英文是？", "options": ["birthday", "break", "basket"], "answer": 0 },
+    { "type": "choose_word", "zh": "二月", "question": "“二月”的英文是？", "options": ["February", "flower", "fever"], "answer": 0 },
+    { "type": "choose_word", "zh": "聚会；派对", "question": "“派对”的英文是？", "options": ["party", "park", "part"], "answer": 0 }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u6",
+  "title": "Unit 6 When was it invented?",
+  "subtitle": "一般过去时被动语态 · 发明史",
+  "words": [
+    {
+      "en": "heel",
+      "zh": "鞋跟；足跟",
+      "ph": "/hiːl/",
+      "phonics": "h-ee-l",
+      "ex": "The shoe has a high heel.",
+      "exzh": "这只鞋有个高鞋跟。"
+    },
+    {
+      "en": "scoop",
+      "zh": "勺；铲",
+      "ph": "/skuːp/",
+      "phonics": "s-c-oo-p",
+      "ex": "Use a scoop to serve the ice cream.",
+      "exzh": "用勺来盛冰淇淋。"
+    },
+    {
+      "en": "electricity",
+      "zh": "电；电能",
+      "ph": "/ɪˌlekˈtrɪsəti/",
+      "phonics": "e-lec-t-ri-ci-ty",
+      "ex": "The light bulb runs on electricity.",
+      "exzh": "灯泡靠电运行。"
+    },
+    {
+      "en": "style",
+      "zh": "样式；风格",
+      "ph": "/staɪl/",
+      "phonics": "s-t-y-le",
+      "ex": "This phone has a new style.",
+      "exzh": "这款手机有一种新样式。"
+    },
+    {
+      "en": "project",
+      "zh": "项目；工程",
+      "ph": "/ˈprɒdʒekt/",
+      "phonics": "p-r-o-je-ct",
+      "ex": "They are working on a science project.",
+      "exzh": "他们正在做一个科学项目。"
+    },
+    {
+      "en": "pleasure",
+      "zh": "高兴；愉快",
+      "ph": "/ˈpleʒə(r)/",
+      "phonics": "p-lea-s-ure",
+      "ex": "It's a pleasure to meet you.",
+      "exzh": "很高兴见到你。"
+    },
+    {
+      "en": "zipper",
+      "zh": "拉链",
+      "ph": "/ˈzɪpə(r)/",
+      "phonics": "z-i-pp-er",
+      "ex": "The zipper was invented a long time ago.",
+      "exzh": "拉链是很久以前被发明的。"
+    },
+    {
+      "en": "daily",
+      "zh": "每日的；每天",
+      "ph": "/ˈdeɪli/",
+      "phonics": "d-ai-ly",
+      "ex": "We use the Internet in our daily life.",
+      "exzh": "我们在日常生活中使用互联网。"
+    },
+    {
+      "en": "website",
+      "zh": "网站",
+      "ph": "/ˈwebsaɪt/",
+      "phonics": "w-e-b-s-i-te",
+      "ex": "You can find the answer on this website.",
+      "exzh": "你可以在这个网站上找到答案。"
+    },
+    {
+      "en": "pioneer",
+      "zh": "先锋；先驱",
+      "ph": "/ˌpaɪəˈnɪə(r)/",
+      "phonics": "p-i-o-neer",
+      "ex": "He was a pioneer in computer science.",
+      "exzh": "他是计算机科学领域的先驱。"
+    },
+    {
+      "en": "list",
+      "zh": "列表；名单",
+      "ph": "/lɪst/",
+      "phonics": "l-i-st",
+      "ex": "Please make a list of the inventions.",
+      "exzh": "请列一张发明清单。"
+    },
+    {
+      "en": "mention",
+      "zh": "提到；提及",
+      "ph": "/ˈmenʃn/",
+      "phonics": "m-e-n-ti-o-n",
+      "ex": "He didn't mention the date of the meeting.",
+      "exzh": "他没有提到会议的日期。"
+    },
+    {
+      "en": "accidental",
+      "zh": "意外的；偶然的",
+      "ph": "/ˌæksɪˈdentl/",
+      "phonics": "a-cc-i-d-e-nt-a-l",
+      "ex": "The discovery was quite accidental.",
+      "exzh": "这个发现纯属偶然。"
+    },
+    {
+      "en": "ruler",
+      "zh": "统治者；尺子",
+      "ph": "/ˈruːlə(r)/",
+      "phonics": "r-u-ler",
+      "ex": "The ruler of the country loved science.",
+      "exzh": "这个国家的统治者热爱科学。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "When was the zipper invented?",
+      "zh": "拉链是什么时候发明的？"
+    },
+    {
+      "en": "It was invented in 1893 by Whitcomb Judson.",
+      "zh": "它是1893年由惠特科姆·贾德森发明的。"
+    },
+    {
+      "en": "Who was the telephone invented by?",
+      "zh": "电话是谁发明的？"
+    },
+    {
+      "en": "It was invented by Alexander Bell in 1876.",
+      "zh": "它是1876年由亚历山大·贝尔发明的。"
+    },
+    {
+      "en": "Was the light bulb invented before the car?",
+      "zh": "灯泡是在汽车之前发明的吗？"
+    },
+    {
+      "en": "No, the car was invented later, in 1885.",
+      "zh": "不，汽车发明得更晚，在1885年。"
+    },
+    {
+      "en": "These inventions brought us great pleasure.",
+      "zh": "这些发明给我们带来了很大的乐趣。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "一般过去时被动语态",
+      "desc": "结构为 was/were + 过去分词，描述过去发生的被动动作。",
+      "ex": "The zipper was invented in 1893."
+    },
+    {
+      "point": "by 短语引出动作执行者",
+      "desc": "被动语态中 by + 人/物 表示「由谁来做的」。",
+      "ex": "It was invented by Alexander Bell."
+    },
+    {
+      "point": "询问发明时间",
+      "desc": "When was/were + 主语 + 过去分词? 用于询问某物的发明时间。",
+      "ex": "When was the telephone invented?"
+    },
+    {
+      "point": "年份与序数词表达",
+      "desc": "年份用基数词按两位两位读，如 1893 读作 eighteen ninety-three。",
+      "ex": "The car was invented in 1885."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "When was the zipper invented?",
+      "question": "听到的是？",
+      "options": [
+        "拉链是什么时候发明的？",
+        "电话是谁发明的？",
+        "灯泡是在汽车之前发明的吗？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "电；电能",
+      "question": "“电”的英文是？",
+      "options": [
+        "electricity",
+        "pleasure",
+        "style"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "It was invented by Alexander Bell.",
+      "question": "听到的是？",
+      "options": [
+        "它是在1885年发明的。",
+        "它是由亚历山大·贝尔发明的。",
+        "它是由惠特科姆·贾德森发明的。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "拉链",
+      "question": "“拉链”的英文是？",
+      "options": [
+        "zipper",
+        "heel",
+        "scoop"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "网站",
+      "question": "“网站”的英文是？",
+      "options": [
+        "website",
+        "pioneer",
+        "project"
+      ],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u3",
+  "title": "Unit 3 Could you please clean your room?",
+  "subtitle": "礼貌请求 · 家务",
+  "words": [
+    {
+      "en": "rubbish",
+      "zh": "垃圾",
+      "ph": "/ˈrʌbɪʃ/",
+      "phonics": "ru-bbish",
+      "ex": "Take out the rubbish, please.",
+      "exzh": "请把垃圾倒掉。"
+    },
+    {
+      "en": "fold",
+      "zh": "折叠",
+      "ph": "/foʊld/",
+      "phonics": "f-o-l-d",
+      "ex": "Fold your clothes.",
+      "exzh": "把你的衣服叠好。"
+    },
+    {
+      "en": "sweep",
+      "zh": "打扫；扫",
+      "ph": "/swiːp/",
+      "phonics": "s-w-ee-p",
+      "ex": "Please sweep the floor.",
+      "exzh": "请扫地。"
+    },
+    {
+      "en": "floor",
+      "zh": "地板",
+      "ph": "/flɔːr/",
+      "phonics": "f-l-oo-r",
+      "ex": "The floor is clean.",
+      "exzh": "地板很干净。"
+    },
+    {
+      "en": "mess",
+      "zh": "杂乱",
+      "ph": "/mes/",
+      "phonics": "m-e-ss",
+      "ex": "Your room is a mess.",
+      "exzh": "你的房间一团糟。"
+    },
+    {
+      "en": "throw",
+      "zh": "扔",
+      "ph": "/θroʊ/",
+      "phonics": "th-r-o-w",
+      "ex": "Don't throw books on the floor.",
+      "exzh": "别把书扔在地上。"
+    },
+    {
+      "en": "shirt",
+      "zh": "衬衫",
+      "ph": "/ʃɜːrt/",
+      "phonics": "sh-i-r-t",
+      "ex": "Fold your shirt.",
+      "exzh": "把你的衬衫叠好。"
+    },
+    {
+      "en": "pass",
+      "zh": "递；通过",
+      "ph": "/pæs/",
+      "phonics": "p-a-ss",
+      "ex": "Pass me the book, please.",
+      "exzh": "请把书递给我。"
+    },
+    {
+      "en": "borrow",
+      "zh": "借入",
+      "ph": "/ˈbɑːroʊ/",
+      "phonics": "bo-r-r-ow",
+      "ex": "Can I borrow your pen?",
+      "exzh": "我能借你的笔吗？"
+    },
+    {
+      "en": "hate",
+      "zh": "讨厌",
+      "ph": "/heɪt/",
+      "phonics": "h-a-te",
+      "ex": "I hate doing dishes.",
+      "exzh": "我讨厌洗碗。"
+    },
+    {
+      "en": "chore",
+      "zh": "家务杂事",
+      "ph": "/tʃɔːr/",
+      "phonics": "ch-or-e",
+      "ex": "Doing chores is tiring.",
+      "exzh": "做家务很累。"
+    },
+    {
+      "en": "dish",
+      "zh": "盘子；菜肴",
+      "ph": "/dɪʃ/",
+      "phonics": "d-i-sh",
+      "ex": "Help me do the dishes.",
+      "exzh": "帮我洗碗。"
+    },
+    {
+      "en": "trash",
+      "zh": "垃圾（美）",
+      "ph": "/træʃ/",
+      "phonics": "t-r-a-sh",
+      "ex": "Throw the trash away.",
+      "exzh": "把垃圾扔掉。"
+    },
+    {
+      "en": "lend",
+      "zh": "借出",
+      "ph": "/lend/",
+      "phonics": "l-e-nd",
+      "ex": "Can you lend me your bike?",
+      "exzh": "你能把自行车借给我吗？"
+    },
+    {
+      "en": "finger",
+      "zh": "手指",
+      "ph": "/ˈfɪŋɡər/",
+      "phonics": "fin-ger",
+      "ex": "He hurt his finger.",
+      "exzh": "他弄伤了手指。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Could you please clean your room?",
+      "zh": "你能打扫一下你的房间吗？"
+    },
+    {
+      "en": "Sure, I'll do it now.",
+      "zh": "当然，我现在就做。"
+    },
+    {
+      "en": "Could you please take out the rubbish?",
+      "zh": "你能把垃圾倒掉吗？"
+    },
+    {
+      "en": "Sorry, I hate doing chores.",
+      "zh": "抱歉，我讨厌做家务。"
+    },
+    {
+      "en": "Then could you at least fold your clothes?",
+      "zh": "那至少把衣服叠好，行吗？"
+    },
+    {
+      "en": "Ok, I'll sweep the floor, too.",
+      "zh": "好，我也会扫地。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "礼貌请求",
+      "desc": "用 Could you (please) + 动词原形? 礼貌请求他人做事。",
+      "ex": "Could you please clean your room?"
+    },
+    {
+      "point": "请求允许",
+      "desc": "用 Could I + 动词原形? 请求许可。",
+      "ex": "Could I borrow your pen?"
+    },
+    {
+      "point": "borrow 与 lend",
+      "desc": "borrow 借入（from），lend 借出（to）。",
+      "ex": "Can you lend me your book?"
+    },
+    {
+      "point": "make 与 do 的搭配",
+      "desc": "do the dishes / do chores 做家务；make the bed 整理床铺。",
+      "ex": "I often do the dishes."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Could you please clean your room?",
+      "question": "听到的是？",
+      "options": [
+        "你能打扫一下你的房间吗？",
+        "你能把垃圾倒掉吗？",
+        "你能借我一支笔吗？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "折叠",
+      "question": "“折叠”的英文是？",
+      "options": [
+        "fold",
+        "sweep",
+        "throw"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "借入",
+      "question": "“借入”的英文是？",
+      "options": [
+        "borrow",
+        "lend",
+        "pass"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Please sweep the floor, Peter.",
+      "question": "听到的是？",
+      "options": [
+        "彼得，请扫地。",
+        "彼得，请叠衣服。",
+        "彼得，请倒垃圾。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "杂乱",
+      "question": "“杂乱”的英文是？",
+      "options": [
+        "mess",
+        "shirt",
+        "floor"
+      ],
+      "answer": 0
+    }
+  ]
+}

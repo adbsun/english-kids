@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u4",
+  "title": "Unit 4 I used to be afraid of the dark.",
+  "subtitle": "used to · 过去的状态与习惯 · 性格变化",
+  "words": [
+    {
+      "en": "humorous",
+      "zh": "有幽默感的；滑稽的",
+      "ph": "/ˈhjuːmərəs/",
+      "phonics": "h-u-m-o-r-ous",
+      "ex": "Our new teacher is very humorous.",
+      "exzh": "我们的新老师很有幽默感。"
+    },
+    {
+      "en": "silent",
+      "zh": "不说话的；沉默的",
+      "ph": "/ˈsaɪlənt/",
+      "phonics": "s-i-le-nt",
+      "ex": "He used to be a silent boy in class.",
+      "exzh": "他以前在课堂上是个沉默的男孩。"
+    },
+    {
+      "en": "helpful",
+      "zh": "有用的；有帮助的",
+      "ph": "/ˈhelpfl/",
+      "phonics": "h-e-l-p-f-ul",
+      "ex": "My classmates are very helpful.",
+      "exzh": "我的同学很有帮助。"
+    },
+    {
+      "en": "score",
+      "zh": "得分；进球",
+      "ph": "/skɔː(r)/",
+      "phonics": "s-c-o-re",
+      "ex": "He scored two goals in the match.",
+      "exzh": "他在比赛中进了两个球。"
+    },
+    {
+      "en": "background",
+      "zh": "背景",
+      "ph": "/ˈbækɡraʊnd/",
+      "phonics": "b-a-ck-g-r-ou-nd",
+      "ex": "She comes from a musical background.",
+      "exzh": "她出身于音乐背景的家庭。"
+    },
+    {
+      "en": "interview",
+      "zh": "采访；面试",
+      "ph": "/ˈɪntəvjuː/",
+      "phonics": "i-n-ter-v-i-ew",
+      "ex": "The reporter will interview the winner.",
+      "exzh": "记者将采访获胜者。"
+    },
+    {
+      "en": "Asian",
+      "zh": "亚洲的；亚洲人",
+      "ph": "/ˈeɪʃn/",
+      "phonics": "A-si-a-n",
+      "ex": "He is an Asian student from Japan.",
+      "exzh": "他是一名来自日本的亚洲学生。"
+    },
+    {
+      "en": "deal",
+      "zh": "处理；应对",
+      "ph": "/diːl/",
+      "phonics": "d-ee-l",
+      "ex": "We should learn to deal with problems.",
+      "exzh": "我们应该学会处理问题。"
+    },
+    {
+      "en": "dare",
+      "zh": "敢于；胆敢",
+      "ph": "/deə(r)/",
+      "phonics": "d-a-re",
+      "ex": "I dare to speak in front of the class now.",
+      "exzh": "我现在敢在全班面前讲话了。"
+    },
+    {
+      "en": "require",
+      "zh": "需要；要求",
+      "ph": "/rɪˈkwaɪə(r)/",
+      "phonics": "r-e-qu-i-re",
+      "ex": "This task requires hard work.",
+      "exzh": "这项任务需要努力。"
+    },
+    {
+      "en": "brave",
+      "zh": "勇敢的",
+      "ph": "/breɪv/",
+      "phonics": "b-r-a-ve",
+      "ex": "The boy was brave enough to save the cat.",
+      "exzh": "那个男孩足够勇敢，救了那只猫。"
+    },
+    {
+      "en": "fail",
+      "zh": "失败；不及格",
+      "ph": "/feɪl/",
+      "phonics": "f-a-i-l",
+      "ex": "If you don't try, you will fail.",
+      "exzh": "如果你不尝试，就会失败。"
+    },
+    {
+      "en": "examination",
+      "zh": "考试；检查",
+      "ph": "/ɪɡˌzæmɪˈneɪʃn/",
+      "phonics": "e-x-a-mi-na-ti-o-n",
+      "ex": "The final examination is next week.",
+      "exzh": "期末考试在下周。"
+    },
+    {
+      "en": "exactly",
+      "zh": "确切地；正好",
+      "ph": "/ɪɡˈzæktli/",
+      "phonics": "e-x-a-ct-ly",
+      "ex": "That is exactly what I mean.",
+      "exzh": "那恰恰就是我的意思。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I used to be afraid of the dark when I was a child.",
+      "zh": "我小时候常常怕黑。"
+    },
+    {
+      "en": "Did you use to be short? You're so tall now.",
+      "zh": "你以前很矮吗？你现在这么高了。"
+    },
+    {
+      "en": "Yes, I used to be short and quiet.",
+      "zh": "是的，我以前又矮又安静。"
+    },
+    {
+      "en": "Are you still afraid of the dark?",
+      "zh": "你现在还怕黑吗？"
+    },
+    {
+      "en": "No, I'm not. I'm brave now and I dare to sleep alone.",
+      "zh": "不，我不怕了。我现在很勇敢，敢一个人睡。"
+    },
+    {
+      "en": "You've changed a lot. You used to be silent.",
+      "zh": "你变了很多。你以前很沉默。"
+    },
+    {
+      "en": "That's true. Now I'm more helpful and humorous.",
+      "zh": "没错。现在我更乐于助人，也更有幽默感。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "used to + 动词原形",
+      "desc": "表示过去常常做某事或过去的状态，暗示现在已不再如此。",
+      "ex": "I used to be afraid of the dark."
+    },
+    {
+      "point": "否定与疑问形式",
+      "desc": "否定用 didn't use to，疑问用 Did ... use to ...? 注意 use 不写 s。",
+      "ex": "Did you use to be short?"
+    },
+    {
+      "point": "be afraid of + 名词/代词",
+      "desc": "表示「害怕某物/某人」，of 后接名词、代词或 -ing。",
+      "ex": "I was afraid of the dark."
+    },
+    {
+      "point": "dare to do 敢于做某事",
+      "desc": "dare 作实义动词时后接 to do，表示「敢于做某事」。",
+      "ex": "I dare to sleep alone."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I used to be afraid of the dark.",
+      "question": "听到的是？",
+      "options": [
+        "我以前常常怕黑。",
+        "你现在还怕黑吗？",
+        "我以前又矮又安静。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "有幽默感的",
+      "question": "“有幽默感的”的英文是？",
+      "options": [
+        "humorous",
+        "silent",
+        "brave"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Did you use to be short?",
+      "question": "听到的是？",
+      "options": [
+        "你以前很沉默吗？",
+        "你以前很矮吗？",
+        "你现在这么高了。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "敢于",
+      "question": "“敢于”的英文是？",
+      "options": [
+        "dare",
+        "require",
+        "deal"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "得分；进球",
+      "question": "“得分”的英文是？",
+      "options": [
+        "score",
+        "interview",
+        "background"
+      ],
+      "answer": 0
+    }
+  ]
+}

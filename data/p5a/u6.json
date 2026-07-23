@@ -1,0 +1,177 @@
+{
+  "book": "p5a",
+  "unit": "u6",
+  "title": "Unit 6 In a nature park",
+  "subtitle": "自然 · 景物 · 公园",
+  "words": [
+    {
+      "en": "forest",
+      "zh": "森林",
+      "ph": "/ˈfɒrɪst/",
+      "phonics": "fo-r-est",
+      "ex": "The forest is big.",
+      "exzh": "森林很大。"
+    },
+    {
+      "en": "river",
+      "zh": "河流",
+      "ph": "/ˈrɪvə(r)/",
+      "phonics": "ri-ver",
+      "ex": "The river is long.",
+      "exzh": "河很长。"
+    },
+    {
+      "en": "lake",
+      "zh": "湖泊",
+      "ph": "/leɪk/",
+      "phonics": "l-a-ke",
+      "ex": "The lake is blue.",
+      "exzh": "湖是蓝色的。"
+    },
+    {
+      "en": "mountain",
+      "zh": "高山",
+      "ph": "/ˈmaʊntən/",
+      "phonics": "moun-tain",
+      "ex": "The mountain is high.",
+      "exzh": "山很高。"
+    },
+    {
+      "en": "hill",
+      "zh": "小山",
+      "ph": "/hɪl/",
+      "phonics": "h-i-ll",
+      "ex": "On the hill.",
+      "exzh": "在山上。"
+    },
+    {
+      "en": "tree",
+      "zh": "树",
+      "ph": "/triː/",
+      "phonics": "t-ree",
+      "ex": "The tree is green.",
+      "exzh": "树是绿色的。"
+    },
+    {
+      "en": "bridge",
+      "zh": "桥",
+      "ph": "/brɪdʒ/",
+      "phonics": "b-ri-d-ge",
+      "ex": "The bridge is old.",
+      "exzh": "桥很旧。"
+    },
+    {
+      "en": "building",
+      "zh": "建筑物",
+      "ph": "/ˈbɪldɪŋ/",
+      "phonics": "buil-ding",
+      "ex": "The building is tall.",
+      "exzh": "楼很高。"
+    },
+    {
+      "en": "village",
+      "zh": "村庄",
+      "ph": "/ˈvɪlɪdʒ/",
+      "phonics": "vi-lla-ge",
+      "ex": "I live in a village.",
+      "exzh": "我住在一个村庄里。"
+    },
+    {
+      "en": "boating",
+      "zh": "划船",
+      "ph": "/ˈbəʊtɪŋ/",
+      "phonics": "boa-ting",
+      "ex": "Let's go boating.",
+      "exzh": "我们去划船吧。"
+    },
+    {
+      "en": "rabbit",
+      "zh": "兔子",
+      "ph": "/ˈræbɪt/",
+      "phonics": "rab-bit",
+      "ex": "The rabbit is cute.",
+      "exzh": "兔子很可爱。"
+    },
+    {
+      "en": "high",
+      "zh": "高的",
+      "ph": "/haɪ/",
+      "phonics": "h-i-gh",
+      "ex": "The mountain is high.",
+      "exzh": "山很高。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Is there a river in the park?",
+      "zh": "公园里有一条河吗？"
+    },
+    {
+      "en": "Yes, and there is a lake, too.",
+      "zh": "有，还有一片湖。"
+    },
+    {
+      "en": "Are there any mountains?",
+      "zh": "有山吗？"
+    },
+    {
+      "en": "Yes, the mountain is high.",
+      "zh": "有，那座山很高。"
+    },
+    {
+      "en": "Let's go boating on the lake!",
+      "zh": "我们去湖上划船吧！"
+    },
+    {
+      "en": "Great! I see a rabbit. The village is small but beautiful.",
+      "zh": "太好了！我看见一只兔子。村庄虽小但很漂亮。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "there be 疑问句（复数）",
+      "desc": "Are there any + 复数名词？用来询问“有……吗？”，any 用于疑问句和否定句。",
+      "ex": "— Are there any tall buildings? — No, there aren't."
+    },
+    {
+      "point": "Is there a / Are there any",
+      "desc": "单数用 Is there a...? 提问；复数用 Are there any...? 提问，注意复数疑问句用 any。",
+      "ex": "Is there a river? Are there any rabbits?"
+    },
+    {
+      "point": "自然景物词汇",
+      "desc": "forest（森林）、river（河）、lake（湖）、mountain（高山）、hill（小山）用来描述自然公园的景物。",
+      "ex": "There is a forest and a river in the nature park."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的景物。",
+      "options": ["mountain", "hill", "river"],
+      "answer": 0,
+      "audio": "mountain"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“森林”对应的单词。",
+      "options": ["forest", "tree", "bridge"],
+      "answer": 0,
+      "zh": "森林"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["lake", "village", "boating"],
+      "answer": 0,
+      "audio": "lake"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“划船”对应的单词。",
+      "options": ["rabbit", "boating", "building"],
+      "answer": 1,
+      "zh": "划船"
+    }
+  ]
+}

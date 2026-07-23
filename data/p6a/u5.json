@@ -1,0 +1,201 @@
+{
+  "book": "p6a",
+  "unit": "u5",
+  "title": "Unit 5 What does he do?",
+  "subtitle": "职业 · 工作 · 场所",
+  "words": [
+    {
+      "en": "factory",
+      "zh": "工厂",
+      "ph": "/ˈfæktri/",
+      "phonics": "fac-to-ry",
+      "ex": "He works in a factory.",
+      "exzh": "他在工厂工作。"
+    },
+    {
+      "en": "worker",
+      "zh": "工人",
+      "ph": "/ˈwɜːkə(r)/",
+      "phonics": "wor-ker",
+      "ex": "He is a worker.",
+      "exzh": "他是一名工人。"
+    },
+    {
+      "en": "postman",
+      "zh": "邮递员",
+      "ph": "/ˈpəʊstmən/",
+      "phonics": "post-man",
+      "ex": "My uncle is a postman.",
+      "exzh": "我的叔叔是一名邮递员。"
+    },
+    {
+      "en": "businessman",
+      "zh": "商人",
+      "ph": "/ˈbɪznəsmæn/",
+      "phonics": "busi-ness-man",
+      "ex": "He is a businessman.",
+      "exzh": "他是一名商人。"
+    },
+    {
+      "en": "police officer",
+      "zh": "警察",
+      "ph": "/pəˈliːs ɒfɪsə(r)/",
+      "phonics": "po-lice o-ffi-cer",
+      "ex": "He is a police officer.",
+      "exzh": "他是一名警察。"
+    },
+    {
+      "en": "fisherman",
+      "zh": "渔夫",
+      "ph": "/ˈfɪʃəmən/",
+      "phonics": "fi-sher-man",
+      "ex": "He is a fisherman.",
+      "exzh": "他是一名渔夫。"
+    },
+    {
+      "en": "scientist",
+      "zh": "科学家",
+      "ph": "/ˈsaɪəntɪst/",
+      "phonics": "scie-n-tist",
+      "ex": "She is a scientist.",
+      "exzh": "她是一名科学家。"
+    },
+    {
+      "en": "pilot",
+      "zh": "飞行员",
+      "ph": "/ˈpaɪlət/",
+      "phonics": "pi-lot",
+      "ex": "He is a pilot.",
+      "exzh": "他是一名飞行员。"
+    },
+    {
+      "en": "coach",
+      "zh": "教练",
+      "ph": "/kəʊtʃ/",
+      "phonics": "c-oa-ch",
+      "ex": "He is a coach.",
+      "exzh": "他是一名教练。"
+    },
+    {
+      "en": "country",
+      "zh": "国家",
+      "ph": "/ˈkʌntri/",
+      "phonics": "cou-n-try",
+      "ex": "I love my country.",
+      "exzh": "我爱我的祖国。"
+    },
+    {
+      "en": "head teacher",
+      "zh": "校长",
+      "ph": "/ˌhed ˈtiːtʃə(r)/",
+      "phonics": "h-ea-d tea-cher",
+      "ex": "She is a head teacher.",
+      "exzh": "她是一名校长。"
+    },
+    {
+      "en": "sea",
+      "zh": "海",
+      "ph": "/siː/",
+      "phonics": "s-ee",
+      "ex": "He works at sea.",
+      "exzh": "他在海上工作。"
+    },
+    {
+      "en": "stay",
+      "zh": "停留",
+      "ph": "/steɪ/",
+      "phonics": "st-a-y",
+      "ex": "Stay at home.",
+      "exzh": "待在家里。"
+    },
+    {
+      "en": "reporter",
+      "zh": "记者",
+      "ph": "/rɪˈpɔːtə(r)/",
+      "phonics": "re-por-ter",
+      "ex": "She is a reporter.",
+      "exzh": "她是一名记者。"
+    },
+    {
+      "en": "use",
+      "zh": "使用",
+      "ph": "/juːz/",
+      "phonics": "u-se",
+      "ex": "I use a pen.",
+      "exzh": "我用一支钢笔。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What does your father do?",
+      "zh": "你爸爸是做什么的？"
+    },
+    {
+      "en": "He is a worker in a factory.",
+      "zh": "他是一名工人，在工厂工作。"
+    },
+    {
+      "en": "Is your uncle a postman?",
+      "zh": "你叔叔是邮递员吗？"
+    },
+    {
+      "en": "No, he is a businessman.",
+      "zh": "不，他是一名商人。"
+    },
+    {
+      "en": "She is a scientist.",
+      "zh": "她是一名科学家。"
+    },
+    {
+      "en": "He is a pilot. He works on a plane. The fisherman works at sea.",
+      "zh": "他是一名飞行员。他在飞机上工作。渔夫在海上工作。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "What does he / she do? 询问职业",
+      "desc": "用来询问他人的职业，回答用 He / She is a + 职业。",
+      "ex": "— What does he do? — He is a police officer."
+    },
+    {
+      "point": "职业词汇",
+      "desc": "worker（工人）、postman（邮递员）、businessman（商人）、scientist（科学家）、pilot（飞行员）、coach（教练）、reporter（记者）等。",
+      "ex": "My brother is a reporter."
+    },
+    {
+      "point": "work in / at 工作地点",
+      "desc": "表示工作地点用 work in + 大地点 / at + 小地点，如 in a factory、at sea。",
+      "ex": "He works in a factory. The fisherman works at sea."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的职业。",
+      "options": ["scientist", "pilot", "coach"],
+      "answer": 0,
+      "audio": "scientist"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“邮递员”对应的单词。",
+      "options": ["postman", "worker", "reporter"],
+      "answer": 0,
+      "zh": "邮递员"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["factory", "country", "sea"],
+      "answer": 0,
+      "audio": "factory"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“飞行员”对应的单词。",
+      "options": ["pilot", "fisherman", "head teacher"],
+      "answer": 0,
+      "zh": "飞行员"
+    }
+  ]
+}

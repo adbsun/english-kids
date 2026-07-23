@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u5",
+  "title": "Unit 5 Do you want to watch a game show?",
+  "subtitle": "电视偏好 · 意见表达",
+  "words": [
+    {
+      "en": "sitcom",
+      "zh": "情景喜剧",
+      "ph": "/ˈsɪtkɑːm/",
+      "phonics": "sit-com",
+      "ex": "I like watching sitcoms.",
+      "exzh": "我喜欢看情景喜剧。"
+    },
+    {
+      "en": "news",
+      "zh": "新闻",
+      "ph": "/nuːz/",
+      "phonics": "n-ew-s",
+      "ex": "I watch the news every day.",
+      "exzh": "我每天都看新闻。"
+    },
+    {
+      "en": "soap",
+      "zh": "肥皂剧",
+      "ph": "/soʊp/",
+      "phonics": "s-oa-p",
+      "ex": "My mom likes soap operas.",
+      "exzh": "我妈妈喜欢肥皂剧。"
+    },
+    {
+      "en": "mind",
+      "zh": "介意",
+      "ph": "/maɪnd/",
+      "phonics": "m-i-nd",
+      "ex": "I don't mind sports shows.",
+      "exzh": "我不介意体育节目。"
+    },
+    {
+      "en": "stand",
+      "zh": "忍受",
+      "ph": "/stænd/",
+      "phonics": "s-t-a-nd",
+      "ex": "I can't stand scary movies.",
+      "exzh": "我受不了恐怖片。"
+    },
+    {
+      "en": "educational",
+      "zh": "有教育意义的",
+      "ph": "/ˌedʒuˈkeɪʃənl/",
+      "phonics": "e-du-ca-tion-al",
+      "ex": "It is an educational program.",
+      "exzh": "这是一个有教育意义的节目。"
+    },
+    {
+      "en": "plan",
+      "zh": "计划",
+      "ph": "/plæn/",
+      "phonics": "p-l-a-n",
+      "ex": "We plan to watch a game show.",
+      "exzh": "我们计划看一个竞赛节目。"
+    },
+    {
+      "en": "hope",
+      "zh": "希望",
+      "ph": "/hoʊp/",
+      "phonics": "h-o-pe",
+      "ex": "I hope to be a reporter.",
+      "exzh": "我希望成为一名记者。"
+    },
+    {
+      "en": "discussion",
+      "zh": "讨论",
+      "ph": "/dɪˈskʌʃn/",
+      "phonics": "dis-cus-sion",
+      "ex": "We had a discussion about TV shows.",
+      "exzh": "我们讨论了电视节目。"
+    },
+    {
+      "en": "happen",
+      "zh": "发生",
+      "ph": "/ˈhæpən/",
+      "phonics": "ha-pp-en",
+      "ex": "What will happen next?",
+      "exzh": "接下来会发生什么？"
+    },
+    {
+      "en": "expect",
+      "zh": "期待",
+      "ph": "/ɪkˈspekt/",
+      "phonics": "ex-pe-ct",
+      "ex": "I expect to learn a lot.",
+      "exzh": "我期待学到很多。"
+    },
+    {
+      "en": "joke",
+      "zh": "笑话",
+      "ph": "/dʒoʊk/",
+      "phonics": "j-o-ke",
+      "ex": "He told a funny joke.",
+      "exzh": "他讲了一个好笑的笑话。"
+    },
+    {
+      "en": "comedy",
+      "zh": "喜剧",
+      "ph": "/ˈkɑːmədi/",
+      "phonics": "com-e-dy",
+      "ex": "We watched a comedy film.",
+      "exzh": "我们看了一部喜剧电影。"
+    },
+    {
+      "en": "meaningless",
+      "zh": "毫无意义的",
+      "ph": "/ˈmiːnɪŋləs/",
+      "phonics": "mean-ing-less",
+      "ex": "The show is meaningless.",
+      "exzh": "这个节目毫无意义。"
+    },
+    {
+      "en": "action",
+      "zh": "动作（片）",
+      "ph": "/ˈækʃn/",
+      "phonics": "ac-tion",
+      "ex": "I like action movies.",
+      "exzh": "我喜欢动作片。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Do you want to watch a game show?",
+      "zh": "你想看竞赛节目吗？"
+    },
+    {
+      "en": "I don't mind game shows.",
+      "zh": "我不介意竞赛节目。"
+    },
+    {
+      "en": "What do you think of soap operas?",
+      "zh": "你觉得肥皂剧怎么样？"
+    },
+    {
+      "en": "I can't stand them.",
+      "zh": "我受不了它们。"
+    },
+    {
+      "en": "I hope to watch a sitcom.",
+      "zh": "我希望看情景喜剧。"
+    },
+    {
+      "en": "Let's have a discussion about TV shows.",
+      "zh": "我们讨论一下电视节目吧。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "询问看法",
+      "desc": "用 What do you think of...? 询问对某事物的看法。",
+      "ex": "What do you think of sitcoms?"
+    },
+    {
+      "point": "表达偏好",
+      "desc": "用 I love / like / don't mind / don't like / can't stand + 名词 表达喜好程度。",
+      "ex": "I can't stand scary movies."
+    },
+    {
+      "point": "want / hope / plan to do",
+      "desc": "用 want / hope / plan + to do 表示意愿或计划。",
+      "ex": "I hope to be a reporter."
+    },
+    {
+      "point": "不定式作宾语",
+      "desc": "动词后接不定式 to do 作宾语，如 expect to learn。",
+      "ex": "I expect to learn a lot."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I can't stand scary movies.",
+      "question": "听到的是？",
+      "options": [
+        "我受不了恐怖片。",
+        "我喜欢喜剧片。",
+        "我不介意新闻。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "新闻",
+      "question": "“新闻”的英文是？",
+      "options": [
+        "news",
+        "soap",
+        "joke"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "讨论",
+      "question": "“讨论”的英文是？",
+      "options": [
+        "discussion",
+        "plan",
+        "comedy"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I hope to watch a sitcom.",
+      "question": "听到的是？",
+      "options": [
+        "我希望看情景喜剧。",
+        "我计划看新闻。",
+        "我介意肥皂剧。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "有教育意义的",
+      "question": "“有教育意义的”的英文是？",
+      "options": [
+        "educational",
+        "meaningless",
+        "action"
+      ],
+      "answer": 0
+    }
+  ]
+}

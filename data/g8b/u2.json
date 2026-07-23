@@ -1,0 +1,297 @@
+{
+  "book": "g8b",
+  "unit": "u2",
+  "title": "Unit 2 I’ll help to clean up the city parks.",
+  "subtitle": "志愿 · 帮助 · 公益",
+  "words": [
+    {
+      "en": "clean up",
+      "zh": "打扫干净",
+      "ph": "/kliːn ʌp/",
+      "phonics": "c-lee-n u-p",
+      "ex": "Let's clean up the park.",
+      "exzh": "我们打扫公园吧。"
+    },
+    {
+      "en": "cheer",
+      "zh": "欢呼",
+      "ph": "/tʃɪə(r)/",
+      "phonics": "ch-ee-r",
+      "ex": "Cheer for the team!",
+      "exzh": "为队伍欢呼！"
+    },
+    {
+      "en": "cheer up",
+      "zh": "使振奋",
+      "ph": "/tʃɪə(r) ʌp/",
+      "phonics": "ch-ee-r u-p",
+      "ex": "Cheer up!",
+      "exzh": "振作起来！"
+    },
+    {
+      "en": "give out",
+      "zh": "分发",
+      "ph": "/ɡɪv aʊt/",
+      "phonics": "gi-ve o-u-t",
+      "ex": "Give out food.",
+      "exzh": "分发食物。"
+    },
+    {
+      "en": "volunteer",
+      "zh": "志愿者",
+      "ph": "/ˌvɒlənˈtɪə(r)/",
+      "phonics": "vo-lun-teer",
+      "ex": "I am a volunteer.",
+      "exzh": "我是一名志愿者。"
+    },
+    {
+      "en": "notice",
+      "zh": "注意到",
+      "ph": "/ˈnəʊtɪs/",
+      "phonics": "no-tice",
+      "ex": "I notice the sign.",
+      "exzh": "我注意到了标志。"
+    },
+    {
+      "en": "lonely",
+      "zh": "孤独的",
+      "ph": "/ˈləʊnli/",
+      "phonics": "lo-nely",
+      "ex": "The old man is lonely.",
+      "exzh": "老人很孤独。"
+    },
+    {
+      "en": "several",
+      "zh": "几个",
+      "ph": "/ˈsevrəl/",
+      "phonics": "se-ve-ral",
+      "ex": "Several kids.",
+      "exzh": "几个孩子。"
+    },
+    {
+      "en": "strong",
+      "zh": "强壮的",
+      "ph": "/strɒŋ/",
+      "phonics": "str-o-ng",
+      "ex": "He is strong.",
+      "exzh": "他很强壮。"
+    },
+    {
+      "en": "feeling",
+      "zh": "感觉",
+      "ph": "/ˈfiːlɪŋ/",
+      "phonics": "fee-ling",
+      "ex": "A good feeling.",
+      "exzh": "一种好感觉。"
+    },
+    {
+      "en": "joy",
+      "zh": "快乐",
+      "ph": "/dʒɔɪ/",
+      "phonics": "j-oy",
+      "ex": "I feel joy.",
+      "exzh": "我感到快乐。"
+    },
+    {
+      "en": "owner",
+      "zh": "主人",
+      "ph": "/ˈəʊnə(r)/",
+      "phonics": "ow-ner",
+      "ex": "The dog owner.",
+      "exzh": "狗的主人。"
+    },
+    {
+      "en": "sign",
+      "zh": "标志",
+      "ph": "/saɪn/",
+      "phonics": "s-i-gn",
+      "ex": "Read the sign.",
+      "exzh": "看标志。"
+    },
+    {
+      "en": "sick",
+      "zh": "生病的",
+      "ph": "/sɪk/",
+      "phonics": "s-i-ck",
+      "ex": "The sick child.",
+      "exzh": "生病的孩子。"
+    },
+    {
+      "en": "raise",
+      "zh": "筹集",
+      "ph": "/reɪz/",
+      "phonics": "r-a-i-se",
+      "ex": "Raise money.",
+      "exzh": "筹钱。"
+    },
+    {
+      "en": "alone",
+      "zh": "独自",
+      "ph": "/əˈləʊn/",
+      "phonics": "a-lone",
+      "ex": "Do not leave me alone.",
+      "exzh": "别丢下我一个人。"
+    },
+    {
+      "en": "repair",
+      "zh": "修理",
+      "ph": "/rɪˈpeə(r)/",
+      "phonics": "re-pair",
+      "ex": "Repair the bike.",
+      "exzh": "修理自行车。"
+    },
+    {
+      "en": "fix",
+      "zh": "修理",
+      "ph": "/fɪks/",
+      "phonics": "f-i-x",
+      "ex": "Fix the clock.",
+      "exzh": "修钟。"
+    },
+    {
+      "en": "wheel",
+      "zh": "轮子",
+      "ph": "/wiːl/",
+      "phonics": "wh-ee-l",
+      "ex": "A broken wheel.",
+      "exzh": "一个坏掉的轮子。"
+    },
+    {
+      "en": "letter",
+      "zh": "信",
+      "ph": "/ˈletə(r)/",
+      "phonics": "le-t-ter",
+      "ex": "Write a letter.",
+      "exzh": "写一封信。"
+    },
+    {
+      "en": "kind",
+      "zh": "善良的",
+      "ph": "/kaɪnd/",
+      "phonics": "k-i-nd",
+      "ex": "Be kind.",
+      "exzh": "要善良。"
+    },
+    {
+      "en": "understand",
+      "zh": "理解",
+      "ph": "/ˌʌndəˈstænd/",
+      "phonics": "u-n-der-st-and",
+      "ex": "I understand you.",
+      "exzh": "我理解你。"
+    },
+    {
+      "en": "change",
+      "zh": "改变",
+      "ph": "/tʃeɪndʒ/",
+      "phonics": "ch-a-n-ge",
+      "ex": "Change the world.",
+      "exzh": "改变世界。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I want to help to clean up the city parks.",
+      "zh": "我想帮忙打扫城市公园。"
+    },
+    {
+      "en": "That's a good idea. I'd like to be a volunteer.",
+      "zh": "好主意。我想成为一名志愿者。"
+    },
+    {
+      "en": "We can give out food to the sick and lonely people.",
+      "zh": "我们可以给生病和孤独的人分发食物。"
+    },
+    {
+      "en": "And we can cheer them up with songs.",
+      "zh": "我们还可以用歌声让他们振作起来。"
+    },
+    {
+      "en": "Let's also visit the old man who lives alone.",
+      "zh": "我们再去看看独自生活的老人吧。"
+    },
+    {
+      "en": "Great! We can repair his broken wheel.",
+      "zh": "太好了！我们可以修理他坏掉的轮子。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "动词不定式表目的 to do",
+      "desc": "help to do / want to do 中用动词不定式表示意图或目的，to 后接动词原形。",
+      "ex": "I will help to clean up the city parks. I want to be a volunteer."
+    },
+    {
+      "point": "意愿表达 I would like to / I want to",
+      "desc": "I'd like to ... 是 I would like to 的缩略，比 I want to 更礼貌，用于表达想做某事。",
+      "ex": "I'd like to be a volunteer. I want to help."
+    },
+    {
+      "point": "短语动词 clean up / cheer up / give out",
+      "desc": "短语动词由\"动词+副词\"构成；当宾语是代词时必须放在动词与副词中间，如 cheer them up。",
+      "ex": "Clean up the park. Cheer them up. Give out food."
+    },
+    {
+      "point": "提出建议 Let's ...",
+      "desc": "Let's + 动词原形用于提出建议，意为\"让我们……吧\"，语气亲切、常用于公益活动中。",
+      "ex": "Let's visit the lonely old man. Let's clean up the park."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的句子",
+      "options": [
+        "I will help to clean up the city parks.",
+        "I want to be a volunteer.",
+        "Let's give out food."
+      ],
+      "answer": 0,
+      "audio": "I will help to clean up the city parks."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 volunteer 的中文意思",
+      "options": [
+        "志愿者",
+        "主人",
+        "标志"
+      ],
+      "answer": 0,
+      "zh": "volunteer"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择正确译文",
+      "options": [
+        "我们可以分发食物。",
+        "我们可以让他们振作起来。",
+        "我们可以修理轮子。"
+      ],
+      "answer": 1,
+      "audio": "We can cheer them up."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 lonely 的中文意思",
+      "options": [
+        "孤独的",
+        "强壮的",
+        "善良的"
+      ],
+      "answer": 0,
+      "zh": "lonely"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的建议",
+      "options": [
+        "Let's repair the bike.",
+        "Let's clean up the park.",
+        "Let's raise money."
+      ],
+      "answer": 1,
+      "audio": "Let's clean up the park."
+    }
+  ]
+}

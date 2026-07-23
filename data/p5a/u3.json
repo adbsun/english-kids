@@ -1,0 +1,193 @@
+{
+  "book": "p5a",
+  "unit": "u3",
+  "title": "Unit 3 What would you like?",
+  "subtitle": "食物 · 饮品 · 喜好",
+  "words": [
+    {
+      "en": "sandwich",
+      "zh": "三明治",
+      "ph": "/ˈsænwɪtʃ/",
+      "phonics": "sa-nd-wi-ch",
+      "ex": "I would like a sandwich.",
+      "exzh": "我想要一个三明治。"
+    },
+    {
+      "en": "salad",
+      "zh": "沙拉",
+      "ph": "/ˈsæləd/",
+      "phonics": "sa-lad",
+      "ex": "The salad is green.",
+      "exzh": "沙拉是绿色的。"
+    },
+    {
+      "en": "hamburger",
+      "zh": "汉堡",
+      "ph": "/ˈhæmbɜːɡə(r)/",
+      "phonics": "ha-m-bur-ger",
+      "ex": "I eat a hamburger.",
+      "exzh": "我吃一个汉堡。"
+    },
+    {
+      "en": "ice cream",
+      "zh": "冰淇淋",
+      "ph": "/ˌaɪs ˈkriːm/",
+      "phonics": "i-ce cream",
+      "ex": "I like ice cream.",
+      "exzh": "我喜欢冰淇淋。"
+    },
+    {
+      "en": "tea",
+      "zh": "茶",
+      "ph": "/tiː/",
+      "phonics": "t-ee",
+      "ex": "I drink tea.",
+      "exzh": "我喝茶。"
+    },
+    {
+      "en": "fresh",
+      "zh": "新鲜的",
+      "ph": "/freʃ/",
+      "phonics": "f-re-sh",
+      "ex": "The food is fresh.",
+      "exzh": "食物很新鲜。"
+    },
+    {
+      "en": "healthy",
+      "zh": "健康的",
+      "ph": "/ˈhelθi/",
+      "phonics": "hea-l-thy",
+      "ex": "Vegetables are healthy.",
+      "exzh": "蔬菜很健康。"
+    },
+    {
+      "en": "delicious",
+      "zh": "美味的",
+      "ph": "/dɪˈlɪʃəs/",
+      "phonics": "de-li-cious",
+      "ex": "The soup is delicious.",
+      "exzh": "汤很好喝。"
+    },
+    {
+      "en": "hot",
+      "zh": "烫的",
+      "ph": "/hɒt/",
+      "phonics": "h-o-t",
+      "ex": "The tea is hot.",
+      "exzh": "茶很烫。"
+    },
+    {
+      "en": "sweet",
+      "zh": "甜的",
+      "ph": "/swiːt/",
+      "phonics": "sw-ee-t",
+      "ex": "The ice cream is sweet.",
+      "exzh": "冰淇淋很甜。"
+    },
+    {
+      "en": "drink",
+      "zh": "喝",
+      "ph": "/drɪŋk/",
+      "phonics": "d-r-i-nk",
+      "ex": "What would you like to drink?",
+      "exzh": "你想喝点什么？"
+    },
+    {
+      "en": "thirsty",
+      "zh": "口渴的",
+      "ph": "/ˈθɜːsti/",
+      "phonics": "th-i-r-s-ty",
+      "ex": "I am thirsty.",
+      "exzh": "我渴了。"
+    },
+    {
+      "en": "favourite",
+      "zh": "最喜欢的",
+      "ph": "/ˈfeɪvərɪt/",
+      "phonics": "fa-vou-ri-te",
+      "ex": "What is your favourite food?",
+      "exzh": "你最喜欢的食物是什么？"
+    },
+    {
+      "en": "food",
+      "zh": "食物",
+      "ph": "/fuːd/",
+      "phonics": "f-oo-d",
+      "ex": "I like Chinese food.",
+      "exzh": "我喜欢中国菜。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What would you like to eat?",
+      "zh": "你想吃点什么？"
+    },
+    {
+      "en": "I'd like a sandwich, please.",
+      "zh": "我想要一个三明治，谢谢。"
+    },
+    {
+      "en": "What would you like to drink?",
+      "zh": "你想喝点什么？"
+    },
+    {
+      "en": "I'd like some tea.",
+      "zh": "我想喝点茶。"
+    },
+    {
+      "en": "Is the food healthy?",
+      "zh": "食物健康吗？"
+    },
+    {
+      "en": "Yes, the vegetables are fresh and healthy. The soup is delicious but very hot.",
+      "zh": "是的，蔬菜又新鲜又健康。汤很好喝但是很烫。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "Would like 表示“想要”",
+      "desc": "What would you like (to eat / to drink)? 用于礼貌地询问他人想要什么食物或饮品，回答用 I'd like ... 。",
+      "ex": "— What would you like to eat? — I'd like a hamburger."
+    },
+    {
+      "point": "描述食物的形容词",
+      "desc": "fresh（新鲜的）、healthy（健康的）、delicious（美味的）、hot（烫的）、sweet（甜的）常用来描述食物的特点。",
+      "ex": "The ice cream is sweet and delicious."
+    },
+    {
+      "point": "favourite 最喜欢的",
+      "desc": "What is your favourite food? 用来询问对方最喜欢的食物。",
+      "ex": "My favourite food is salad."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的食物。",
+      "options": ["hamburger", "salad", "sandwich"],
+      "answer": 0,
+      "audio": "hamburger"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“茶”对应的单词。",
+      "options": ["tea", "food", "drink"],
+      "answer": 0,
+      "zh": "茶"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["salad", "ice cream", "sweet"],
+      "answer": 1,
+      "audio": "ice cream"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“美味的”对应的单词。",
+      "options": ["hot", "delicious", "fresh"],
+      "answer": 1,
+      "zh": "美味的"
+    }
+  ]
+}

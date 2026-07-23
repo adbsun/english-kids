@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "u9",
+  "title": "Unit 9 My favorite subject is science.",
+  "subtitle": "学科名称 · 喜好表达 · 因果句型",
+  "words": [
+    { "en": "science", "zh": "科学", "ph": "/ˈsaɪəns/", "phonics": "s-ci-en-ce", "ex": "My favorite subject is science.", "exzh": "我最喜欢的学科是科学。" },
+    { "en": "P.E.", "zh": "体育", "ph": "/ˌpiː ˈiː/", "phonics": "P E", "ex": "We have P.E. on Monday.", "exzh": "我们周一有体育课。" },
+    { "en": "music", "zh": "音乐", "ph": "/ˈmjuːzɪk/", "phonics": "m-u-sic", "ex": "I like music class.", "exzh": "我喜欢音乐课。" },
+    { "en": "math", "zh": "数学", "ph": "/mæθ/", "phonics": "m-a-th", "ex": "Math is useful.", "exzh": "数学很有用。" },
+    { "en": "Chinese", "zh": "语文；中文", "ph": "/ˌtʃaɪˈniːz/", "phonics": "Chi-nese", "ex": "Our Chinese teacher is nice.", "exzh": "我们的语文老师很好。" },
+    { "en": "geography", "zh": "地理（学）", "ph": "/dʒiˈɒɡrəfi/", "phonics": "ge-o-gra-phy", "ex": "Geography is interesting.", "exzh": "地理很有趣。" },
+    { "en": "history", "zh": "历史（学）", "ph": "/ˈhɪstri/", "phonics": "hi-s-tory", "ex": "I like history books.", "exzh": "我喜欢历史书。" },
+    { "en": "why", "zh": "为什么", "ph": "/waɪ/", "phonics": "wh-y", "ex": "Why do you like art?", "exzh": "你为什么喜欢美术？" },
+    { "en": "because", "zh": "因为", "ph": "/bɪˈkɒz/", "phonics": "be-ca-use", "ex": "Because it's fun.", "exzh": "因为它很有趣。" },
+    { "en": "favorite", "zh": "特别喜爱的", "ph": "/ˈfeɪvərɪt/", "phonics": "fa-vo-ri-te", "ex": "What's your favorite color?", "exzh": "你最喜欢的颜色是什么？" },
+    { "en": "subject", "zh": "学科；科目", "ph": "/ˈsʌbdʒɪkt/", "phonics": "su-b-je-ct", "ex": "English is my subject.", "exzh": "英语是我的科目。" },
+    { "en": "Monday", "zh": "星期一", "ph": "/ˈmʌndeɪ/", "phonics": "M-o-n-day", "ex": "We have science on Monday.", "exzh": "我们周一有科学课。" },
+    { "en": "Tuesday", "zh": "星期二", "ph": "/ˈtjuːzdeɪ/", "phonics": "Tu-es-day", "ex": "P.E. is on Tuesday.", "exzh": "周二有体育课。" },
+    { "en": "Friday", "zh": "星期五", "ph": "/ˈfraɪdeɪ/", "phonics": "F-ri-day", "ex": "I'm happy on Friday.", "exzh": "我周五很开心。" },
+    { "en": "cool", "zh": "妙极的；酷的", "ph": "/kuːl/", "phonics": "c-oo-l", "ex": "That's a cool subject.", "exzh": "那是一门很酷的学科。" }
+  ],
+  "dialogue": [
+    { "en": "What's your favorite subject?", "zh": "你最喜欢的学科是什么？" },
+    { "en": "My favorite subject is science.", "zh": "我最喜欢的学科是科学。" },
+    { "en": "Why do you like science?", "zh": "你为什么喜欢科学？" },
+    { "en": "Because it's interesting.", "zh": "因为它很有趣。" },
+    { "en": "Who is your P.E. teacher?", "zh": "你的体育老师是谁？" },
+    { "en": "Mr. Li. He is cool.", "zh": "李先生。他很酷。" },
+    { "en": "When do you have history?", "zh": "你们什么时候有历史课？" }
+  ],
+  "grammar": [
+    { "point": "favorite 问喜好", "desc": "用 What's your favorite subject? 询问最喜爱的学科。", "ex": "What's your favorite subject? Music." },
+    { "point": "why / because", "desc": "用 Why 提问原因，用 Because + 句子 回答。", "ex": "Why do you like math? Because it's useful." },
+    { "point": "星期前用 on", "desc": "表示“在星期几”用介词 on。", "ex": "We have P.E. on Tuesday." },
+    { "point": "who 问人", "desc": "用 Who is...? 询问人物。", "ex": "Who is your Chinese teacher?" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "What is your favorite subject?", "question": "听到的是？", "options": ["你最喜欢的学科是什么？", "你最喜欢的颜色是什么？", "你最喜欢的食物是什么？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "Because it is interesting.", "question": "听到的是？", "options": ["因为它很难。", "因为它很有趣。", "因为它很无聊。"], "answer": 1 },
+    { "type": "choose_word", "zh": "地理（学）", "question": "“地理”的英文是？", "options": ["geography", "grammar", "garden"], "answer": 0 },
+    { "type": "choose_word", "zh": "因为", "question": "“因为”的英文是？", "options": ["because", "before", "become"], "answer": 0 },
+    { "type": "choose_word", "zh": "体育", "question": "“体育”的英文是？", "options": ["P.E.", "pea", "pen"], "answer": 0 }
+  ]
+}

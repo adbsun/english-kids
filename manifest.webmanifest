@@ -1,0 +1,32 @@
+{
+  "name": "小学英语零基础乐园",
+  "short_name": "英语乐园",
+  "description": "人教版小学英语零基础自学，点读发音、闪卡记忆、单元练习，平板电脑好帮手。",
+  "lang": "zh-CN",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#F4F8FF",
+  "theme_color": "#3A7BF7",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

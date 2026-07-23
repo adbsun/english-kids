@@ -1,0 +1,45 @@
+{
+  "book": "g7b",
+  "unit": "u8",
+  "title": "Unit 8 Is there a post office near here?",
+  "subtitle": "there be 句型 · 地点方位 · 问路指路",
+  "words": [
+    { "en": "post", "zh": "邮政；邮件", "ph": "/pəʊst/", "phonics": "p-o-st", "ex": "I send a post card.", "exzh": "我寄一张明信片。" },
+    { "en": "office", "zh": "办公室", "ph": "/ˈɒfɪs/", "phonics": "o-ffi-ce", "ex": "This is my office.", "exzh": "这是我的办公室。" },
+    { "en": "post office", "zh": "邮局", "ph": "/ˈpəʊst ɒfɪs/", "phonics": "p-o-st o-ffi-ce", "ex": "Is there a post office near here?", "exzh": "这附近有邮局吗？" },
+    { "en": "police", "zh": "警察", "ph": "/pəˈliːs/", "phonics": "po-li-ce", "ex": "The police are kind.", "exzh": "警察很和善。" },
+    { "en": "hotel", "zh": "旅馆；酒店", "ph": "/həʊˈtel/", "phonics": "ho-tel", "ex": "We stay at a hotel.", "exzh": "我们住在一家酒店。" },
+    { "en": "restaurant", "zh": "餐馆", "ph": "/ˈrestrɒnt/", "phonics": "re-stau-rant", "ex": "The restaurant is on the street.", "exzh": "餐馆在街上。" },
+    { "en": "bank", "zh": "银行", "ph": "/bæŋk/", "phonics": "b-a-n-k", "ex": "I go to the bank.", "exzh": "我去银行。" },
+    { "en": "hospital", "zh": "医院", "ph": "/ˈhɒspɪtl/", "phonics": "ho-spi-tal", "ex": "The hospital is far.", "exzh": "医院很远。" },
+    { "en": "street", "zh": "大街；街道", "ph": "/striːt/", "phonics": "s-tr-ee-t", "ex": "Walk along the street.", "exzh": "沿着这条街走。" },
+    { "en": "pay", "zh": "付费；付酬", "ph": "/peɪ/", "phonics": "p-a-y", "ex": "You can pay by phone.", "exzh": "你可以用手机付款。" },
+    { "en": "near", "zh": "在……附近", "ph": "/nɪə(r)/", "phonics": "n-ear", "ex": "There is a park near my home.", "exzh": "我家附近有一个公园。" },
+    { "en": "town", "zh": "镇；市镇", "ph": "/taʊn/", "phonics": "t-ow-n", "ex": "This town is small.", "exzh": "这个镇很小。" },
+    { "en": "north", "zh": "北方", "ph": "/nɔːθ/", "phonics": "n-or-th", "ex": "The bank is in the north.", "exzh": "银行在北边。" },
+    { "en": "behind", "zh": "在……后面", "ph": "/bɪˈhaɪnd/", "phonics": "be-hi-nd", "ex": "The hotel is behind the bank.", "exzh": "酒店在银行后面。" },
+    { "en": "across", "zh": "横过；在对面", "ph": "/əˈkrɒs/", "phonics": "a-cross", "ex": "It's across from the school.", "exzh": "它在学校对面。" }
+  ],
+  "dialogue": [
+    { "en": "Is there a post office near here?", "zh": "这附近有邮局吗？" },
+    { "en": "Yes, there is. It's on Center Street.", "zh": "是的，有。它在中心街上。" },
+    { "en": "Where's the bank?", "zh": "银行在哪里？" },
+    { "en": "It's next to the hospital.", "zh": "它在医院旁边。" },
+    { "en": "Is there a hotel around here?", "zh": "这附近有酒店吗？" },
+    { "en": "No, there isn't. But there is one across from the park.", "zh": "不，没有。但公园对面有一家。" },
+    { "en": "Thank you very much.", "zh": "非常感谢。" }
+  ],
+  "grammar": [
+    { "point": "there be 问存在", "desc": "用 Is there a...? / Are there...? 询问某处是否有某物。", "ex": "Is there a restaurant near here? Yes, there is." },
+    { "point": "方位介词", "desc": "用 next to / behind / across from / near 描述位置关系。", "ex": "The bank is next to the hotel." },
+    { "point": "there be 就近一致", "desc": "there be 与最近的主语一致：a book and two pens → is。", "ex": "There is a cat and two dogs." },
+    { "point": "问路用语", "desc": "用 Where is the...? 问地点，用 It's + 方位 回答。", "ex": "Where's the hospital? It's on Bridge Street." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Is there a post office near here?", "question": "听到的是？", "options": ["这附近有邮局吗？", "这附近有银行吗？", "这附近有医院吗？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "It is next to the hospital.", "question": "听到的是？", "options": ["它在医院旁边。", "它在医院后面。", "它在医院对面。"], "answer": 0 },
+    { "type": "choose_word", "zh": "餐馆", "question": "“餐馆”的英文是？", "options": ["restaurant", "rest", "result"], "answer": 0 },
+    { "type": "choose_word", "zh": "在……附近", "question": "“在……附近”的英文是？", "options": ["near", "ear", "neat"], "answer": 0 },
+    { "type": "choose_word", "zh": "医院", "question": "“医院”的英文是？", "options": ["hospital", "hostel", "hotel"], "answer": 0 }
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "book": "p5b",
+  "unit": "u3",
+  "title": "Unit 3 My school calendar",
+  "subtitle": "月份 · 节日 · 活动",
+  "words": [
+    {
+      "en": "January",
+      "zh": "一月",
+      "ph": "/ˈdʒænjuəri/",
+      "phonics": "Ja-nu-a-ry",
+      "ex": "My birthday is in January.",
+      "exzh": "我的生日在一月。"
+    },
+    {
+      "en": "February",
+      "zh": "二月",
+      "ph": "/ˈfebruəri/",
+      "phonics": "Fe-b-ru-a-ry",
+      "ex": "February is short.",
+      "exzh": "二月很短。"
+    },
+    {
+      "en": "March",
+      "zh": "三月",
+      "ph": "/mɑːtʃ/",
+      "phonics": "M-a-r-ch",
+      "ex": "We have sports meet in March.",
+      "exzh": "我们三月开运动会。"
+    },
+    {
+      "en": "April",
+      "zh": "四月",
+      "ph": "/ˈeɪprəl/",
+      "phonics": "A-pril",
+      "ex": "April is rainy.",
+      "exzh": "四月多雨。"
+    },
+    {
+      "en": "May",
+      "zh": "五月",
+      "ph": "/meɪ/",
+      "phonics": "M-a-y",
+      "ex": "May Day is fun.",
+      "exzh": "五一节很有趣。"
+    },
+    {
+      "en": "June",
+      "zh": "六月",
+      "ph": "/dʒuːn/",
+      "phonics": "J-u-ne",
+      "ex": "Children’s Day is in June.",
+      "exzh": "儿童节在六月。"
+    },
+    {
+      "en": "July",
+      "zh": "七月",
+      "ph": "/dʒuˈlaɪ/",
+      "phonics": "Ju-ly",
+      "ex": "July is hot.",
+      "exzh": "七月很热。"
+    },
+    {
+      "en": "August",
+      "zh": "八月",
+      "ph": "/ˈɔːɡəst/",
+      "phonics": "Au-gu-st",
+      "ex": "August is summer.",
+      "exzh": "八月是夏天。"
+    },
+    {
+      "en": "September",
+      "zh": "九月",
+      "ph": "/sepˈtembə(r)/",
+      "phonics": "Sep-tem-ber",
+      "ex": "School starts in September.",
+      "exzh": "九月开学。"
+    },
+    {
+      "en": "October",
+      "zh": "十月",
+      "ph": "/ɒkˈtəʊbə(r)/",
+      "phonics": "Oc-to-ber",
+      "ex": "October is cool.",
+      "exzh": "十月很凉爽。"
+    },
+    {
+      "en": "November",
+      "zh": "十一月",
+      "ph": "/nəʊˈvembə(r)/",
+      "phonics": "No-vem-ber",
+      "ex": "November is windy.",
+      "exzh": "十一月有风。"
+    },
+    {
+      "en": "December",
+      "zh": "十二月",
+      "ph": "/dɪˈsembə(r)/",
+      "phonics": "De-cem-ber",
+      "ex": "December is cold.",
+      "exzh": "十二月很冷。"
+    },
+    {
+      "en": "meet",
+      "zh": "遇见",
+      "ph": "/miːt/",
+      "phonics": "m-ee-t",
+      "ex": "Nice to meet you.",
+      "exzh": "很高兴见到你。"
+    },
+    {
+      "en": "contest",
+      "zh": "比赛",
+      "ph": "/ˈkɒntest/",
+      "phonics": "con-test",
+      "ex": "We have a singing contest.",
+      "exzh": "我们有一场歌唱比赛。"
+    },
+    {
+      "en": "national",
+      "zh": "国家的",
+      "ph": "/ˈnæʃnəl/",
+      "phonics": "na-tio-nal",
+      "ex": "National Day.",
+      "exzh": "国庆节。"
+    },
+    {
+      "en": "holiday",
+      "zh": "假日",
+      "ph": "/ˈhɒlədeɪ/",
+      "phonics": "ho-li-day",
+      "ex": "We have a holiday.",
+      "exzh": "我们有一个假期。"
+    },
+    {
+      "en": "game",
+      "zh": "游戏",
+      "ph": "/ɡeɪm/",
+      "phonics": "g-a-me",
+      "ex": "Let's play a game.",
+      "exzh": "我们玩个游戏吧。"
+    },
+    {
+      "en": "year",
+      "zh": "年",
+      "ph": "/jɪə(r)/",
+      "phonics": "y-ear",
+      "ex": "Happy New Year!",
+      "exzh": "新年快乐！"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "When is your birthday?",
+      "zh": "你的生日是什么时候？"
+    },
+    {
+      "en": "It's in May.",
+      "zh": "在五月。"
+    },
+    {
+      "en": "When is the sports meet?",
+      "zh": "运动会是什么时候？"
+    },
+    {
+      "en": "It's in March.",
+      "zh": "在三月。"
+    },
+    {
+      "en": "Is National Day in October?",
+      "zh": "国庆节在十月吗？"
+    },
+    {
+      "en": "Yes, we have a holiday. Happy New Year! Let's play a game.",
+      "zh": "是的，我们有一个假期。新年快乐！我们玩个游戏吧。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "月份首字母大写",
+      "desc": "十二个月份的单词首字母都要大写，如 January、February、December。",
+      "ex": "My birthday is in September."
+    },
+    {
+      "point": "When is...? 询问时间",
+      "desc": "When is + 活动 / 节日？用来询问某事的时间，用 in + 月份 来回答。",
+      "ex": "— When is the contest? — It's in April."
+    },
+    {
+      "point": "in + 月份 / 年份",
+      "desc": "表示“在几月”或“在哪一年”用介词 in。",
+      "ex": "We have a holiday in October."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的月份。",
+      "options": ["March", "May", "June"],
+      "answer": 0,
+      "audio": "March"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“九月”对应的单词。",
+      "options": ["September", "October", "November"],
+      "answer": 0,
+      "zh": "九月"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的单词。",
+      "options": ["December", "January", "July"],
+      "answer": 0,
+      "audio": "December"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“假日”对应的单词。",
+      "options": ["holiday", "game", "year"],
+      "answer": 0,
+      "zh": "假日"
+    }
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u6",
+  "title": "Unit 6 I’m going to study computer science.",
+  "subtitle": "将来打算 · 职业规划",
+  "words": [
+    {
+      "en": "grow",
+      "zh": "成长；长大",
+      "ph": "/ɡroʊ/",
+      "phonics": "g-r-o-w",
+      "ex": "I'm going to grow up to be a doctor.",
+      "exzh": "我长大要当医生。"
+    },
+    {
+      "en": "programmer",
+      "zh": "程序员",
+      "ph": "/ˈproʊɡræmər/",
+      "phonics": "pro-gram-mer",
+      "ex": "He wants to be a computer programmer.",
+      "exzh": "他想当一名计算机程序员。"
+    },
+    {
+      "en": "cook",
+      "zh": "厨师；烹饪",
+      "ph": "/kʊk/",
+      "phonics": "c-oo-k",
+      "ex": "My sister is going to be a cook.",
+      "exzh": "我妹妹打算当厨师。"
+    },
+    {
+      "en": "doctor",
+      "zh": "医生",
+      "ph": "/ˈdɑːktər/",
+      "phonics": "d-o-c-t-or",
+      "ex": "She is going to be a doctor.",
+      "exzh": "她打算当医生。"
+    },
+    {
+      "en": "engineer",
+      "zh": "工程师",
+      "ph": "/ˌendʒɪˈnɪr/",
+      "phonics": "en-gi-neer",
+      "ex": "He wants to be an engineer.",
+      "exzh": "他想当工程师。"
+    },
+    {
+      "en": "violinist",
+      "zh": "小提琴手",
+      "ph": "/ˌvaɪəˈlɪnɪst/",
+      "phonics": "vi-o-lin-ist",
+      "ex": "She is a talented violinist.",
+      "exzh": "她是有天赋的小提琴手。"
+    },
+    {
+      "en": "promise",
+      "zh": "承诺；保证",
+      "ph": "/ˈprɑːmɪs/",
+      "phonics": "pro-mise",
+      "ex": "I promise to study hard.",
+      "exzh": "我保证努力学习。"
+    },
+    {
+      "en": "beginning",
+      "zh": "开头；开始",
+      "ph": "/bɪˈɡɪnɪŋ/",
+      "phonics": "be-gi-nn-ing",
+      "ex": "At the beginning of the year.",
+      "exzh": "在年初。"
+    },
+    {
+      "en": "improve",
+      "zh": "改进；提高",
+      "ph": "/ɪmˈpruːv/",
+      "phonics": "im-pro-ve",
+      "ex": "I want to improve my English.",
+      "exzh": "我想提高我的英语。"
+    },
+    {
+      "en": "physical",
+      "zh": "身体的",
+      "ph": "/ˈfɪzɪkl/",
+      "phonics": "phy-si-cal",
+      "ex": "He does physical exercise daily.",
+      "exzh": "他每天做身体锻炼。"
+    },
+    {
+      "en": "pianist",
+      "zh": "钢琴家",
+      "ph": "/piˈænɪst/",
+      "phonics": "pi-a-nist",
+      "ex": "She wants to be a pianist.",
+      "exzh": "她想当钢琴家。"
+    },
+    {
+      "en": "scientist",
+      "zh": "科学家",
+      "ph": "/ˈsaɪəntɪst/",
+      "phonics": "sci-en-tist",
+      "ex": "He is going to be a scientist.",
+      "exzh": "他打算当科学家。"
+    },
+    {
+      "en": "pilot",
+      "zh": "飞行员",
+      "ph": "/ˈpaɪlət/",
+      "phonics": "pi-lot",
+      "ex": "My brother wants to be a pilot.",
+      "exzh": "我哥哥想当飞行员。"
+    },
+    {
+      "en": "driver",
+      "zh": "司机",
+      "ph": "/ˈdraɪvər/",
+      "phonics": "dri-ver",
+      "ex": "She is a taxi driver.",
+      "exzh": "她是一名出租车司机。"
+    },
+    {
+      "en": "college",
+      "zh": "大学；学院",
+      "ph": "/ˈkɑːlɪdʒ/",
+      "phonics": "co-lle-ge",
+      "ex": "I'm going to college next year.",
+      "exzh": "我明年上大学。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What do you want to be when you grow up?",
+      "zh": "你长大后想做什么？"
+    },
+    {
+      "en": "I'm going to be a computer programmer.",
+      "zh": "我打算当一名计算机程序员。"
+    },
+    {
+      "en": "How are you going to do that?",
+      "zh": "你打算怎么做？"
+    },
+    {
+      "en": "I'm going to study computer science.",
+      "zh": "我打算学习计算机科学。"
+    },
+    {
+      "en": "Where are you going to work?",
+      "zh": "你打算在哪里工作？"
+    },
+    {
+      "en": "I'm going to move to Shanghai.",
+      "zh": "我打算搬去上海。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "be going to 表打算",
+      "desc": "用 be going to + 动词原形 表示计划或打算做的事。",
+      "ex": "I'm going to study computer science."
+    },
+    {
+      "point": "询问未来职业",
+      "desc": "用 What do you want to be when you grow up? 询问职业理想。",
+      "ex": "What do you want to be when you grow up?"
+    },
+    {
+      "point": "询问实现方式",
+      "desc": "用 How are you going to do that? 询问打算如何实现。",
+      "ex": "How are you going to do that?"
+    },
+    {
+      "point": "一般将来时对比",
+      "desc": "be going to 表已有打算，will 表临时决定或预测。",
+      "ex": "I think it is going to rain."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I'm going to be a computer programmer.",
+      "question": "听到的是？",
+      "options": [
+        "我打算当一名计算机程序员。",
+        "我打算当一名工程师。",
+        "我打算当一名医生。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "工程师",
+      "question": "“工程师”的英文是？",
+      "options": [
+        "engineer",
+        "violinist",
+        "pianist"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "承诺",
+      "question": "“承诺”的英文是？",
+      "options": [
+        "promise",
+        "beginning",
+        "physical"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I want to improve my English.",
+      "question": "听到的是？",
+      "options": [
+        "我想提高我的英语。",
+        "我想学习计算机科学。",
+        "我想当一名科学家。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "飞行员",
+      "question": "“飞行员”的英文是？",
+      "options": [
+        "pilot",
+        "driver",
+        "cook"
+      ],
+      "answer": 0
+    }
+  ]
+}

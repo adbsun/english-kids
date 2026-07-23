@@ -1,0 +1,159 @@
+{
+  "book": "p4b",
+  "unit": "u4",
+  "title": "Unit 4 At the farm",
+  "subtitle": "农场 · 蔬菜 · 动物",
+  "words": [
+    {
+      "en": "tomato",
+      "zh": "西红柿",
+      "ph": "/təˈmɑːtəʊ/",
+      "phonics": "to-ma-to",
+      "ex": "I like tomatoes.",
+      "exzh": "我喜欢西红柿。"
+    },
+    {
+      "en": "potato",
+      "zh": "土豆",
+      "ph": "/pəˈteɪtəʊ/",
+      "phonics": "po-ta-to",
+      "ex": "These are potatoes.",
+      "exzh": "这些是土豆。"
+    },
+    {
+      "en": "green beans",
+      "zh": "四季豆",
+      "ph": "/ɡriːn biːnz/",
+      "phonics": "g-ree-n beans",
+      "ex": "I eat green beans.",
+      "exzh": "我吃四季豆。"
+    },
+    {
+      "en": "carrot",
+      "zh": "胡萝卜",
+      "ph": "/ˈkærət/",
+      "phonics": "ca-rr-ot",
+      "ex": "The carrot is orange.",
+      "exzh": "胡萝卜是橙色的。"
+    },
+    {
+      "en": "horse",
+      "zh": "马",
+      "ph": "/hɔːs/",
+      "phonics": "h-or-se",
+      "ex": "The horse is big.",
+      "exzh": "这匹马很大。"
+    },
+    {
+      "en": "cow",
+      "zh": "奶牛",
+      "ph": "/kaʊ/",
+      "phonics": "c-ow",
+      "ex": "The cow is black and white.",
+      "exzh": "这头牛是黑白相间的。"
+    },
+    {
+      "en": "sheep",
+      "zh": "绵羊",
+      "ph": "/ʃiːp/",
+      "phonics": "sh-ee-p",
+      "ex": "These are sheep.",
+      "exzh": "这些是绵羊。"
+    },
+    {
+      "en": "hen",
+      "zh": "母鸡",
+      "ph": "/hen/",
+      "phonics": "h-e-n",
+      "ex": "The hen is small.",
+      "exzh": "这只母鸡很小。"
+    },
+    {
+      "en": "these",
+      "zh": "这些",
+      "ph": "/ðiːz/",
+      "phonics": "th-ee-se",
+      "ex": "These are apples.",
+      "exzh": "这些是苹果。"
+    },
+    {
+      "en": "those",
+      "zh": "那些",
+      "ph": "/ðəʊz/",
+      "phonics": "th-o-se",
+      "ex": "Those are oranges.",
+      "exzh": "那些是橘子。"
+    },
+    {
+      "en": "animal",
+      "zh": "动物",
+      "ph": "/ˈænɪml/",
+      "phonics": "a-ni-mal",
+      "ex": "I love animals.",
+      "exzh": "我爱动物。"
+    },
+    {
+      "en": "farm",
+      "zh": "农场",
+      "ph": "/fɑːm/",
+      "phonics": "f-ar-m",
+      "ex": "This is a farm.",
+      "exzh": "这是一个农场。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Welcome to the farm!", "zh": "欢迎来到农场！" },
+    { "en": "What are these?", "zh": "这些是什么？" },
+    { "en": "They are tomatoes.", "zh": "它们是西红柿。" },
+    { "en": "What are those?", "zh": "那些是什么？" },
+    { "en": "They are horses.", "zh": "它们是马。" },
+    { "en": "I love animals!", "zh": "我喜欢动物！" }
+  ],
+  "grammar": [
+    {
+      "point": "these / those 指示代词",
+      "desc": "these 这些（近处），those 那些（远处），用来指代复数的人或物。",
+      "ex": "These are carrots. Those are cows."
+    },
+    {
+      "point": "What are these / those?",
+      "desc": "用 What are these? 询问近处的复数物品，What are those? 询问远处的，用 They are + 名词复数 回答。",
+      "ex": "— What are those? — They are sheep."
+    },
+    {
+      "point": "名词复数变化",
+      "desc": "tomato → tomatoes, potato → potatoes（加 es），sheep 单复数同形，注意正确形式。",
+      "ex": "Green beans are long. 四季豆很长。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["tomato", "potato", "carrot"],
+      "answer": 1,
+      "audio": "potato"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：绵羊",
+      "options": ["sheep", "horse", "cow"],
+      "answer": 0,
+      "zh": "绵羊"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["these", "those", "hen"],
+      "answer": 1,
+      "audio": "those"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：农场",
+      "options": ["farm", "animal", "green beans"],
+      "answer": 0,
+      "zh": "农场"
+    }
+  ]
+}

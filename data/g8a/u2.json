@@ -1,0 +1,236 @@
+{
+  "book": "g8a",
+  "unit": "u2",
+  "title": "Unit 2 How often do you exercise?",
+  "subtitle": "频率 · 习惯 · 健康",
+  "words": [
+    {
+      "en": "housework",
+      "zh": "家务",
+      "ph": "/ˈhaʊswɜːk/",
+      "phonics": "house-work",
+      "ex": "I do housework.",
+      "exzh": "我做家务。"
+    },
+    {
+      "en": "hardly",
+      "zh": "几乎不",
+      "ph": "/ˈhɑːdli/",
+      "phonics": "ha-rd-ly",
+      "ex": "I hardly ever watch TV.",
+      "exzh": "我几乎从不看电视。"
+    },
+    {
+      "en": "ever",
+      "zh": "曾经",
+      "ph": "/ˈevə(r)/",
+      "phonics": "e-ver",
+      "ex": "Do you ever exercise?",
+      "exzh": "你锻炼过吗？"
+    },
+    {
+      "en": "once",
+      "zh": "一次",
+      "ph": "/wʌns/",
+      "phonics": "o-n-ce",
+      "ex": "Once a week.",
+      "exzh": "一周一次。"
+    },
+    {
+      "en": "twice",
+      "zh": "两次",
+      "ph": "/twaɪs/",
+      "phonics": "t-w-i-ce",
+      "ex": "Twice a month.",
+      "exzh": "一个月两次。"
+    },
+    {
+      "en": "Internet",
+      "zh": "互联网",
+      "ph": "/ˈɪntənet/",
+      "phonics": "In-ter-net",
+      "ex": "I use the Internet.",
+      "exzh": "我上网。"
+    },
+    {
+      "en": "program",
+      "zh": "节目",
+      "ph": "/ˈprəʊɡræm/",
+      "phonics": "pro-gram",
+      "ex": "I watch a program.",
+      "exzh": "我看一个节目。"
+    },
+    {
+      "en": "swing",
+      "zh": "摇摆",
+      "ph": "/swɪŋ/",
+      "phonics": "s-w-i-ng",
+      "ex": "Swing dance.",
+      "exzh": "摇摆舞。"
+    },
+    {
+      "en": "maybe",
+      "zh": "也许",
+      "ph": "/ˈmeɪbi/",
+      "phonics": "ma-y-be",
+      "ex": "Maybe later.",
+      "exzh": "也许晚点。"
+    },
+    {
+      "en": "least",
+      "zh": "最少",
+      "ph": "/liːst/",
+      "phonics": "l-ee-s-t",
+      "ex": "At least.",
+      "exzh": "至少。"
+    },
+    {
+      "en": "junk",
+      "zh": "无用的",
+      "ph": "/dʒʌŋk/",
+      "phonics": "j-u-n-k",
+      "ex": "Junk food.",
+      "exzh": "垃圾食品。"
+    },
+    {
+      "en": "coffee",
+      "zh": "咖啡",
+      "ph": "/ˈkɒfi/",
+      "phonics": "co-ffee",
+      "ex": "I drink coffee.",
+      "exzh": "我喝咖啡。"
+    },
+    {
+      "en": "health",
+      "zh": "健康",
+      "ph": "/helθ/",
+      "phonics": "h-ea-l-th",
+      "ex": "Health is important.",
+      "exzh": "健康很重要。"
+    },
+    {
+      "en": "percent",
+      "zh": "百分之",
+      "ph": "/pəˈsent/",
+      "phonics": "per-cent",
+      "ex": "Fifty percent.",
+      "exzh": "百分之五十。"
+    },
+    {
+      "en": "online",
+      "zh": "在线的",
+      "ph": "/ˌɒnˈlaɪn/",
+      "phonics": "on-line",
+      "ex": "Shop online.",
+      "exzh": "网上购物。"
+    },
+    {
+      "en": "television",
+      "zh": "电视",
+      "ph": "/ˈtelɪvɪʒn/",
+      "phonics": "te-le-vi-sion",
+      "ex": "Watch television.",
+      "exzh": "看电视。"
+    },
+    {
+      "en": "although",
+      "zh": "虽然",
+      "ph": "/ɔːlˈðəʊ/",
+      "phonics": "al-th-ough",
+      "ex": "Although it is late.",
+      "exzh": "虽然很晚了。"
+    },
+    {
+      "en": "mind",
+      "zh": "介意",
+      "ph": "/maɪnd/",
+      "phonics": "m-i-nd",
+      "ex": "Mind your health.",
+      "exzh": "注意你的健康。"
+    },
+    {
+      "en": "body",
+      "zh": "身体",
+      "ph": "/ˈbɒdi/",
+      "phonics": "bo-dy",
+      "ex": "Exercise your body.",
+      "exzh": "锻炼身体。"
+    },
+    {
+      "en": "together",
+      "zh": "一起",
+      "ph": "/təˈɡeðə(r)/",
+      "phonics": "to-ge-ther",
+      "ex": "We play together.",
+      "exzh": "我们一起玩。"
+    }
+  ],
+  "dialogue": [
+    { "en": "How often do you exercise?", "zh": "你多久锻炼一次？" },
+    { "en": "I exercise twice a week.", "zh": "我一周锻炼两次。" },
+    { "en": "Do you ever eat junk food?", "zh": "你吃过垃圾食品吗？" },
+    { "en": "Hardly ever! I want to keep healthy.", "zh": "几乎从不！我想保持健康。" },
+    { "en": "How often do you use the Internet?", "zh": "你多久上一次网？" },
+    { "en": "Maybe once a day, but I watch television at least an hour.", "zh": "也许每天一次，但我至少看一个小时的电视。" },
+    { "en": "Although you are busy, health is important.", "zh": "虽然你很忙，健康很重要。" }
+  ],
+  "grammar": [
+    {
+      "point": "询问频率 How often ...?",
+      "desc": "How often 用来询问动作发生的频率，回答常用 once/twice a week、every day、hardly ever 等频率表达。",
+      "ex": "How often do you exercise? Twice a week."
+    },
+    {
+      "point": "频度副词 hardly / ever / never 等",
+      "desc": "hardly ever（几乎从不）、ever（曾经）、never（从不）表示频率的高低，常置于实义动词前。",
+      "ex": "I hardly ever watch TV. Do you ever eat junk food?"
+    },
+    {
+      "point": "次数表达 once / twice / 基数词+times",
+      "desc": "一次用 once，两次用 twice，三次及以上用 基数词+times（如 three times），后接 a week/month/day 等时间单位。",
+      "ex": "Once a week. Twice a month. Three times a day."
+    },
+    {
+      "point": "让步状语从句 although",
+      "desc": "although 意为\"虽然、尽管\"，引导让步状语从句，注意英语中 although 不与 but 连用。",
+      "ex": "Although it is late, I exercise. Although busy, health is important."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的问句",
+      "options": ["How often do you exercise?", "How often do you watch TV?", "What do you do?"],
+      "answer": 0,
+      "audio": "How often do you exercise?"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 hardly 的中文意思",
+      "options": ["几乎不", "曾经", "也许"],
+      "answer": 0,
+      "zh": "hardly"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择正确译文",
+      "options": ["我一周锻炼一次。", "我一周锻炼两次。", "我每月锻炼两次。"],
+      "answer": 1,
+      "audio": "I exercise twice a week."
+    },
+    {
+      "type": "choose_word",
+      "question": "选出 percent 的中文意思",
+      "options": ["百分之", "健康", "在线"],
+      "answer": 0,
+      "zh": "percent"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选择你听到的句子",
+      "options": ["I often eat junk food.", "I hardly ever eat junk food.", "I never drink coffee."],
+      "answer": 1,
+      "audio": "I hardly ever eat junk food."
+    }
+  ]
+}

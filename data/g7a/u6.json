@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "u6",
+  "title": "Unit 6 Do you like bananas?",
+  "subtitle": "食物与三餐 · 喜好表达 · 可数不可数",
+  "words": [
+    { "en": "banana", "zh": "香蕉", "ph": "/bəˈnɑːnə/", "phonics": "b-a-na-na", "ex": "I like bananas.", "exzh": "我喜欢香蕉。" },
+    { "en": "hamburger", "zh": "汉堡包", "ph": "/ˈhæmbɜːɡə(r)/", "phonics": "h-a-m-bur-ger", "ex": "He eats a hamburger.", "exzh": "他吃一个汉堡包。" },
+    { "en": "tomato", "zh": "西红柿", "ph": "/təˈmɑːtəʊ/", "phonics": "t-o-ma-to", "ex": "I don't like tomatoes.", "exzh": "我不喜欢西红柿。" },
+    { "en": "ice-cream", "zh": "冰淇淋", "ph": "/ˈaɪs kriːm/", "phonics": "i-ce c-r-ee-m", "ex": "She wants ice-cream.", "exzh": "她想要冰淇淋。" },
+    { "en": "salad", "zh": "沙拉", "ph": "/ˈsæləd/", "phonics": "s-a-la-d", "ex": "We have salad for lunch.", "exzh": "我们午餐吃沙拉。" },
+    { "en": "strawberry", "zh": "草莓", "ph": "/ˈstrɔːbəri/", "phonics": "s-tr-aw-be-rr-y", "ex": "Strawberries are red.", "exzh": "草莓是红色的。" },
+    { "en": "pear", "zh": "梨", "ph": "/peə(r)/", "phonics": "p-ear", "ex": "A pear is sweet.", "exzh": "梨是甜的。" },
+    { "en": "milk", "zh": "牛奶", "ph": "/mɪlk/", "phonics": "m-i-l-k", "ex": "I drink milk every day.", "exzh": "我每天喝牛奶。" },
+    { "en": "egg", "zh": "蛋", "ph": "/eɡ/", "phonics": "e-gg", "ex": "I have an egg for breakfast.", "exzh": "我早餐吃一个蛋。" },
+    { "en": "food", "zh": "食物", "ph": "/fuːd/", "phonics": "f-oo-d", "ex": "This food is healthy.", "exzh": "这食物很健康。" },
+    { "en": "apple", "zh": "苹果", "ph": "/ˈæpl/", "phonics": "a-pp-le", "ex": "An apple a day.", "exzh": "一天一苹果。" },
+    { "en": "bread", "zh": "面包", "ph": "/bred/", "phonics": "b-r-ea-d", "ex": "I like bread and milk.", "exzh": "我喜欢面包和牛奶。" },
+    { "en": "rice", "zh": "大米；米饭", "ph": "/raɪs/", "phonics": "r-i-ce", "ex": "We eat rice for dinner.", "exzh": "我们晚餐吃米饭。" },
+    { "en": "chicken", "zh": "鸡肉", "ph": "/ˈtʃɪkɪn/", "phonics": "ch-i-ck-e-n", "ex": "I like chicken.", "exzh": "我喜欢鸡肉。" },
+    { "en": "sure", "zh": "当然；肯定", "ph": "/ʃʊə(r)/", "phonics": "sh-u-re", "ex": "Sure, I'd love to.", "exzh": "当然，我很乐意。" }
+  ],
+  "dialogue": [
+    { "en": "Do you like bananas?", "zh": "你喜欢香蕉吗？" },
+    { "en": "Yes, I do.", "zh": "是的，我喜欢。" },
+    { "en": "Do you like salad?", "zh": "你喜欢沙拉吗？" },
+    { "en": "No, I don't. I like hamburgers.", "zh": "不，我不喜欢。我喜欢汉堡包。" },
+    { "en": "Does he like tomatoes?", "zh": "他喜欢西红柿吗？" },
+    { "en": "Yes, he does.", "zh": "是的，他喜欢。" },
+    { "en": "Let's have some ice-cream!", "zh": "我们吃些冰淇淋吧！" }
+  ],
+  "grammar": [
+    { "point": "like 的一般疑问", "desc": "用 Do you like...? 询问喜好，用 Yes, I do. / No, I don't. 回答。", "ex": "Do you like pears? No, I don't." },
+    { "point": "第三人称 likes", "desc": "第三人称单数用 Does he like...? 提问。", "ex": "Does she like milk? Yes, she does." },
+    { "point": "可数与不可数", "desc": "banana、egg 可数，milk、bread、rice 不可数，不可数名词无复数、不用 a。", "ex": "I like milk and bread." },
+    { "point": "some 用于邀请", "desc": "Let's have some + 食物 提建议。", "ex": "Let's have some chicken." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Do you like bananas?", "question": "听到的是？", "options": ["你喜欢香蕉吗？", "你喜欢苹果吗？", "你喜欢梨吗？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "I like hamburgers.", "question": "听到的是？", "options": ["我喜欢汉堡包。", "我喜欢沙拉。", "我喜欢草莓。"], "answer": 0 },
+    { "type": "choose_word", "zh": "草莓", "question": "“草莓”的英文是？", "options": ["strawberry", "straw", "story"], "answer": 0 },
+    { "type": "choose_word", "zh": "牛奶", "question": "“牛奶”的英文是？", "options": ["milk", "meal", "mile"], "answer": 0 },
+    { "type": "choose_word", "zh": "汉堡包", "question": "“汉堡包”的英文是？", "options": ["hamburger", "honey", "hammer"], "answer": 0 }
+  ]
+}

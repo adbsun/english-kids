@@ -1,0 +1,189 @@
+{
+  "book": "p6b",
+  "unit": "u1",
+  "title": "Unit 1 How tall are you?",
+  "subtitle": "比较级 · 身高 · 体重",
+  "words": [
+    {
+      "en": "taller",
+      "zh": "更高的",
+      "ph": "/ˈtɔːlə(r)/",
+      "phonics": "tal-ler",
+      "ex": "He is taller than me.",
+      "exzh": "他比我高。"
+    },
+    {
+      "en": "shorter",
+      "zh": "更矮的",
+      "ph": "/ˈʃɔːtə(r)/",
+      "phonics": "sh-or-ter",
+      "ex": "She is shorter.",
+      "exzh": "她更矮。"
+    },
+    {
+      "en": "longer",
+      "zh": "更长的",
+      "ph": "/ˈlɒŋɡə(r)/",
+      "phonics": "lo-ng-er",
+      "ex": "The tail is longer.",
+      "exzh": "尾巴更长。"
+    },
+    {
+      "en": "older",
+      "zh": "更年长的",
+      "ph": "/ˈəʊldə(r)/",
+      "phonics": "ol-der",
+      "ex": "I am older.",
+      "exzh": "我更大。"
+    },
+    {
+      "en": "younger",
+      "zh": "更年轻的",
+      "ph": "/ˈjʌŋɡə(r)/",
+      "phonics": "y-ou-ng-er",
+      "ex": "My sister is younger.",
+      "exzh": "我妹妹更小。"
+    },
+    {
+      "en": "stronger",
+      "zh": "更强壮的",
+      "ph": "/ˈstrɒŋɡə(r)/",
+      "phonics": "stro-ng-er",
+      "ex": "He is stronger.",
+      "exzh": "他更强壮。"
+    },
+    {
+      "en": "thinner",
+      "zh": "更瘦的",
+      "ph": "/ˈθɪnə(r)/",
+      "phonics": "thi-n-ner",
+      "ex": "She is thinner.",
+      "exzh": "她更瘦。"
+    },
+    {
+      "en": "heavier",
+      "zh": "更重的",
+      "ph": "/ˈheviə(r)/",
+      "phonics": "hea-vi-er",
+      "ex": "The elephant is heavier.",
+      "exzh": "大象更重。"
+    },
+    {
+      "en": "bigger",
+      "zh": "更大的",
+      "ph": "/ˈbɪɡə(r)/",
+      "phonics": "bi-gg-er",
+      "ex": "The sun is bigger.",
+      "exzh": "太阳更大。"
+    },
+    {
+      "en": "smaller",
+      "zh": "更小的",
+      "ph": "/ˈsmɔːlə(r)/",
+      "phonics": "smal-ler",
+      "ex": "The bird is smaller.",
+      "exzh": "鸟更小。"
+    },
+    {
+      "en": "become",
+      "zh": "变成",
+      "ph": "/bɪˈkʌm/",
+      "phonics": "be-come",
+      "ex": "I become tall.",
+      "exzh": "我长高了。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "That is the tallest dinosaur in this hall.",
+      "zh": "那是这个厅里最高的恐龙。"
+    },
+    {
+      "en": "Yes, it is. How tall is it?",
+      "zh": "是的。它有多高？"
+    },
+    {
+      "en": "Maybe 4 metres.",
+      "zh": "可能有4米。"
+    },
+    {
+      "en": "Wow! It is taller than both of us together.",
+      "zh": "哇！它比我们俩加起来还高。"
+    },
+    {
+      "en": "Look! There are more dinosaurs over there!",
+      "zh": "看！那边还有更多的恐龙！"
+    },
+    {
+      "en": "How tall are you?",
+      "zh": "你有多高？"
+    },
+    {
+      "en": "I am 1.65 metres.",
+      "zh": "我身高1.65米。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "比较级",
+      "desc": "形容词 + er 构成比较级，表示更……",
+      "ex": "He is taller than me."
+    },
+    {
+      "point": "than 比较",
+      "desc": "用 A + 比较级 + than + B 比较两者。",
+      "ex": "I am older than you."
+    },
+    {
+      "point": "身高询问",
+      "desc": "用 How tall are you? 问身高。",
+      "ex": "How tall are you?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "He is taller than me.",
+      "question": "听到的是？",
+      "options": [
+        "他比我高。",
+        "他比我矮。",
+        "他更强壮。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "更重的",
+      "question": "“更重的”的英文是？",
+      "options": [
+        "heavier",
+        "thinner",
+        "smaller"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "更年轻的",
+      "question": "“更年轻的”的英文是？",
+      "options": [
+        "younger",
+        "older",
+        "stronger"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "How tall are you?",
+      "question": "听到的是？",
+      "options": [
+        "你有多高？",
+        "你多大？",
+        "你多重？"
+      ],
+      "answer": 0
+    }
+  ]
+}

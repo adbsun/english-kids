@@ -1,0 +1,37 @@
+{
+  "book": "p3a",
+  "unit": "u2",
+  "title": "Unit 2 Colours",
+  "subtitle": "颜色 · 介绍他人 · 问候",
+  "words": [
+    { "en": "red", "zh": "红色", "ph": "/red/", "phonics": "r-e-d", "ex": "I see red.", "exzh": "我看见红色。" },
+    { "en": "yellow", "zh": "黄色", "ph": "/ˈjeloʊ/", "phonics": "y-e-ll-ow", "ex": "The banana is yellow.", "exzh": "香蕉是黄色的。" },
+    { "en": "green", "zh": "绿色", "ph": "/ɡriːn/", "phonics": "g-r-ee-n", "ex": "The grass is green.", "exzh": "草是绿色的。" },
+    { "en": "blue", "zh": "蓝色", "ph": "/bluː/", "phonics": "b-l-ue", "ex": "The sky is blue.", "exzh": "天空是蓝色的。" },
+    { "en": "black", "zh": "黑色", "ph": "/blæk/", "phonics": "b-l-a-ck", "ex": "My cat is black.", "exzh": "我的猫是黑色的。" },
+    { "en": "brown", "zh": "棕色", "ph": "/braʊn/", "phonics": "b-r-own", "ex": "Colour it brown!", "exzh": "把它涂成棕色！" },
+    { "en": "white", "zh": "白色", "ph": "/waɪt/", "phonics": "wh-i-te", "ex": "The snow is white.", "exzh": "雪是白色的。" },
+    { "en": "orange", "zh": "橙色", "ph": "/ˈɔːrɪndʒ/", "phonics": "o-range", "ex": "I like orange.", "exzh": "我喜欢橙色。" },
+    { "en": "OK", "zh": "好；行", "ph": "/oʊ ˈkeɪ/", "phonics": "o-k", "ex": "OK, let's go!", "exzh": "好，我们走！" },
+    { "en": "mum", "zh": "妈妈", "ph": "/mʌm/", "phonics": "m-u-m", "ex": "Hi, Mum!", "exzh": "嗨，妈妈！" }
+  ],
+  "dialogue": [
+    { "en": "Mr Jones, this is Miss Green.", "zh": "琼斯先生，这是格林小姐。" },
+    { "en": "Good morning, Miss Green.", "zh": "早上好，格林小姐。" },
+    { "en": "Good afternoon.", "zh": "下午好。" },
+    { "en": "Nice to meet you.", "zh": "很高兴认识你。" },
+    { "en": "Colour it brown!", "zh": "把它涂成棕色！" },
+    { "en": "OK!", "zh": "好的！" }
+  ],
+  "grammar": [
+    { "point": "介绍他人", "desc": "用 This is + 人名 介绍别人。", "ex": "This is Miss Green." },
+    { "point": "时间问候", "desc": "上午用 Good morning，下午用 Good afternoon。", "ex": "Good morning. / Good afternoon." },
+    { "point": "颜色词", "desc": "颜色词直接放在 be 动词后。", "ex": "It is red." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Good morning, Miss Green.", "question": "听到的是？", "options": ["早上好，格林小姐。", "下午好。", "晚上好。"], "answer": 0 },
+    { "type": "listen_choose", "audio": "Colour it brown!", "question": "听到的是？", "options": ["把它涂成红色！", "把它涂成棕色！", "把它涂成蓝色！"], "answer": 1 },
+    { "type": "choose_word", "zh": "蓝色", "question": "“蓝色”的英文是？", "options": ["black", "blue", "brown"], "answer": 1 },
+    { "type": "choose_word", "zh": "橙色", "question": "“橙色”的英文是？", "options": ["orange", "green", "white"], "answer": 0 }
+  ]
+}

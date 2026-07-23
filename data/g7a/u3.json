@@ -1,0 +1,45 @@
+{
+  "book": "g7a",
+  "unit": "u3",
+  "title": "Unit 3 Is this your pencil?",
+  "subtitle": "学习用品 · 物主代词 · 借物问询",
+  "words": [
+    { "en": "pencil", "zh": "铅笔", "ph": "/ˈpensl/", "phonics": "p-e-n-cil", "ex": "This is my pencil.", "exzh": "这是我的铅笔。" },
+    { "en": "book", "zh": "书", "ph": "/bʊk/", "phonics": "b-oo-k", "ex": "I like this book.", "exzh": "我喜欢这本书。" },
+    { "en": "eraser", "zh": "橡皮", "ph": "/ɪˈreɪzə(r)/", "phonics": "e-ra-ser", "ex": "Is this your eraser?", "exzh": "这是你的橡皮吗？" },
+    { "en": "box", "zh": "箱；盒", "ph": "/bɒks/", "phonics": "b-o-x", "ex": "It is in the box.", "exzh": "它在盒子里。" },
+    { "en": "schoolbag", "zh": "书包", "ph": "/ˈskuːlbæɡ/", "phonics": "s-ch-ool-b-a-g", "ex": "My schoolbag is red.", "exzh": "我的书包是红色的。" },
+    { "en": "dictionary", "zh": "词典；字典", "ph": "/ˈdɪkʃənri/", "phonics": "d-i-c-tio-na-ry", "ex": "I have an English dictionary.", "exzh": "我有一本英语词典。" },
+    { "en": "his", "zh": "他的", "ph": "/hɪz/", "phonics": "h-i-s", "ex": "This is his pen.", "exzh": "这是他的钢笔。" },
+    { "en": "hers", "zh": "她的", "ph": "/hɜːz/", "phonics": "h-er-s", "ex": "The ruler is hers.", "exzh": "这把尺子是她的。" },
+    { "en": "teacher", "zh": "老师", "ph": "/ˈtiːtʃə(r)/", "phonics": "t-ea-ch-er", "ex": "Our teacher is kind.", "exzh": "我们的老师很和蔼。" },
+    { "en": "mine", "zh": "我的", "ph": "/maɪn/", "phonics": "m-i-ne", "ex": "The book is mine.", "exzh": "这本书是我的。" },
+    { "en": "pen", "zh": "钢笔", "ph": "/pen/", "phonics": "p-e-n", "ex": "He has a blue pen.", "exzh": "他有一支蓝色钢笔。" },
+    { "en": "ruler", "zh": "尺子", "ph": "/ˈruːlə(r)/", "phonics": "r-u-ler", "ex": "Where is my ruler?", "exzh": "我的尺子在哪里？" },
+    { "en": "excuse", "zh": "原谅；宽恕", "ph": "/ɪkˈskjuːz/", "phonics": "e-x-cu-se", "ex": "Excuse me, is this yours?", "exzh": "打扰一下，这是你的吗？" },
+    { "en": "me", "zh": "我（宾格）", "ph": "/miː/", "phonics": "m-e", "ex": "Please help me.", "exzh": "请帮帮我。" },
+    { "en": "thank", "zh": "感谢；谢谢", "ph": "/θæŋk/", "phonics": "th-a-n-k", "ex": "Thank you for your book.", "exzh": "谢谢你的书。" }
+  ],
+  "dialogue": [
+    { "en": "Excuse me, is this your pencil?", "zh": "打扰一下，这是你的铅笔吗？" },
+    { "en": "No, it isn't. It's hers.", "zh": "不，不是。它是她的。" },
+    { "en": "Is that your schoolbag?", "zh": "那是你的书包吗？" },
+    { "en": "Yes, it is. It's mine.", "zh": "是的，它是。它是我的。" },
+    { "en": "Are these your books?", "zh": "这些是你的书吗？" },
+    { "en": "No, they are his.", "zh": "不，它们是他的。" },
+    { "en": "Thank you for your help.", "zh": "谢谢你的帮助。" }
+  ],
+  "grammar": [
+    { "point": "指示代词问句", "desc": "用 Is this / that...? 询问单数物品归属，用 Yes, it is. / No, it isn't. 回答。", "ex": "Is this your eraser? No, it isn't." },
+    { "point": "名词性物主代词", "desc": "mine / his / hers 单独使用，相当于 形容词性物主代词 + 名词。", "ex": "The pen is mine." },
+    { "point": "复数问句", "desc": "用 Are these / those...? 询问复数物品，用 they 回答。", "ex": "Are those your books? Yes, they are." },
+    { "point": "Excuse me", "desc": "借问、打扰他人时用 Excuse me 开头。", "ex": "Excuse me, is this yours?" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Is this your pencil?", "question": "听到的是？", "options": ["这是你的铅笔吗？", "那是你的书包吗？", "这是你的书吗？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "It is mine.", "question": "听到的是？", "options": ["它是他的。", "它是我的。", "它是她的。"], "answer": 1 },
+    { "type": "choose_word", "zh": "词典；字典", "question": "“词典”的英文是？", "options": ["dictionary", "document", "dinner"], "answer": 0 },
+    { "type": "choose_word", "zh": "她的", "question": "“她的”的英文是？", "options": ["hers", "his", "her"], "answer": 0 },
+    { "type": "choose_word", "zh": "书包", "question": "“书包”的英文是？", "options": ["schoolbag", "school", "bag"], "answer": 0 }
+  ]
+}

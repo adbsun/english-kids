@@ -1,0 +1,261 @@
+{
+  "book": "g9",
+  "unit": "u1",
+  "title": "Unit 1 How can we become good learners?",
+  "subtitle": "学习 · 方法 · 策略",
+  "words": [
+    {
+      "en": "textbook",
+      "zh": "课本",
+      "ph": "/ˈtekstbʊk/",
+      "phonics": "te-xt-book",
+      "ex": "I read a textbook.",
+      "exzh": "我读课本。"
+    },
+    {
+      "en": "conversation",
+      "zh": "对话",
+      "ph": "/ˌkɒnvəˈseɪʃn/",
+      "phonics": "con-ver-sa-tion",
+      "ex": "We have a conversation.",
+      "exzh": "我们进行了一次对话。"
+    },
+    {
+      "en": "aloud",
+      "zh": "大声地",
+      "ph": "/əˈlaʊd/",
+      "phonics": "a-loud",
+      "ex": "Read aloud.",
+      "exzh": "大声读。"
+    },
+    {
+      "en": "pronunciation",
+      "zh": "发音",
+      "ph": "/prəˌnʌnsiˈeɪʃn/",
+      "phonics": "pro-nun-ci-a-tion",
+      "ex": "Your pronunciation is good.",
+      "exzh": "你的发音很好。"
+    },
+    {
+      "en": "sentence",
+      "zh": "句子",
+      "ph": "/ˈsentəns/",
+      "phonics": "se-nten-ce",
+      "ex": "Make a sentence.",
+      "exzh": "造一个句子。"
+    },
+    {
+      "en": "patient",
+      "zh": "有耐心的",
+      "ph": "/ˈpeɪʃnt/",
+      "phonics": "pa-ti-ent",
+      "ex": "Be patient.",
+      "exzh": "耐心点。"
+    },
+    {
+      "en": "expression",
+      "zh": "表达",
+      "ph": "/ɪkˈspreʃn/",
+      "phonics": "ex-pre-ssion",
+      "ex": "A new expression.",
+      "exzh": "一个新表达。"
+    },
+    {
+      "en": "discover",
+      "zh": "发现",
+      "ph": "/dɪˈskʌvə(r)/",
+      "phonics": "di-s-co-ver",
+      "ex": "I discover a secret.",
+      "exzh": "我发现了一个秘密。"
+    },
+    {
+      "en": "secret",
+      "zh": "秘密",
+      "ph": "/ˈsiːkrət/",
+      "phonics": "se-cret",
+      "ex": "It is a secret.",
+      "exzh": "这是个秘密。"
+    },
+    {
+      "en": "grammar",
+      "zh": "语法",
+      "ph": "/ˈɡræmə(r)/",
+      "phonics": "gra-m-mar",
+      "ex": "Grammar is hard.",
+      "exzh": "语法很难。"
+    },
+    {
+      "en": "repeat",
+      "zh": "重复",
+      "ph": "/rɪˈpiːt/",
+      "phonics": "re-peat",
+      "ex": "Repeat after me.",
+      "exzh": "跟我重复。"
+    },
+    {
+      "en": "note",
+      "zh": "笔记",
+      "ph": "/nəʊt/",
+      "phonics": "n-o-te",
+      "ex": "Take notes.",
+      "exzh": "记笔记。"
+    },
+    {
+      "en": "memorize",
+      "zh": "记住",
+      "ph": "/ˈmeməraɪz/",
+      "phonics": "me-mo-rize",
+      "ex": "Memorize the words.",
+      "exzh": "记住这些单词。"
+    },
+    {
+      "en": "pronounce",
+      "zh": "发音",
+      "ph": "/prəˈnaʊns/",
+      "phonics": "pro-nounce",
+      "ex": "Pronounce it well.",
+      "exzh": "把它读准。"
+    },
+    {
+      "en": "increase",
+      "zh": "增加",
+      "ph": "/ɪnˈkriːs/",
+      "phonics": "in-crease",
+      "ex": "Increase your speed.",
+      "exzh": "提高你的速度。"
+    },
+    {
+      "en": "speed",
+      "zh": "速度",
+      "ph": "/spiːd/",
+      "phonics": "sp-ee-d",
+      "ex": "Read with speed.",
+      "exzh": "快速阅读。"
+    },
+    {
+      "en": "attention",
+      "zh": "注意",
+      "ph": "/əˈtenʃn/",
+      "phonics": "a-tten-tion",
+      "ex": "Pay attention to it.",
+      "exzh": "注意它。"
+    },
+    {
+      "en": "review",
+      "zh": "复习",
+      "ph": "/rɪˈvjuː/",
+      "phonics": "re-view",
+      "ex": "Review your lessons.",
+      "exzh": "复习功课。"
+    },
+    {
+      "en": "knowledge",
+      "zh": "知识",
+      "ph": "/ˈnɒlɪdʒ/",
+      "phonics": "know-ledge",
+      "ex": "Knowledge is power.",
+      "exzh": "知识就是力量。"
+    },
+    {
+      "en": "wisely",
+      "zh": "明智地",
+      "ph": "/ˈwaɪzli/",
+      "phonics": "wi-se-ly",
+      "ex": "Use time wisely.",
+      "exzh": "明智地利用时间。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "How do you study for a test, Lily?",
+      "zh": "莉莉，你怎样准备考试？"
+    },
+    {
+      "en": "I study by making word cards.",
+      "zh": "我通过做单词卡来学习。"
+    },
+    {
+      "en": "Do you learn English by reading aloud?",
+      "zh": "你通过大声朗读来学英语吗？"
+    },
+    {
+      "en": "Yes, I do. It helps my pronunciation.",
+      "zh": "是的。它有助于我的发音。"
+    },
+    {
+      "en": "Have you ever practiced conversations with friends?",
+      "zh": "你曾和朋友练习对话吗？"
+    },
+    {
+      "en": "Oh, yes. It really improves my speaking skills.",
+      "zh": "哦，是的。这确实提高了我的口语能力。"
+    },
+    {
+      "en": "That is a good idea. I will try it too.",
+      "zh": "好主意。我也要试试。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "by + 方式",
+      "desc": "用 by + 动名词 表示学习方式。",
+      "ex": "I study by making word cards."
+    },
+    {
+      "point": "提高发音",
+      "desc": "用 read aloud / repeat 练习发音。",
+      "ex": "Reading aloud helps pronunciation."
+    },
+    {
+      "point": "学习策略",
+      "desc": "用 take notes / review 等方法高效学习。",
+      "ex": "Review your lessons often."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I study by making word cards.",
+      "question": "听到的是？",
+      "options": [
+        "我通过做单词卡学习。",
+        "我通过大声朗读学习。",
+        "我通过看电影学习。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "发音",
+      "question": "“发音”的英文是？",
+      "options": [
+        "pronunciation",
+        "grammar",
+        "knowledge"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "复习",
+      "question": "“复习”的英文是？",
+      "options": [
+        "review",
+        "repeat",
+        "note"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Read aloud, please.",
+      "question": "听到的是？",
+      "options": [
+        "请大声朗读。",
+        "请记笔记。",
+        "请跟我重复。"
+      ],
+      "answer": 0
+    }
+  ]
+}

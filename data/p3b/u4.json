@@ -1,0 +1,159 @@
+{
+  "book": "p3b",
+  "unit": "u4",
+  "title": "Unit 4 Where is my car?",
+  "subtitle": "方位 · 玩具 · 物品",
+  "words": [
+    {
+      "en": "on",
+      "zh": "在……上",
+      "ph": "/ɒn/",
+      "phonics": "o-n",
+      "ex": "The book is on the desk.",
+      "exzh": "书在桌子上。"
+    },
+    {
+      "en": "in",
+      "zh": "在……里",
+      "ph": "/ɪn/",
+      "phonics": "i-n",
+      "ex": "The cat is in the box.",
+      "exzh": "猫在盒子里。"
+    },
+    {
+      "en": "under",
+      "zh": "在……下",
+      "ph": "/ˈʌndə(r)/",
+      "phonics": "un-der",
+      "ex": "The ball is under the chair.",
+      "exzh": "球在椅子下面。"
+    },
+    {
+      "en": "chair",
+      "zh": "椅子",
+      "ph": "/tʃeə(r)/",
+      "phonics": "ch-air",
+      "ex": "Sit on the chair.",
+      "exzh": "坐在椅子上。"
+    },
+    {
+      "en": "desk",
+      "zh": "书桌",
+      "ph": "/desk/",
+      "phonics": "d-e-sk",
+      "ex": "This is my desk.",
+      "exzh": "这是我的书桌。"
+    },
+    {
+      "en": "cap",
+      "zh": "帽子",
+      "ph": "/kæp/",
+      "phonics": "c-a-p",
+      "ex": "I have a new cap.",
+      "exzh": "我有一顶新帽子。"
+    },
+    {
+      "en": "ball",
+      "zh": "球",
+      "ph": "/bɔːl/",
+      "phonics": "b-all",
+      "ex": "The ball is red.",
+      "exzh": "这个球是红色的。"
+    },
+    {
+      "en": "car",
+      "zh": "小汽车",
+      "ph": "/kɑː(r)/",
+      "phonics": "c-ar",
+      "ex": "Where is my car?",
+      "exzh": "我的小汽车在哪里？"
+    },
+    {
+      "en": "boat",
+      "zh": "小船",
+      "ph": "/bəʊt/",
+      "phonics": "b-oa-t",
+      "ex": "Row a boat.",
+      "exzh": "划船。"
+    },
+    {
+      "en": "map",
+      "zh": "地图",
+      "ph": "/mæp/",
+      "phonics": "m-a-p",
+      "ex": "This is a map.",
+      "exzh": "这是一张地图。"
+    },
+    {
+      "en": "toy",
+      "zh": "玩具",
+      "ph": "/tɔɪ/",
+      "phonics": "t-oy",
+      "ex": "I have a toy.",
+      "exzh": "我有一个玩具。"
+    },
+    {
+      "en": "box",
+      "zh": "盒子",
+      "ph": "/bɒks/",
+      "phonics": "b-o-x",
+      "ex": "It is in the box.",
+      "exzh": "它在盒子里。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Where is my car?", "zh": "我的小汽车在哪里？" },
+    { "en": "Is it on the desk?", "zh": "它在书桌上吗？" },
+    { "en": "No, it is under the chair.", "zh": "不，它在椅子下面。" },
+    { "en": "Where is the ball?", "zh": "球在哪里？" },
+    { "en": "It is in the box.", "zh": "它在盒子里。" },
+    { "en": "Let's play with the toy!", "zh": "我们玩玩具吧！" }
+  ],
+  "grammar": [
+    {
+      "point": "方位介词 in / on / under",
+      "desc": "in 在……里，on 在……上，under 在……下，用来表示物品的位置。",
+      "ex": "The cat is under the chair. 猫在椅子下面。"
+    },
+    {
+      "point": "Where is ...? 询问位置",
+      "desc": "用 Where is my + 物品? 询问某物在哪里，用 It is + 方位 回答。",
+      "ex": "— Where is my car? — It is on the desk."
+    },
+    {
+      "point": "Is it + 方位? 一般疑问句",
+      "desc": "用 Is it on the desk? 猜测位置，肯定回答 Yes, it is. 否定回答 No, it isn't.",
+      "ex": "— Is it in the box? — Yes, it is."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["on", "in", "under"],
+      "answer": 2,
+      "audio": "under"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：在……里",
+      "options": ["in", "on", "under"],
+      "answer": 0,
+      "zh": "在……里"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["car", "cap", "map"],
+      "answer": 0,
+      "audio": "car"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：盒子",
+      "options": ["toy", "box", "boat"],
+      "answer": 1,
+      "zh": "盒子"
+    }
+  ]
+}

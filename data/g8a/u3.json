@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u3",
+  "title": "Unit 3 I’m more outgoing than my sister.",
+  "subtitle": "比较级 · 性格描述",
+  "words": [
+    {
+      "en": "outgoing",
+      "zh": "外向的",
+      "ph": "/ˌaʊtˈɡoʊɪŋ/",
+      "phonics": "ou-t-g-o-i-ng",
+      "ex": "My sister is more outgoing than me.",
+      "exzh": "我妹妹比我更外向。"
+    },
+    {
+      "en": "better",
+      "zh": "更好的",
+      "ph": "/ˈbetər/",
+      "phonics": "b-e-tt-er",
+      "ex": "She sings better than her brother.",
+      "exzh": "她唱得比她弟弟好。"
+    },
+    {
+      "en": "loudly",
+      "zh": "大声地",
+      "ph": "/ˈlaʊdli/",
+      "phonics": "l-ou-d-l-y",
+      "ex": "Don't speak so loudly.",
+      "exzh": "别这么大声说话。"
+    },
+    {
+      "en": "quietly",
+      "zh": "安静地",
+      "ph": "/ˈkwaɪətli/",
+      "phonics": "qu-i-e-t-l-y",
+      "ex": "Please read quietly.",
+      "exzh": "请安静地读书。"
+    },
+    {
+      "en": "hard-working",
+      "zh": "勤奋的",
+      "ph": "/ˌhɑːrdˈwɜːrkɪŋ/",
+      "phonics": "h-a-r-d-w-or-k-i-ng",
+      "ex": "He is a hard-working student.",
+      "exzh": "他是一名勤奋的学生。"
+    },
+    {
+      "en": "competition",
+      "zh": "比赛；竞争",
+      "ph": "/ˌkɑːmpəˈtɪʃn/",
+      "phonics": "com-pe-ti-tion",
+      "ex": "We won the singing competition.",
+      "exzh": "我们赢了歌唱比赛。"
+    },
+    {
+      "en": "fantastic",
+      "zh": "极好的",
+      "ph": "/fænˈtæstɪk/",
+      "phonics": "fan-tas-tic",
+      "ex": "The show was fantastic!",
+      "exzh": "演出太棒了！"
+    },
+    {
+      "en": "which",
+      "zh": "哪一个",
+      "ph": "/wɪtʃ/",
+      "phonics": "wh-i-ch",
+      "ex": "Which one is yours?",
+      "exzh": "哪一个是你的？"
+    },
+    {
+      "en": "clearly",
+      "zh": "清晰地",
+      "ph": "/ˈklɪrli/",
+      "phonics": "c-l-ea-r-l-y",
+      "ex": "He speaks clearly.",
+      "exzh": "他说话很清楚。"
+    },
+    {
+      "en": "win",
+      "zh": "赢",
+      "ph": "/wɪn/",
+      "phonics": "w-i-n",
+      "ex": "Our team won the game.",
+      "exzh": "我们队赢了比赛。"
+    },
+    {
+      "en": "both",
+      "zh": "两个都",
+      "ph": "/boʊθ/",
+      "phonics": "b-o-th",
+      "ex": "Both of them are tall.",
+      "exzh": "他们两个都很高。"
+    },
+    {
+      "en": "though",
+      "zh": "虽然；然而",
+      "ph": "/ðoʊ/",
+      "phonics": "th-ou-gh",
+      "ex": "He is short, though he is strong.",
+      "exzh": "他很矮，不过他很壮。"
+    },
+    {
+      "en": "talented",
+      "zh": "有天赋的",
+      "ph": "/ˈtæləntɪd/",
+      "phonics": "ta-lent-ed",
+      "ex": "She is a talented dancer.",
+      "exzh": "她是有天赋的舞者。"
+    },
+    {
+      "en": "truly",
+      "zh": "真正地",
+      "ph": "/ˈtruːli/",
+      "phonics": "t-r-u-e-l-y",
+      "ex": "He is truly friendly.",
+      "exzh": "他真的很友好。"
+    },
+    {
+      "en": "serious",
+      "zh": "严肃的",
+      "ph": "/ˈsɪriəs/",
+      "phonics": "s-e-ri-ous",
+      "ex": "My friend is very serious.",
+      "exzh": "我的朋友很严肃。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "I'm more outgoing than my sister.",
+      "zh": "我比我妹妹更外向。"
+    },
+    {
+      "en": "My sister is quieter than me.",
+      "zh": "我妹妹比我更安静。"
+    },
+    {
+      "en": "Who is more hard-working?",
+      "zh": "谁更勤奋？"
+    },
+    {
+      "en": "Tina works as hard as Tara.",
+      "zh": "蒂娜和塔拉一样努力。"
+    },
+    {
+      "en": "Who sings better, you or your sister?",
+      "zh": "谁唱得更好，你还是你妹妹？"
+    },
+    {
+      "en": "My sister sings more clearly than me.",
+      "zh": "我妹妹比我唱得更清晰。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "形容词比较级规则变化",
+      "desc": "单音节词加 -er，如 tall→taller；多音节词前加 more，如 outgoing→more outgoing。",
+      "ex": "She is more outgoing than me."
+    },
+    {
+      "point": "比较级句型",
+      "desc": "用 A + be + 形容词比较级 + than + B 表示“A 比 B 更……”。",
+      "ex": "Tom is taller than Sam."
+    },
+    {
+      "point": "副词比较级",
+      "desc": "实义动词用副词比较级，如 speak more loudly / sing better。",
+      "ex": "He sings better than her."
+    },
+    {
+      "point": "as...as 同级比较",
+      "desc": "用 as + 形容词/副词原级 + as 表示“和……一样”。",
+      "ex": "Tina works as hard as Tara."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I'm more outgoing than my sister.",
+      "question": "听到的是？",
+      "options": [
+        "我比我妹妹更外向。",
+        "我比我妹妹更安静。",
+        "我妹妹比我更高。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "勤奋的",
+      "question": "“勤奋的”的英文是？",
+      "options": [
+        "hard-working",
+        "loudly",
+        "quietly"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "赢",
+      "question": "“赢”的英文是？",
+      "options": [
+        "win",
+        "which",
+        "better"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "She sings better than her brother.",
+      "question": "听到的是？",
+      "options": [
+        "她唱得比她弟弟好。",
+        "她唱得比她弟弟差。",
+        "她跳舞比她弟弟好。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "极好的",
+      "question": "“极好的”的英文是？",
+      "options": [
+        "fantastic",
+        "competition",
+        "clearly"
+      ],
+      "answer": 0
+    }
+  ]
+}

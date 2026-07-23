@@ -1,0 +1,151 @@
+{
+  "book": "p3b",
+  "unit": "u6",
+  "title": "Unit 6 How many?",
+  "subtitle": "数字 · 数量 · 问答",
+  "words": [
+    {
+      "en": "eleven",
+      "zh": "十一",
+      "ph": "/ɪˈlevn/",
+      "phonics": "e-le-ven",
+      "ex": "I have eleven crayons.",
+      "exzh": "我有十一支蜡笔。"
+    },
+    {
+      "en": "twelve",
+      "zh": "十二",
+      "ph": "/twelv/",
+      "phonics": "tw-e-l-ve",
+      "ex": "There are twelve.",
+      "exzh": "有十二个。"
+    },
+    {
+      "en": "thirteen",
+      "zh": "十三",
+      "ph": "/ˌθɜːˈtiːn/",
+      "phonics": "thir-teen",
+      "ex": "Thirteen boys.",
+      "exzh": "十三个男孩。"
+    },
+    {
+      "en": "fourteen",
+      "zh": "十四",
+      "ph": "/ˌfɔːˈtiːn/",
+      "phonics": "four-teen",
+      "ex": "Fourteen girls.",
+      "exzh": "十四个女孩。"
+    },
+    {
+      "en": "fifteen",
+      "zh": "十五",
+      "ph": "/ˌfɪfˈtiːn/",
+      "phonics": "fif-teen",
+      "ex": "Fifteen cars.",
+      "exzh": "十五辆小汽车。"
+    },
+    {
+      "en": "sixteen",
+      "zh": "十六",
+      "ph": "/ˌsɪksˈtiːn/",
+      "phonics": "six-teen",
+      "ex": "Sixteen kites.",
+      "exzh": "十六只风筝。"
+    },
+    {
+      "en": "seventeen",
+      "zh": "十七",
+      "ph": "/ˌsevnˈtiːn/",
+      "phonics": "se-ven-teen",
+      "ex": "Seventeen balls.",
+      "exzh": "十七个球。"
+    },
+    {
+      "en": "eighteen",
+      "zh": "十八",
+      "ph": "/ˌeɪˈtiːn/",
+      "phonics": "eigh-teen",
+      "ex": "Eighteen apples.",
+      "exzh": "十八个苹果。"
+    },
+    {
+      "en": "nineteen",
+      "zh": "十九",
+      "ph": "/ˌnaɪnˈtiːn/",
+      "phonics": "nine-teen",
+      "ex": "Nineteen books.",
+      "exzh": "十九本书。"
+    },
+    {
+      "en": "twenty",
+      "zh": "二十",
+      "ph": "/ˈtwenti/",
+      "phonics": "tw-en-ty",
+      "ex": "Twenty birds.",
+      "exzh": "二十只鸟。"
+    },
+    {
+      "en": "kite",
+      "zh": "风筝",
+      "ph": "/kaɪt/",
+      "phonics": "k-i-te",
+      "ex": "I see a kite.",
+      "exzh": "我看见一只风筝。"
+    }
+  ],
+  "dialogue": [
+    { "en": "How many kites do you see?", "zh": "你看见多少只风筝？" },
+    { "en": "I see twelve.", "zh": "我看见十二只。" },
+    { "en": "How many crayons do you have?", "zh": "你有多少支蜡笔？" },
+    { "en": "I have sixteen.", "zh": "我有十六支。" },
+    { "en": "How many cars?", "zh": "多少辆小汽车？" },
+    { "en": "Twenty!", "zh": "二十辆！" }
+  ],
+  "grammar": [
+    {
+      "point": "How many ...? 询问数量",
+      "desc": "用 How many + 名词复数? 询问数量，用 I see / I have + 数字 回答。",
+      "ex": "— How many books? — Twenty."
+    },
+    {
+      "point": "11–20 的数字",
+      "desc": "eleven 十一, twelve 十二，13–19 多为 基数词 + teen，twenty 二十。",
+      "ex": "thirteen 十三, nineteen 十九, twenty 二十。"
+    },
+    {
+      "point": "名词复数搭配",
+      "desc": "How many 后接名词复数形式，如 kite → kites, crayon → crayons。",
+      "ex": "How many kites? 多少只风筝？"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["eleven", "twelve", "twenty"],
+      "answer": 1,
+      "audio": "twelve"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：十五",
+      "options": ["fifteen", "thirteen", "nineteen"],
+      "answer": 0,
+      "zh": "十五"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["seventeen", "eighteen", "sixteen"],
+      "answer": 2,
+      "audio": "sixteen"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：风筝",
+      "options": ["kite", "twenty", "fourteen"],
+      "answer": 0,
+      "zh": "风筝"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u8",
+  "title": "Unit 8 It must belong to Carla.",
+  "subtitle": "情态动词表推测 · must/can't/might · 物品归属",
+  "words": [
+    {
+      "en": "truck",
+      "zh": "卡车",
+      "ph": "/trʌk/",
+      "phonics": "t-r-u-ck",
+      "ex": "A big truck is parked outside.",
+      "exzh": "一辆大卡车停在外面。"
+    },
+    {
+      "en": "rabbit",
+      "zh": "兔；野兔",
+      "ph": "/ˈræbɪt/",
+      "phonics": "r-a-b-bi-t",
+      "ex": "The rabbit is hiding in the grass.",
+      "exzh": "那只兔子躲在草丛里。"
+    },
+    {
+      "en": "picnic",
+      "zh": "野餐",
+      "ph": "/ˈpɪknɪk/",
+      "phonics": "p-i-c-ni-ck",
+      "ex": "We had a picnic by the lake.",
+      "exzh": "我们在湖边野餐了。"
+    },
+    {
+      "en": "attend",
+      "zh": "出席；参加",
+      "ph": "/əˈtend/",
+      "phonics": "a-tt-e-nd",
+      "ex": "She will attend the meeting tomorrow.",
+      "exzh": "她明天将出席会议。"
+    },
+    {
+      "en": "valuable",
+      "zh": "贵重的；有价值的",
+      "ph": "/ˈvæljuəbl/",
+      "phonics": "v-a-lu-a-ble",
+      "ex": "He wears a valuable watch.",
+      "exzh": "他戴着一块名贵的手表。"
+    },
+    {
+      "en": "pink",
+      "zh": "粉红色的",
+      "ph": "/pɪŋk/",
+      "phonics": "p-i-n-k",
+      "ex": "She has a pink hair band.",
+      "exzh": "她有一个粉红色的发带。"
+    },
+    {
+      "en": "anybody",
+      "zh": "任何人",
+      "ph": "/ˈenibɒdi/",
+      "phonics": "a-ny-bo-dy",
+      "ex": "Is anybody in the classroom?",
+      "exzh": "教室里有人吗？"
+    },
+    {
+      "en": "noise",
+      "zh": "声音；噪音",
+      "ph": "/nɔɪz/",
+      "phonics": "n-oi-se",
+      "ex": "There is a strange noise outside.",
+      "exzh": "外面有奇怪的声音。"
+    },
+    {
+      "en": "policeman",
+      "zh": "男警察",
+      "ph": "/pəˈliːsmən/",
+      "phonics": "p-o-li-ce-m-a-n",
+      "ex": "The policeman is looking for the dog.",
+      "exzh": "那位警察正在找那条狗。"
+    },
+    {
+      "en": "wolf",
+      "zh": "狼",
+      "ph": "/wʊlf/",
+      "phonics": "w-u-l-f",
+      "ex": "We heard a wolf howling at night.",
+      "exzh": "我们夜里听见狼在嚎叫。"
+    },
+    {
+      "en": "laboratory",
+      "zh": "实验室",
+      "ph": "/ləˈbɒrətri/",
+      "phonics": "l-a-bo-ra-t-o-ry",
+      "ex": "The boy was seen in the laboratory.",
+      "exzh": "有人看见那个男孩在实验室里。"
+    },
+    {
+      "en": "coat",
+      "zh": "外套；外衣",
+      "ph": "/kəʊt/",
+      "phonics": "c-oa-t",
+      "ex": "Whose coat is this on the chair?",
+      "exzh": "椅子上的这件外套是谁的？"
+    },
+    {
+      "en": "sleepy",
+      "zh": "困倦的；瞌睡的",
+      "ph": "/ˈsliːpi/",
+      "phonics": "s-l-ee-py",
+      "ex": "The child looks sleepy after the trip.",
+      "exzh": "旅行后那个孩子看起来困了。"
+    },
+    {
+      "en": "pocket",
+      "zh": "口袋",
+      "ph": "/ˈpɒkɪt/",
+      "phonics": "p-o-ck-e-t",
+      "ex": "He found a coin in his pocket.",
+      "exzh": "他在口袋里发现了一枚硬币。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Whose book is this? It must belong to Carla.",
+      "zh": "这是谁的书？它一定属于卡拉。"
+    },
+    {
+      "en": "It can't be Linda's. Hers is on the desk.",
+      "zh": "它不可能是琳达的。她的在书桌上。"
+    },
+    {
+      "en": "Is this pink hair band yours?",
+      "zh": "这个粉红色的发带是你的吗？"
+    },
+    {
+      "en": "No, it might be Mary's. She likes pink.",
+      "zh": "不，它可能是玛丽的。她喜欢粉色。"
+    },
+    {
+      "en": "There is a strange noise outside. What could it be?",
+      "zh": "外面有奇怪的声音。会是什么呢？"
+    },
+    {
+      "en": "It could be a cat, or maybe a little dog.",
+      "zh": "可能是一只猫，或者也许是一只小狗。"
+    },
+    {
+      "en": "Let's go and see. The policemen are here too.",
+      "zh": "我们去看看吧。警察也在这里。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "must + 动词原形 肯定推测",
+      "desc": "表示很有把握的肯定推测，意为「一定…」。",
+      "ex": "It must belong to Carla."
+    },
+    {
+      "point": "can't 否定推测",
+      "desc": "表示否定推测，意为「不可能…」，语气很肯定。",
+      "ex": "It can't be Linda's."
+    },
+    {
+      "point": "might / could 可能性推测",
+      "desc": "表示把握不大的推测，意为「可能…」。",
+      "ex": "It might be Mary's."
+    },
+    {
+      "point": "belong to + 人",
+      "desc": "表示「属于某人」，to 后接名词或代词宾格，无被动语态。",
+      "ex": "This book belongs to me."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "It must belong to Carla.",
+      "question": "听到的是？",
+      "options": [
+        "它一定属于卡拉。",
+        "它不可能是琳达的。",
+        "它可能是玛丽的。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "贵重的",
+      "question": "“贵重的”的英文是？",
+      "options": [
+        "valuable",
+        "pink",
+        "noise"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "It can't be Linda's.",
+      "question": "听到的是？",
+      "options": [
+        "它一定是卡拉的。",
+        "它不可能是琳达的。",
+        "它也许是只小猫。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "野餐",
+      "question": "“野餐”的英文是？",
+      "options": [
+        "picnic",
+        "truck",
+        "rabbit"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "男警察",
+      "question": "“男警察”的英文是？",
+      "options": [
+        "policeman",
+        "wolf",
+        "coat"
+      ],
+      "answer": 0
+    }
+  ]
+}

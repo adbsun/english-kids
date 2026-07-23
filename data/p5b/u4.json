@@ -1,0 +1,209 @@
+{
+  "book": "p5b",
+  "unit": "u4",
+  "title": "Unit 4 When is Easter?",
+  "subtitle": "序数词 · 日期 · 节日",
+  "words": [
+    {
+      "en": "first",
+      "zh": "第一",
+      "ph": "/fɜːst/",
+      "phonics": "f-i-r-st",
+      "ex": "It is the first day.",
+      "exzh": "这是第一天。"
+    },
+    {
+      "en": "second",
+      "zh": "第二",
+      "ph": "/ˈsekənd/",
+      "phonics": "se-co-nd",
+      "ex": "The second one.",
+      "exzh": "第二个。"
+    },
+    {
+      "en": "third",
+      "zh": "第三",
+      "ph": "/θɜːd/",
+      "phonics": "th-i-r-d",
+      "ex": "The third book.",
+      "exzh": "第三本书。"
+    },
+    {
+      "en": "fourth",
+      "zh": "第四",
+      "ph": "/fɔːθ/",
+      "phonics": "f-ou-r-th",
+      "ex": "April fourth.",
+      "exzh": "四月四日。"
+    },
+    {
+      "en": "fifth",
+      "zh": "第五",
+      "ph": "/fɪfθ/",
+      "phonics": "f-i-f-th",
+      "ex": "May fifth.",
+      "exzh": "五月五日。"
+    },
+    {
+      "en": "twelfth",
+      "zh": "第十二",
+      "ph": "/twelfθ/",
+      "phonics": "tw-e-l-f-th",
+      "ex": "December twelfth.",
+      "exzh": "十二月十二日。"
+    },
+    {
+      "en": "twentieth",
+      "zh": "第二十",
+      "ph": "/ˈtwentiəθ/",
+      "phonics": "tw-en-ti-e-th",
+      "ex": "The twentieth day.",
+      "exzh": "第二十天。"
+    },
+    {
+      "en": "twenty-first",
+      "zh": "第二十一",
+      "ph": "/ˌtwenti ˈfɜːst/",
+      "phonics": "tw-en-ty f-i-r-st",
+      "ex": "January twenty-first.",
+      "exzh": "一月二十一日。"
+    },
+    {
+      "en": "thirtieth",
+      "zh": "第三十",
+      "ph": "/ˈθɜːtiəθ/",
+      "phonics": "th-i-r-ti-e-th",
+      "ex": "April thirtieth.",
+      "exzh": "四月三十日。"
+    },
+    {
+      "en": "special",
+      "zh": "特别的",
+      "ph": "/ˈspeʃl/",
+      "phonics": "spe-cial",
+      "ex": "A special day.",
+      "exzh": "特别的一天。"
+    },
+    {
+      "en": "show",
+      "zh": "展示",
+      "ph": "/ʃəʊ/",
+      "phonics": "sh-ow",
+      "ex": "Let me show you.",
+      "exzh": "让我给你看。"
+    },
+    {
+      "en": "festival",
+      "zh": "节日",
+      "ph": "/ˈfestɪvl/",
+      "phonics": "fe-sti-val",
+      "ex": "Spring Festival.",
+      "exzh": "春节。"
+    },
+    {
+      "en": "kitten",
+      "zh": "小猫",
+      "ph": "/ˈkɪtn/",
+      "phonics": "ki-tten",
+      "ex": "The kitten is cute.",
+      "exzh": "小猫很可爱。"
+    },
+    {
+      "en": "diary",
+      "zh": "日记",
+      "ph": "/ˈdaɪəri/",
+      "phonics": "di-a-ry",
+      "ex": "I keep a diary.",
+      "exzh": "我写日记。"
+    },
+    {
+      "en": "still",
+      "zh": "仍然",
+      "ph": "/stɪl/",
+      "phonics": "st-i-ll",
+      "ex": "He is still here.",
+      "exzh": "他还在这里。"
+    },
+    {
+      "en": "walk",
+      "zh": "散步",
+      "ph": "/wɔːk/",
+      "phonics": "w-a-lk",
+      "ex": "Let's take a walk.",
+      "exzh": "我们散散步吧。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "When is Easter?",
+      "zh": "复活节是什么时候？"
+    },
+    {
+      "en": "It's on April fifth this year.",
+      "zh": "今年在四月五日。"
+    },
+    {
+      "en": "When is your birthday?",
+      "zh": "你的生日是什么时候？"
+    },
+    {
+      "en": "It's on December twelfth.",
+      "zh": "在十二月十二日。"
+    },
+    {
+      "en": "The kitten is still small.",
+      "zh": "小猫还很小。"
+    },
+    {
+      "en": "Let's keep a diary for it. We can take a walk after the show.",
+      "zh": "我们给它写日记吧。看完表演我们去散散步。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "序数词",
+      "desc": "表示顺序的数词叫序数词，如 first（第一）、second（第二）、third（第三）、fourth（第四）、fifth（第五）。",
+      "ex": "April first is a special day."
+    },
+    {
+      "point": "日期表达 on + 月 + 序数词",
+      "desc": "询问具体日期用 When is...? 回答用 on + 月份 + 序数词。",
+      "ex": "— When is your birthday? — It's on May fifth."
+    },
+    {
+      "point": "序数词的构成",
+      "desc": "多数序数词由基数词加 th 构成（如 fourth、fifth、twelfth、twentieth）；第一、第二、第三分别是 first、second、third。",
+      "ex": "January twenty-first, April thirtieth."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的序数词。",
+      "options": ["first", "third", "fifth"],
+      "answer": 0,
+      "audio": "first"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“第十二”对应的单词。",
+      "options": ["twelfth", "twentieth", "thirtieth"],
+      "answer": 0,
+      "zh": "第十二"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听录音，选出你听到的日期。",
+      "options": ["April fifth", "April fourth", "April twelfth"],
+      "answer": 0,
+      "audio": "April fifth"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文“日记”对应的单词。",
+      "options": ["diary", "kitten", "festival"],
+      "answer": 0,
+      "zh": "日记"
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "book": "p3b",
+  "unit": "u1",
+  "title": "Unit 1 Welcome back to school!",
+  "subtitle": "国家 · 介绍 · 新朋友",
+  "words": [
+    {
+      "en": "UK",
+      "zh": "英国",
+      "ph": "/ˌjuː ˈkeɪ/",
+      "phonics": "U-K",
+      "ex": "I am from the UK.",
+      "exzh": "我来自英国。"
+    },
+    {
+      "en": "Canada",
+      "zh": "加拿大",
+      "ph": "/ˈkænədə/",
+      "phonics": "Ca-na-da",
+      "ex": "She is from Canada.",
+      "exzh": "她来自加拿大。"
+    },
+    {
+      "en": "USA",
+      "zh": "美国",
+      "ph": "/ˌjuː es ˈeɪ/",
+      "phonics": "U-S-A",
+      "ex": "He is from the USA.",
+      "exzh": "他来自美国。"
+    },
+    {
+      "en": "China",
+      "zh": "中国",
+      "ph": "/ˈtʃaɪnə/",
+      "phonics": "Chi-na",
+      "ex": "We are from China.",
+      "exzh": "我们来自中国。"
+    },
+    {
+      "en": "she",
+      "zh": "她",
+      "ph": "/ʃiː/",
+      "phonics": "sh-e",
+      "ex": "She is a student.",
+      "exzh": "她是一名学生。"
+    },
+    {
+      "en": "he",
+      "zh": "他",
+      "ph": "/hiː/",
+      "phonics": "h-e",
+      "ex": "He is my friend.",
+      "exzh": "他是我的朋友。"
+    },
+    {
+      "en": "student",
+      "zh": "学生",
+      "ph": "/ˈstjuːdnt/",
+      "phonics": "stu-dent",
+      "ex": "I am a student.",
+      "exzh": "我是一名学生。"
+    },
+    {
+      "en": "pupil",
+      "zh": "小学生",
+      "ph": "/ˈpjuːpl/",
+      "phonics": "pu-pil",
+      "ex": "She is a new pupil.",
+      "exzh": "她是一名新小学生。"
+    },
+    {
+      "en": "teacher",
+      "zh": "老师",
+      "ph": "/ˈtiːtʃə(r)/",
+      "phonics": "teach-er",
+      "ex": "This is my teacher.",
+      "exzh": "这是我的老师。"
+    },
+    {
+      "en": "friend",
+      "zh": "朋友",
+      "ph": "/frend/",
+      "phonics": "f-ri-end",
+      "ex": "We are friends.",
+      "exzh": "我们是朋友。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Boys and girls, we have two new friends today.",
+      "zh": "孩子们，今天我们有两位新朋友。"
+    },
+    {
+      "en": "Hi, I'm Amy. I'm from the UK.",
+      "zh": "嗨，我是埃米。我来自英国。"
+    },
+    {
+      "en": "Hi, I'm Zhang Peng. I'm from China.",
+      "zh": "嗨，我是张鹏。我来自中国。"
+    },
+    {
+      "en": "Where are you from?",
+      "zh": "你来自哪里？"
+    },
+    {
+      "en": "I'm from Canada.",
+      "zh": "我来自加拿大。"
+    },
+    {
+      "en": "Welcome!",
+      "zh": "欢迎！"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "介绍来源",
+      "desc": "用 I’m from + 国家 介绍自己来自哪里。",
+      "ex": "I’m from China."
+    },
+    {
+      "point": "询问来源",
+      "desc": "用 Where are you from? 问别人来自哪里。",
+      "ex": "Where are you from?"
+    },
+    {
+      "point": "欢迎用语",
+      "desc": "Welcome! 表示欢迎新朋友。",
+      "ex": "Welcome!"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I am from China.",
+      "question": "听到的是？",
+      "options": [
+        "我来自中国。",
+        "我来自英国。",
+        "我来自加拿大。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "老师",
+      "question": "“老师”的英文是？",
+      "options": [
+        "teacher",
+        "student",
+        "friend"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "朋友",
+      "question": "“朋友”的英文是？",
+      "options": [
+        "friend",
+        "China",
+        "Canada"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Welcome!",
+      "question": "听到的是？",
+      "options": [
+        "欢迎！",
+        "再见！",
+        "你好！"
+      ],
+      "answer": 0
+    }
+  ]
+}

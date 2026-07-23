@@ -1,0 +1,159 @@
+{
+  "book": "p4b",
+  "unit": "u2",
+  "title": "Unit 2 What time is it?",
+  "subtitle": "时间 · 作息 · 课程",
+  "words": [
+    {
+      "en": "breakfast",
+      "zh": "早餐",
+      "ph": "/ˈbrekfəst/",
+      "phonics": "brea-k-fast",
+      "ex": "I eat breakfast at 7.",
+      "exzh": "我七点吃早饭。"
+    },
+    {
+      "en": "English class",
+      "zh": "英语课",
+      "ph": "/ˈɪŋɡlɪʃ klɑːs/",
+      "phonics": "Eng-lish class",
+      "ex": "I have English class.",
+      "exzh": "我上英语课。"
+    },
+    {
+      "en": "lunch",
+      "zh": "午餐",
+      "ph": "/lʌntʃ/",
+      "phonics": "l-u-n-ch",
+      "ex": "Time for lunch.",
+      "exzh": "该吃午饭了。"
+    },
+    {
+      "en": "music class",
+      "zh": "音乐课",
+      "ph": "/ˈmjuːzɪk klɑːs/",
+      "phonics": "mu-sic class",
+      "ex": "We sing in music class.",
+      "exzh": "我们在音乐课上唱歌。"
+    },
+    {
+      "en": "PE class",
+      "zh": "体育课",
+      "ph": "/ˌpiː ˈiː klɑːs/",
+      "phonics": "P-E class",
+      "ex": "I like PE class.",
+      "exzh": "我喜欢体育课。"
+    },
+    {
+      "en": "dinner",
+      "zh": "晚餐",
+      "ph": "/ˈdɪnə(r)/",
+      "phonics": "di-n-ner",
+      "ex": "Dinner is ready.",
+      "exzh": "晚饭准备好了。"
+    },
+    {
+      "en": "get up",
+      "zh": "起床",
+      "ph": "/ɡet ʌp/",
+      "phonics": "ge-t u-p",
+      "ex": "I get up at 6.",
+      "exzh": "我六点起床。"
+    },
+    {
+      "en": "go to school",
+      "zh": "去上学",
+      "ph": "/ɡəʊ tə skuːl/",
+      "phonics": "go to school",
+      "ex": "I go to school at 7.",
+      "exzh": "我七点去上学。"
+    },
+    {
+      "en": "go home",
+      "zh": "回家",
+      "ph": "/ɡəʊ həʊm/",
+      "phonics": "go home",
+      "ex": "I go home at 4.",
+      "exzh": "我四点回家。"
+    },
+    {
+      "en": "go to bed",
+      "zh": "睡觉",
+      "ph": "/ɡəʊ tə bed/",
+      "phonics": "go to bed",
+      "ex": "I go to bed at 9.",
+      "exzh": "我九点睡觉。"
+    },
+    {
+      "en": "o’clock",
+      "zh": "……点钟",
+      "ph": "/əˈklɒk/",
+      "phonics": "o-clock",
+      "ex": "It's seven o’clock.",
+      "exzh": "七点了。"
+    },
+    {
+      "en": "thirty",
+      "zh": "三十",
+      "ph": "/ˈθɜːti/",
+      "phonics": "thir-ty",
+      "ex": "It's six thirty.",
+      "exzh": "六点半了。"
+    }
+  ],
+  "dialogue": [
+    { "en": "What time is it?", "zh": "几点了？" },
+    { "en": "It is seven o'clock.", "zh": "七点了。" },
+    { "en": "Time for breakfast!", "zh": "该吃早饭了！" },
+    { "en": "I go to school at eight.", "zh": "我八点去上学。" },
+    { "en": "It is six thirty.", "zh": "六点半了。" },
+    { "en": "Let's have dinner.", "zh": "我们吃晚饭吧。" }
+  ],
+  "grammar": [
+    {
+      "point": "What time is it? 询问时间",
+      "desc": "用 What time is it? 询问现在几点，用 It is + 数字 + o'clock 回答整点。",
+      "ex": "— What time is it? — It is seven o'clock."
+    },
+    {
+      "point": "半点的表达 thirty",
+      "desc": "表示几点半用 数字 + thirty，如 six thirty 六点半。",
+      "ex": "It is six thirty. 六点半了。"
+    },
+    {
+      "point": "日常作息表达",
+      "desc": "用 get up 起床, go to school 上学, go home 回家, go to bed 睡觉 表达一天的活动。",
+      "ex": "I get up at six. 我六点起床。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["breakfast", "lunch", "dinner"],
+      "answer": 2,
+      "audio": "dinner"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：起床",
+      "options": ["get up", "go home", "go to bed"],
+      "answer": 0,
+      "zh": "起床"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["o'clock", "thirty", "PE class"],
+      "answer": 1,
+      "audio": "thirty"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：去上学",
+      "options": ["go to school", "go home", "music class"],
+      "answer": 0,
+      "zh": "去上学"
+    }
+  ]
+}

@@ -1,0 +1,743 @@
+{
+  "levels": [
+    {
+      "id": "L1",
+      "name": "字母音 Letter Sounds",
+      "desc": "先认识每个字母的发音，这是拼读的地基。",
+      "lessons": [
+        {
+          "id": "L1-1",
+          "title": "A–F 发音",
+          "words": [
+            {
+              "en": "apple",
+              "phonics": "a-pp-le",
+              "zh": "苹果",
+              "image": "🍎"
+            },
+            {
+              "en": "banana",
+              "phonics": "b-a-n-a-n-a",
+              "zh": "香蕉",
+              "image": "🍌"
+            },
+            {
+              "en": "cat",
+              "phonics": "c-a-t",
+              "zh": "猫",
+              "image": "🐱"
+            },
+            {
+              "en": "dog",
+              "phonics": "d-o-g",
+              "zh": "狗",
+              "image": "🐶"
+            },
+            {
+              "en": "egg",
+              "phonics": "e-gg",
+              "zh": "鸡蛋",
+              "image": "🥚"
+            },
+            {
+              "en": "fish",
+              "phonics": "f-i-sh",
+              "zh": "鱼",
+              "image": "🐟"
+            }
+          ],
+          "cue": "A苹果红又圆，张大嘴 a-a-apple；F上齿咬下唇呼呼风"
+        },
+        {
+          "id": "L1-2",
+          "title": "G–L 发音",
+          "words": [
+            {
+              "en": "goat",
+              "phonics": "g-oa-t",
+              "zh": "山羊",
+              "image": "🐐"
+            },
+            {
+              "en": "hat",
+              "phonics": "h-a-t",
+              "zh": "帽子",
+              "image": "🎩"
+            },
+            {
+              "en": "ice",
+              "phonics": "i-ce",
+              "zh": "冰",
+              "image": "🧊"
+            },
+            {
+              "en": "juice",
+              "phonics": "j-ui-ce",
+              "zh": "果汁",
+              "image": "🧃"
+            },
+            {
+              "en": "kite",
+              "phonics": "k-i-te",
+              "zh": "风筝",
+              "image": "🪁"
+            },
+            {
+              "en": "lion",
+              "phonics": "l-i-on",
+              "zh": "狮子",
+              "image": "🦁"
+            }
+          ],
+          "cue": "G舌后咯咯哥(goat)；L舌尖弹一下来(lion)"
+        },
+        {
+          "id": "L1-3",
+          "title": "M–R 发音",
+          "words": [
+            {
+              "en": "monkey",
+              "phonics": "m-o-n-ke-y",
+              "zh": "猴子",
+              "image": "🐵"
+            },
+            {
+              "en": "nose",
+              "phonics": "n-o-se",
+              "zh": "鼻子",
+              "image": "👃"
+            },
+            {
+              "en": "orange",
+              "phonics": "o-range",
+              "zh": "橙子",
+              "image": "🍊"
+            },
+            {
+              "en": "pig",
+              "phonics": "p-i-g",
+              "zh": "猪",
+              "image": "🐷"
+            },
+            {
+              "en": "queen",
+              "phonics": "q-uee-n",
+              "zh": "女王",
+              "image": "👑"
+            },
+            {
+              "en": "rabbit",
+              "phonics": "r-a-bb-i-t",
+              "zh": "兔子",
+              "image": "🐰"
+            }
+          ],
+          "cue": "M双唇闭鼻孔哼(monkey)；R圆唇卷舌弹(rabbit)"
+        },
+        {
+          "id": "L1-4",
+          "title": "S–Z 发音",
+          "words": [
+            {
+              "en": "sun",
+              "phonics": "s-u-n",
+              "zh": "太阳",
+              "image": "☀️"
+            },
+            {
+              "en": "tiger",
+              "phonics": "t-i-ger",
+              "zh": "老虎",
+              "image": "🐯"
+            },
+            {
+              "en": "umbrella",
+              "phonics": "u-m-bre-lla",
+              "zh": "雨伞",
+              "image": "☂️"
+            },
+            {
+              "en": "van",
+              "phonics": "v-a-n",
+              "zh": "面包车",
+              "image": "🚐"
+            },
+            {
+              "en": "water",
+              "phonics": "w-a-ter",
+              "zh": "水",
+              "image": "💧"
+            },
+            {
+              "en": "box",
+              "phonics": "b-o-x",
+              "zh": "盒子",
+              "image": "📦"
+            },
+            {
+              "en": "yellow",
+              "phonics": "y-e-ll-ow",
+              "zh": "黄色",
+              "image": "🟡"
+            },
+            {
+              "en": "zoo",
+              "phonics": "z-oo",
+              "zh": "动物园",
+              "image": "🦁"
+            }
+          ],
+          "cue": "S舌尖嘶嘶丝(sun)；Z带震动滋(zoo)"
+        }
+      ]
+    },
+    {
+      "id": "L2",
+      "name": "短元音 CVC",
+      "desc": "辅音+元音+辅音，先练 a e i o u 五个短音。",
+      "lessons": [
+        {
+          "id": "L2-1",
+          "title": "短音 a（cat）",
+          "words": [
+            {
+              "en": "cat",
+              "phonics": "c-a-t",
+              "zh": "猫",
+              "image": "🐱"
+            },
+            {
+              "en": "hat",
+              "phonics": "h-a-t",
+              "zh": "帽子",
+              "image": "🎩"
+            },
+            {
+              "en": "mat",
+              "phonics": "m-a-t",
+              "zh": "垫子",
+              "image": "🟫"
+            },
+            {
+              "en": "map",
+              "phonics": "m-a-p",
+              "zh": "地图",
+              "image": "🗺️"
+            },
+            {
+              "en": "bag",
+              "phonics": "b-a-g",
+              "zh": "书包",
+              "image": "🎒"
+            }
+          ],
+          "cue": "a在 辅-元-辅 里张大嘴 /æ/，像小猫 cat"
+        },
+        {
+          "id": "L2-2",
+          "title": "短音 e（pen）",
+          "words": [
+            {
+              "en": "pen",
+              "phonics": "p-e-n",
+              "zh": "钢笔",
+              "image": "🖊️"
+            },
+            {
+              "en": "ten",
+              "phonics": "t-e-n",
+              "zh": "十",
+              "image": "🔟"
+            },
+            {
+              "en": "bed",
+              "phonics": "b-e-d",
+              "zh": "床",
+              "image": "🛏️"
+            },
+            {
+              "en": "red",
+              "phonics": "r-e-d",
+              "zh": "红色",
+              "image": "🔴"
+            }
+          ],
+          "cue": "e在中间半张嘴 /e/，像 bed 床"
+        },
+        {
+          "id": "L2-3",
+          "title": "短音 i（pig）",
+          "words": [
+            {
+              "en": "pig",
+              "phonics": "p-i-g",
+              "zh": "猪",
+              "image": "🐷"
+            },
+            {
+              "en": "big",
+              "phonics": "b-i-g",
+              "zh": "大的",
+              "image": "🐘"
+            },
+            {
+              "en": "sit",
+              "phonics": "s-i-t",
+              "zh": "坐",
+              "image": "🪑"
+            },
+            {
+              "en": "pin",
+              "phonics": "p-i-n",
+              "zh": "别针",
+              "image": "📌"
+            },
+            {
+              "en": "lip",
+              "phonics": "l-i-p",
+              "zh": "嘴唇",
+              "image": "👄"
+            }
+          ],
+          "cue": "i短促 /ɪ/，像 pig 小猪"
+        },
+        {
+          "id": "L2-4",
+          "title": "短音 o（dog）",
+          "words": [
+            {
+              "en": "dog",
+              "phonics": "d-o-g",
+              "zh": "狗",
+              "image": "🐶"
+            },
+            {
+              "en": "box",
+              "phonics": "b-o-x",
+              "zh": "盒子",
+              "image": "📦"
+            },
+            {
+              "en": "hot",
+              "phonics": "h-o-t",
+              "zh": "热的",
+              "image": "🔥"
+            },
+            {
+              "en": "pot",
+              "phonics": "p-o-t",
+              "zh": "锅",
+              "image": "🍲"
+            },
+            {
+              "en": "log",
+              "phonics": "l-o-g",
+              "zh": "原木",
+              "image": "🪵"
+            }
+          ],
+          "cue": "o圆唇短 /ɒ/，像 dog 狗"
+        },
+        {
+          "id": "L2-5",
+          "title": "短音 u（sun）",
+          "words": [
+            {
+              "en": "sun",
+              "phonics": "s-u-n",
+              "zh": "太阳",
+              "image": "☀️"
+            },
+            {
+              "en": "cup",
+              "phonics": "c-u-p",
+              "zh": "杯子",
+              "image": "☕"
+            },
+            {
+              "en": "bus",
+              "phonics": "b-u-s",
+              "zh": "公交车",
+              "image": "🚌"
+            },
+            {
+              "en": "run",
+              "phonics": "r-u-n",
+              "zh": "跑",
+              "image": "🏃"
+            },
+            {
+              "en": "bug",
+              "phonics": "b-u-g",
+              "zh": "虫子",
+              "image": "🐛"
+            }
+          ],
+          "cue": "u短 /ʌ/，像 sun 太阳"
+        }
+      ]
+    },
+    {
+      "id": "L3",
+      "name": "辅音组合",
+      "desc": "两个字母一起发一个音：sh/ch/th/bl/tr 等。",
+      "lessons": [
+        {
+          "id": "L3-1",
+          "title": "sh / ch",
+          "words": [
+            {
+              "en": "ship",
+              "phonics": "sh-i-p",
+              "zh": "船",
+              "image": "🚢"
+            },
+            {
+              "en": "shop",
+              "phonics": "sh-o-p",
+              "zh": "商店",
+              "image": "🏪"
+            },
+            {
+              "en": "chip",
+              "phonics": "ch-i-p",
+              "zh": "薯条",
+              "image": "🍟"
+            },
+            {
+              "en": "chat",
+              "phonics": "ch-a-t",
+              "zh": "聊天",
+              "image": "💬"
+            }
+          ],
+          "cue": "sh圆唇嘘(ship)；ch先堵后吃(chip)"
+        },
+        {
+          "id": "L3-2",
+          "title": "th（清/浊）",
+          "words": [
+            {
+              "en": "three",
+              "phonics": "th-r-ee",
+              "zh": "三",
+              "image": "3️⃣"
+            },
+            {
+              "en": "thank",
+              "phonics": "th-a-n-k",
+              "zh": "谢谢",
+              "image": "🙏"
+            },
+            {
+              "en": "this",
+              "phonics": "th-i-s",
+              "zh": "这个",
+              "image": "👆"
+            },
+            {
+              "en": "that",
+              "phonics": "th-a-t",
+              "zh": "那个",
+              "image": "👉"
+            }
+          ],
+          "cue": "th咬舌尖，清(three)/浊(this)一对"
+        },
+        {
+          "id": "L3-3",
+          "title": "bl / br",
+          "words": [
+            {
+              "en": "blue",
+              "phonics": "b-l-ue",
+              "zh": "蓝色",
+              "image": "🔵"
+            },
+            {
+              "en": "black",
+              "phonics": "b-l-a-ck",
+              "zh": "黑色",
+              "image": "⚫"
+            },
+            {
+              "en": "brown",
+              "phonics": "b-r-own",
+              "zh": "棕色",
+              "image": "🤎"
+            },
+            {
+              "en": "bread",
+              "phonics": "b-r-ea-d",
+              "zh": "面包",
+              "image": "🍞"
+            }
+          ],
+          "cue": "b和l/r牵手：bl蓝黑，br棕包"
+        },
+        {
+          "id": "L3-4",
+          "title": "tr / tw",
+          "words": [
+            {
+              "en": "tree",
+              "phonics": "t-r-ee",
+              "zh": "树",
+              "image": "🌳"
+            },
+            {
+              "en": "truck",
+              "phonics": "t-r-u-ck",
+              "zh": "卡车",
+              "image": "🚚"
+            },
+            {
+              "en": "twin",
+              "phonics": "t-w-in",
+              "zh": "双胞胎",
+              "image": "👯"
+            },
+            {
+              "en": "twelve",
+              "phonics": "t-w-e-l-ve",
+              "zh": "十二",
+              "image": "12️⃣"
+            }
+          ],
+          "cue": "tr树卡(truck)；tw双胞胎(twin)"
+        }
+      ]
+    },
+    {
+      "id": "L4",
+      "name": "长元音",
+      "desc": "元音字母 + 魔法 e，或 ee/oa 等组合，发出字母本音。",
+      "lessons": [
+        {
+          "id": "L4-1",
+          "title": "a_e（cake）",
+          "words": [
+            {
+              "en": "cake",
+              "phonics": "c-a-ke",
+              "zh": "蛋糕",
+              "image": "🎂"
+            },
+            {
+              "en": "name",
+              "phonics": "n-a-me",
+              "zh": "名字",
+              "image": "📛"
+            },
+            {
+              "en": "make",
+              "phonics": "m-a-ke",
+              "zh": "制作",
+              "image": "🔧"
+            },
+            {
+              "en": "game",
+              "phonics": "g-a-me",
+              "zh": "游戏",
+              "image": "🎮"
+            }
+          ],
+          "cue": "a加魔法e变 /eɪ/，cake 蛋糕"
+        },
+        {
+          "id": "L4-2",
+          "title": "i_e（bike）",
+          "words": [
+            {
+              "en": "bike",
+              "phonics": "b-i-ke",
+              "zh": "自行车",
+              "image": "🚲"
+            },
+            {
+              "en": "kite",
+              "phonics": "k-i-te",
+              "zh": "风筝",
+              "image": "🪁"
+            },
+            {
+              "en": "five",
+              "phonics": "f-i-ve",
+              "zh": "五",
+              "image": "5️⃣"
+            },
+            {
+              "en": "nine",
+              "phonics": "n-i-ne",
+              "zh": "九",
+              "image": "9️⃣"
+            }
+          ],
+          "cue": "i加魔法e变 /aɪ/，bike 自行车"
+        },
+        {
+          "id": "L4-3",
+          "title": "ee / ea（tree）",
+          "words": [
+            {
+              "en": "bee",
+              "phonics": "b-ee",
+              "zh": "蜜蜂",
+              "image": "🐝"
+            },
+            {
+              "en": "tree",
+              "phonics": "t-ee",
+              "zh": "树",
+              "image": "🌳"
+            },
+            {
+              "en": "eat",
+              "phonics": "ea-t",
+              "zh": "吃",
+              "image": "🍽️"
+            },
+            {
+              "en": "sea",
+              "phonics": "s-ea",
+              "zh": "大海",
+              "image": "🌊"
+            }
+          ],
+          "cue": "ee/ea发 /iː/ 长衣，bee蜜蜂 tree树"
+        },
+        {
+          "id": "L4-4",
+          "title": "oa / ow（boat）",
+          "words": [
+            {
+              "en": "boat",
+              "phonics": "b-oa-t",
+              "zh": "小船",
+              "image": "⛵"
+            },
+            {
+              "en": "coat",
+              "phonics": "c-oa-t",
+              "zh": "外套",
+              "image": "🧥"
+            },
+            {
+              "en": "snow",
+              "phonics": "s-n-ow",
+              "zh": "雪",
+              "image": "❄️"
+            },
+            {
+              "en": "yellow",
+              "phonics": "y-e-ll-ow",
+              "zh": "黄色",
+              "image": "🟡"
+            }
+          ],
+          "cue": "oa/ow发 /əʊ/，boat 小船"
+        }
+      ]
+    },
+    {
+      "id": "L5",
+      "name": "R 音（R-controlled）",
+      "desc": "元音碰到 r 会变音：ar/er/ir/ur/or。",
+      "lessons": [
+        {
+          "id": "L5-1",
+          "title": "ar（car）",
+          "words": [
+            {
+              "en": "car",
+              "phonics": "c-ar",
+              "zh": "汽车",
+              "image": "🚗"
+            },
+            {
+              "en": "star",
+              "phonics": "st-ar",
+              "zh": "星星",
+              "image": "⭐"
+            },
+            {
+              "en": "park",
+              "phonics": "p-ar-k",
+              "zh": "公园",
+              "image": "🏞️"
+            },
+            {
+              "en": "farm",
+              "phonics": "f-ar-m",
+              "zh": "农场",
+              "image": "🌾"
+            }
+          ],
+          "cue": "ar卷舌 /ɑː/，car 汽车"
+        },
+        {
+          "id": "L5-2",
+          "title": "er / ir / ur",
+          "words": [
+            {
+              "en": "bird",
+              "phonics": "b-ir-d",
+              "zh": "鸟",
+              "image": "🐦"
+            },
+            {
+              "en": "girl",
+              "phonics": "g-ir-l",
+              "zh": "女孩",
+              "image": "👧"
+            },
+            {
+              "en": "nurse",
+              "phonics": "n-ur-se",
+              "zh": "护士",
+              "image": "👩‍⚕️"
+            },
+            {
+              "en": "her",
+              "phonics": "h-er",
+              "zh": "她的",
+              "image": "👩"
+            }
+          ],
+          "cue": "er/ir/ur都卷成 /ɜː/，bird 鸟"
+        },
+        {
+          "id": "L5-3",
+          "title": "or（for）",
+          "words": [
+            {
+              "en": "for",
+              "phonics": "f-or",
+              "zh": "为了",
+              "image": "➡️"
+            },
+            {
+              "en": "horse",
+              "phonics": "h-or-se",
+              "zh": "马",
+              "image": "🐴"
+            },
+            {
+              "en": "morning",
+              "phonics": "m-or-ning",
+              "zh": "早晨",
+              "image": "🌅"
+            },
+            {
+              "en": "corn",
+              "phonics": "c-or-n",
+              "zh": "玉米",
+              "image": "🌽"
+            }
+          ],
+          "cue": "or卷舌 /ɔː/，horse 马"
+        }
+      ]
+    }
+  ]
+}

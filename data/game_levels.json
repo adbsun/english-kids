@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "levels": [
+    {
+      "id": "w1",
+      "title": "三年级上册 U1 · 文具单词",
+      "type": "words",
+      "source": { "book": "p3a", "unit": "u1" },
+      "questionTypes": ["listenPic", "listenWord"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "w2",
+      "title": "三年级下册 U1 · 朋友单词",
+      "type": "words",
+      "source": { "book": "p3b", "unit": "u1" },
+      "questionTypes": ["listenPic", "listenWord"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "w3",
+      "title": "四年级上册 U1 · 教室单词",
+      "type": "words",
+      "source": { "book": "p4a", "unit": "u1" },
+      "questionTypes": ["listenPic", "listenWord"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "w4",
+      "title": "四年级下册 U2 · 时间单词",
+      "type": "words",
+      "source": { "book": "p4b", "unit": "u2" },
+      "questionTypes": ["listenPic", "listenWord"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "w5",
+      "title": "五年级上册 U1 · 人物单词",
+      "type": "words",
+      "source": { "book": "p5a", "unit": "u1" },
+      "questionTypes": ["listenPic", "listenWord"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "w6",
+      "title": "六年级上册 U1 · 方位单词",
+      "type": "words",
+      "source": { "book": "p6a", "unit": "u1" },
+      "questionTypes": ["listenPic", "listenWord"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "ph-vowels",
+      "title": "元音挑战",
+      "type": "phonetics",
+      "source": { "group": "vowels" },
+      "questionTypes": ["listenPhoneme"],
+      "count": 8,
+      "timeWindow": 0
+    },
+    {
+      "id": "ph-consonants",
+      "title": "辅音挑战",
+      "type": "phonetics",
+      "source": { "group": "consonants" },
+      "questionTypes": ["listenPhoneme"],
+      "count": 8,
+      "timeWindow": 0
+    }
+  ]
+}

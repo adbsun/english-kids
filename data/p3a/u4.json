@@ -1,0 +1,37 @@
+{
+  "book": "p3a",
+  "unit": "u4",
+  "title": "Unit 4 We love animals",
+  "subtitle": "常见动物 · 表达喜爱",
+  "words": [
+    { "en": "cat", "zh": "猫", "ph": "/kæt/", "phonics": "c-a-t", "ex": "I have a cat.", "exzh": "我有一只猫。" },
+    { "en": "dog", "zh": "狗", "ph": "/dɒɡ/", "phonics": "d-o-g", "ex": "This is my dog.", "exzh": "这是我的狗。" },
+    { "en": "panda", "zh": "熊猫", "ph": "/ˈpændə/", "phonics": "p-a-n-da", "ex": "The panda is cute.", "exzh": "熊猫很可爱。" },
+    { "en": "pig", "zh": "猪", "ph": "/pɪɡ/", "phonics": "p-i-g", "ex": "It is a big pig.", "exzh": "它是一头大猪。" },
+    { "en": "duck", "zh": "鸭子", "ph": "/dʌk/", "phonics": "d-u-ck", "ex": "Look at the duck.", "exzh": "看那只鸭子。" },
+    { "en": "bear", "zh": "熊", "ph": "/ber/", "phonics": "b-ear", "ex": "I see a brown bear.", "exzh": "我看见一只棕熊。" },
+    { "en": "elephant", "zh": "大象", "ph": "/ˈelɪfənt/", "phonics": "e-le-phant", "ex": "The elephant is big.", "exzh": "大象很大。" },
+    { "en": "bird", "zh": "鸟", "ph": "/bɜːrd/", "phonics": "b-i-r-d", "ex": "The bird can fly.", "exzh": "鸟会飞。" },
+    { "en": "monkey", "zh": "猴子", "ph": "/ˈmʌŋki/", "phonics": "m-o-n-key", "ex": "It is a funny monkey.", "exzh": "它是一只滑稽的猴子。" },
+    { "en": "tiger", "zh": "老虎", "ph": "/ˈtaɪɡər/", "phonics": "t-i-ger", "ex": "The tiger is orange.", "exzh": "老虎是橙色的。" }
+  ],
+  "dialogue": [
+    { "en": "What's that?", "zh": "那是什么？" },
+    { "en": "It's a panda.", "zh": "它是一只熊猫。" },
+    { "en": "I like the dog.", "zh": "我喜欢这只狗。" },
+    { "en": "Look at the monkey.", "zh": "看那只猴子。" },
+    { "en": "The elephant is big.", "zh": "大象很大。" },
+    { "en": "We love animals!", "zh": "我们爱动物！" }
+  ],
+  "grammar": [
+    { "point": "介绍动物", "desc": "用 It's a + 动物名 介绍动物。", "ex": "It's a panda." },
+    { "point": "询问远处事物", "desc": "用 What's that? 问那是什么。", "ex": "What's that?" },
+    { "point": "表达喜爱", "desc": "用 I like + 动物 表达对动物的喜爱。", "ex": "I like the dog." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "It's a panda.", "question": "听到的是？", "options": ["它是一只熊猫。", "它是一只猫。", "它是一只狗。"], "answer": 0 },
+    { "type": "listen_choose", "audio": "Look at the monkey.", "question": "听到的是？", "options": ["看那只鸭子。", "看那只猴子。", "看那只熊。"], "answer": 1 },
+    { "type": "choose_word", "zh": "大象", "question": "“大象”的英文是？", "options": ["elephant", "tiger", "bird"], "answer": 0 },
+    { "type": "choose_word", "zh": "鸭子", "question": "“鸭子”的英文是？", "options": ["duck", "pig", "bear"], "answer": 0 }
+  ]
+}

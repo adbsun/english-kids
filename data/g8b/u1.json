@@ -1,0 +1,237 @@
+{
+  "book": "g8b",
+  "unit": "u1",
+  "title": "Unit 1 What's the matter?",
+  "subtitle": "健康 · 病痛 · 建议",
+  "words": [
+    {
+      "en": "matter",
+      "zh": "事情",
+      "ph": "/ˈmætə(r)/",
+      "phonics": "ma-t-ter",
+      "ex": "What is the matter?",
+      "exzh": "怎么了？"
+    },
+    {
+      "en": "sore",
+      "zh": "疼痛的",
+      "ph": "/sɔː(r)/",
+      "phonics": "s-or-e",
+      "ex": "I have a sore throat.",
+      "exzh": "我喉咙痛。"
+    },
+    {
+      "en": "cold",
+      "zh": "感冒",
+      "ph": "/kəʊld/",
+      "phonics": "c-ol-d",
+      "ex": "I have a cold.",
+      "exzh": "我感冒了。"
+    },
+    {
+      "en": "stomachache",
+      "zh": "胃痛",
+      "ph": "/ˈstʌməkeɪk/",
+      "phonics": "stu-ma-ch-ache",
+      "ex": "I have a stomachache.",
+      "exzh": "我胃痛。"
+    },
+    {
+      "en": "foot",
+      "zh": "脚",
+      "ph": "/fʊt/",
+      "phonics": "f-oo-t",
+      "ex": "My foot hurts.",
+      "exzh": "我的脚受伤了。"
+    },
+    {
+      "en": "neck",
+      "zh": "脖子",
+      "ph": "/nek/",
+      "phonics": "n-e-ck",
+      "ex": "My neck is sore.",
+      "exzh": "我的脖子痛。"
+    },
+    {
+      "en": "stomach",
+      "zh": "胃",
+      "ph": "/ˈstʌmək/",
+      "phonics": "stu-mach",
+      "ex": "My stomach hurts.",
+      "exzh": "我的胃不舒服。"
+    },
+    {
+      "en": "throat",
+      "zh": "喉咙",
+      "ph": "/θrəʊt/",
+      "phonics": "th-r-oa-t",
+      "ex": "My throat is sore.",
+      "exzh": "我的喉咙痛。"
+    },
+    {
+      "en": "fever",
+      "zh": "发烧",
+      "ph": "/ˈfiːvə(r)/",
+      "phonics": "fe-ver",
+      "ex": "I have a fever.",
+      "exzh": "我发烧了。"
+    },
+    {
+      "en": "cough",
+      "zh": "咳嗽",
+      "ph": "/kɒf/",
+      "phonics": "c-ou-gh",
+      "ex": "I cough a lot.",
+      "exzh": "我咳得很厉害。"
+    },
+    {
+      "en": "rest",
+      "zh": "休息",
+      "ph": "/rest/",
+      "phonics": "r-e-s-t",
+      "ex": "You should rest.",
+      "exzh": "你应该休息。"
+    },
+    {
+      "en": "toothache",
+      "zh": "牙痛",
+      "ph": "/ˈtuːθeɪk/",
+      "phonics": "too-th-ache",
+      "ex": "I have a toothache.",
+      "exzh": "我牙痛。"
+    },
+    {
+      "en": "headache",
+      "zh": "头痛",
+      "ph": "/ˈhedeɪk/",
+      "phonics": "hea-d-ache",
+      "ex": "I have a headache.",
+      "exzh": "我头痛。"
+    },
+    {
+      "en": "hurt",
+      "zh": "受伤",
+      "ph": "/hɜːt/",
+      "phonics": "h-u-r-t",
+      "ex": "My leg hurts.",
+      "exzh": "我的腿受伤了。"
+    },
+    {
+      "en": "passenger",
+      "zh": "乘客",
+      "ph": "/ˈpæsɪndʒə(r)/",
+      "phonics": "pa-sse-ng-er",
+      "ex": "The passenger is kind.",
+      "exzh": "这位乘客很善良。"
+    },
+    {
+      "en": "trouble",
+      "zh": "麻烦",
+      "ph": "/ˈtrʌbl/",
+      "phonics": "tru-b-le",
+      "ex": "I am in trouble.",
+      "exzh": "我有麻烦了。"
+    },
+    {
+      "en": "herself",
+      "zh": "她自己",
+      "ph": "/hɜːˈself/",
+      "phonics": "her-self",
+      "ex": "She helped herself.",
+      "exzh": "她自己照顾自己。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What is the matter? You don’t look well.",
+      "zh": "怎么了？你看起来不太好。"
+    },
+    {
+      "en": "I have a stomachache.",
+      "zh": "我胃痛。"
+    },
+    {
+      "en": "You shouldn’t eat so much next time.",
+      "zh": "下次你不该吃这么多了。"
+    },
+    {
+      "en": "What is the matter with Ben?",
+      "zh": "本怎么了？"
+    },
+    {
+      "en": "He hurt himself. He has a sore back.",
+      "zh": "他伤到自己了。他背痛。"
+    },
+    {
+      "en": "He should lie down and rest.",
+      "zh": "他应该躺下休息。"
+    },
+    {
+      "en": "You need to take breaks from the computer.",
+      "zh": "你需要离开电脑休息一下。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "询问身体状况",
+      "desc": "用 What’s the matter? 询问别人怎么了。",
+      "ex": "What is the matter?"
+    },
+    {
+      "point": "描述病痛",
+      "desc": "用 have a + 病痛 名词，如 have a cold / headache。",
+      "ex": "I have a headache."
+    },
+    {
+      "point": "建议句型",
+      "desc": "用 should / shouldn’t + 动词 给建议。",
+      "ex": "You should rest."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I have a stomachache.",
+      "question": "听到的是？",
+      "options": [
+        "我胃痛。",
+        "我头痛。",
+        "我感冒了。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "发烧",
+      "question": "“发烧”的英文是？",
+      "options": [
+        "fever",
+        "cough",
+        "rest"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "rest 的意思",
+      "question": "“rest”的意思是？",
+      "options": [
+        "休息",
+        "躺下",
+        "麻烦"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "What is the matter?",
+      "question": "听到的是？",
+      "options": [
+        "怎么了？",
+        "你叫什么名字？",
+        "你应该休息。"
+      ],
+      "answer": 0
+    }
+  ]
+}

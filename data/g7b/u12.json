@@ -1,0 +1,45 @@
+{
+  "book": "g7b",
+  "unit": "u12",
+  "title": "Unit 12 What did you do last weekend?",
+  "subtitle": "过去式周末 · 休闲活动 · 经历问答",
+  "words": [
+    { "en": "camp", "zh": "扎营；帐篷", "ph": "/kæmp/", "phonics": "c-a-m-p", "ex": "We camped by the lake.", "exzh": "我们在湖边露营。" },
+    { "en": "lake", "zh": "湖；湖泊", "ph": "/leɪk/", "phonics": "l-a-ke", "ex": "The lake is very quiet.", "exzh": "这个湖很安静。" },
+    { "en": "beach", "zh": "海滩；沙滩", "ph": "/biːtʃ/", "phonics": "b- ea-ch", "ex": "They played on the beach.", "exzh": "他们在海滩上玩。" },
+    { "en": "badminton", "zh": "羽毛球", "ph": "/ˈbædmɪntən/", "phonics": "bad-min-ton", "ex": "I played badminton with friends.", "exzh": "我和朋友打了羽毛球。" },
+    { "en": "sheep", "zh": "羊；绵羊", "ph": "/ʃiːp/", "phonics": "sh-ee-p", "ex": "We saw many sheep on the farm.", "exzh": "我们在农场看到许多羊。" },
+    { "en": "visit", "zh": "参观；拜访", "ph": "/ˈvɪzɪt/", "phonics": "vi-sit", "ex": "I visited my grandma.", "exzh": "我看望了奶奶。" },
+    { "en": "museum", "zh": "博物馆", "ph": "/mjuˈziːəm/", "phonics": "mu-se-um", "ex": "We went to a science museum.", "exzh": "我们去了一个科学博物馆。" },
+    { "en": "butterfly", "zh": "蝴蝶", "ph": "/ˈbʌtəflaɪ/", "phonics": "bu-tter-fly", "ex": "A butterfly is on the flower.", "exzh": "一只蝴蝶落在花上。" },
+    { "en": "visitor", "zh": "游客；访问者", "ph": "/ˈvɪzɪtə(r)/", "phonics": "vi-si-tor", "ex": "The museum had many visitors.", "exzh": "博物馆有许多游客。" },
+    { "en": "tired", "zh": "疲倦的；疲劳的", "ph": "/ˈtaɪəd/", "phonics": "ti-red", "ex": "I was very tired last night.", "exzh": "昨晚我很累。" },
+    { "en": "stayed", "zh": "停留；待（stay的过去式）", "ph": "/steɪd/", "phonics": "st-ay-ed", "ex": "She stayed at home.", "exzh": "她待在家里。" },
+    { "en": "played", "zh": "玩耍（play的过去式）", "ph": "/pleɪd/", "phonics": "pl-ay-ed", "ex": "We played soccer on Sunday.", "exzh": "我们周日踢了足球。" },
+    { "en": "weekend", "zh": "周末", "ph": "/ˌwiːkˈend/", "phonics": "wee-k-end", "ex": "What did you do last weekend?", "exzh": "上周末你做了什么？" },
+    { "en": "natural", "zh": "自然的；天然的", "ph": "/ˈnætʃrəl/", "phonics": "na-tu-ral", "ex": "We saw natural beauty.", "exzh": "我们看到了自然美景。" },
+    { "en": "spent", "zh": "度过；花费（spend的过去式）", "ph": "/spent/", "phonics": "s-p-e-nt", "ex": "I spent a happy weekend.", "exzh": "我度过了一个愉快的周末。" }
+  ],
+  "dialogue": [
+    { "en": "What did you do last weekend?", "zh": "上周末你做了什么？" },
+    { "en": "I played badminton on Saturday.", "zh": "我周六打了羽毛球。" },
+    { "en": "Did you go to the beach?", "zh": "你去海滩了吗？" },
+    { "en": "No, I went to the lake and camped.", "zh": "没有，我去了湖边并露营了。" },
+    { "en": "Did you visit the museum?", "zh": "你参观博物馆了吗？" },
+    { "en": "Yes! I saw a butterfly show.", "zh": "是的！我看了蝴蝶展。" },
+    { "en": "Sounds like you had fun.", "zh": "听起来你玩得很开心。" }
+  ],
+  "grammar": [
+    { "point": "过去式特殊疑问", "desc": "用 What did you do...? 询问过去做了什么，动词用原形。", "ex": "What did you do last weekend? I visited a museum." },
+    { "point": "Did 一般疑问", "desc": "用 Did you...? 提问过去动作，肯定 Yes, I did. / 否定 No, I didn't.", "ex": "Did you camp by the lake? Yes, we did." },
+    { "point": "过去式动词", "desc": "stay→stayed, play→played, go→went, see→saw, spend→spent。", "ex": "She stayed home and read books." },
+    { "point": "feel 过去式", "desc": "用 was / were + 形容词 描述过去感受，如 tired / happy。", "ex": "I was tired but happy." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "What did you do last weekend?", "question": "听到的是？", "options": ["上周末你做了什么？", "昨天你做了什么？", "下周末你打算做什么？"], "answer": 0 },
+    { "type": "listen_choose", "audio": "We camped by the lake.", "question": "听到的是？", "options": ["我们在湖边露营。", "我们在海边玩耍。", "我们在农场骑马。"], "answer": 0 },
+    { "type": "choose_word", "zh": "蝴蝶", "question": "“蝴蝶”的英文是？", "options": ["butterfly", "butter", "battery"], "answer": 0 },
+    { "type": "choose_word", "zh": "海滩；沙滩", "question": "“海滩”的英文是？", "options": ["beach", "beard", "bench"], "answer": 0 },
+    { "type": "choose_word", "zh": "疲倦的；疲劳的", "question": "“疲倦的”的英文是？", "options": ["tired", "tiger", "timer"], "answer": 0 }
+  ]
+}

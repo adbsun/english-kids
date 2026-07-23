@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u5",
+  "title": "Unit 5 What were you doing when the rainstorm came?",
+  "subtitle": "过去进行时 · 暴风雨",
+  "words": [
+    {
+      "en": "rainstorm",
+      "zh": "暴风雨",
+      "ph": "/ˈreɪnstɔːrm/",
+      "phonics": "rain-storm",
+      "ex": "A rainstorm came last night.",
+      "exzh": "昨晚来了一场暴风雨。"
+    },
+    {
+      "en": "alarm",
+      "zh": "闹钟；警报",
+      "ph": "/əˈlɑːrm/",
+      "phonics": "a-larm",
+      "ex": "The alarm woke me up.",
+      "exzh": "闹钟把我吵醒了。"
+    },
+    {
+      "en": "begin",
+      "zh": "开始",
+      "ph": "/bɪˈɡɪn/",
+      "phonics": "be-gi-n",
+      "ex": "It began to rain.",
+      "exzh": "开始下雨了。"
+    },
+    {
+      "en": "heavily",
+      "zh": "大量地；猛烈地",
+      "ph": "/ˈhevɪli/",
+      "phonics": "heavi-ly",
+      "ex": "It rained heavily.",
+      "exzh": "雨下得很大。"
+    },
+    {
+      "en": "suddenly",
+      "zh": "突然",
+      "ph": "/ˈsʌdənli/",
+      "phonics": "su-d-den-ly",
+      "ex": "Suddenly the wind stopped.",
+      "exzh": "突然风停了。"
+    },
+    {
+      "en": "strange",
+      "zh": "奇怪的",
+      "ph": "/streɪndʒ/",
+      "phonics": "s-t-r-a-n-ge",
+      "ex": "There was a strange noise.",
+      "exzh": "有一种奇怪的声音。"
+    },
+    {
+      "en": "light",
+      "zh": "光；灯",
+      "ph": "/laɪt/",
+      "phonics": "l-i-gh-t",
+      "ex": "The light went out.",
+      "exzh": "灯灭了。"
+    },
+    {
+      "en": "match",
+      "zh": "火柴",
+      "ph": "/mætʃ/",
+      "phonics": "m-a-t-ch",
+      "ex": "He lit a match.",
+      "exzh": "他划了一根火柴。"
+    },
+    {
+      "en": "beat",
+      "zh": "敲打",
+      "ph": "/biːt/",
+      "phonics": "b-ea-t",
+      "ex": "The rain beat against the window.",
+      "exzh": "雨点敲打着窗户。"
+    },
+    {
+      "en": "against",
+      "zh": "碰；靠",
+      "ph": "/əˈɡenst/",
+      "phonics": "a-gain-st",
+      "ex": "The boy stood against the wall.",
+      "exzh": "男孩靠墙站着。"
+    },
+    {
+      "en": "storm",
+      "zh": "暴风雨",
+      "ph": "/stɔːrm/",
+      "phonics": "s-t-or-m",
+      "ex": "The storm was terrible.",
+      "exzh": "那场暴风雨很可怕。"
+    },
+    {
+      "en": "wind",
+      "zh": "风",
+      "ph": "/wɪnd/",
+      "phonics": "w-i-nd",
+      "ex": "The wind is blowing hard.",
+      "exzh": "风刮得很猛。"
+    },
+    {
+      "en": "report",
+      "zh": "报道；报告",
+      "ph": "/rɪˈpɔːrt/",
+      "phonics": "re-port",
+      "ex": "The news reported the storm.",
+      "exzh": "新闻报道了这场暴风雨。"
+    },
+    {
+      "en": "area",
+      "zh": "地区",
+      "ph": "/ˈeriə/",
+      "phonics": "a-re-a",
+      "ex": "This area had heavy rain.",
+      "exzh": "这个地区下了大雨。"
+    },
+    {
+      "en": "wood",
+      "zh": "木头",
+      "ph": "/wʊd/",
+      "phonics": "w-oo-d",
+      "ex": "We need some wood for fire.",
+      "exzh": "我们需要一些木头生火。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What were you doing when the rainstorm came?",
+      "zh": "暴风雨来的时候你在做什么？"
+    },
+    {
+      "en": "I was reading in the library.",
+      "zh": "我正在图书馆看书。"
+    },
+    {
+      "en": "My alarm didn't go off.",
+      "zh": "我的闹钟没响。"
+    },
+    {
+      "en": "It began to rain heavily.",
+      "zh": "开始下大雨了。"
+    },
+    {
+      "en": "The wind beat against the windows.",
+      "zh": "风拍打在窗户上。"
+    },
+    {
+      "en": "Suddenly the light went out.",
+      "zh": "突然灯灭了。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "过去进行时结构",
+      "desc": "用 was/were + 动词-ing 表示过去某时正在进行的动作。",
+      "ex": "I was reading in the library."
+    },
+    {
+      "point": "when 引导过去动作",
+      "desc": "when 后接一般过去时，表示动作被打断。",
+      "ex": "I was sleeping when the phone rang."
+    },
+    {
+      "point": "while 引导持续动作",
+      "desc": "while 后接过去进行时，表示两段动作同时进行。",
+      "ex": "While I was cooking, he was watching TV."
+    },
+    {
+      "point": "过去进行时疑问句",
+      "desc": "用 What were you doing...? 询问过去某时正在做什么。",
+      "ex": "What were you doing at eight?"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "I was reading when the rainstorm came.",
+      "question": "听到的是？",
+      "options": [
+        "暴风雨来时我正在看书。",
+        "暴风雨来时我正在睡觉。",
+        "我开始下大雨了。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "闹钟",
+      "question": "“闹钟”的英文是？",
+      "options": [
+        "alarm",
+        "match",
+        "light"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "突然",
+      "question": "“突然”的英文是？",
+      "options": [
+        "suddenly",
+        "strange",
+        "heavily"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "The wind beat against the windows.",
+      "question": "听到的是？",
+      "options": [
+        "风拍打在窗户上。",
+        "雨下得很大。",
+        "灯灭了。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "靠；碰",
+      "question": "“靠；碰”的英文是？",
+      "options": [
+        "against",
+        "beat",
+        "report"
+      ],
+      "answer": 0
+    }
+  ]
+}

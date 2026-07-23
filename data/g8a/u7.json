@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u7",
+  "title": "Unit 7 Will people have robots?",
+  "subtitle": "将来预测 · 科技生活",
+  "words": [
+    {
+      "en": "paper",
+      "zh": "纸；论文",
+      "ph": "/ˈpeɪpər/",
+      "phonics": "pa-per",
+      "ex": "People will use less paper.",
+      "exzh": "人们将使用更少的纸。"
+    },
+    {
+      "en": "pollution",
+      "zh": "污染",
+      "ph": "/pəˈluːʃn/",
+      "phonics": "po-llu-tion",
+      "ex": "We must stop air pollution.",
+      "exzh": "我们必须停止空气污染。"
+    },
+    {
+      "en": "predict",
+      "zh": "预测",
+      "ph": "/prɪˈdɪkt/",
+      "phonics": "pre-dict",
+      "ex": "Can you predict the future?",
+      "exzh": "你能预测未来吗？"
+    },
+    {
+      "en": "future",
+      "zh": "未来",
+      "ph": "/ˈfjuːtʃər/",
+      "phonics": "fu-ture",
+      "ex": "Robots will help us in the future.",
+      "exzh": "未来机器人会帮助我们。"
+    },
+    {
+      "en": "environment",
+      "zh": "环境",
+      "ph": "/ɪnˈvaɪrənmənt/",
+      "phonics": "en-vi-ron-ment",
+      "ex": "We should protect the environment.",
+      "exzh": "我们应该保护环境。"
+    },
+    {
+      "en": "planet",
+      "zh": "行星",
+      "ph": "/ˈplænɪt/",
+      "phonics": "pla-net",
+      "ex": "Earth is our home planet.",
+      "exzh": "地球是我们的家园行星。"
+    },
+    {
+      "en": "peace",
+      "zh": "和平",
+      "ph": "/piːs/",
+      "phonics": "p-ee-ce",
+      "ex": "People will live in peace.",
+      "exzh": "人们将和平生活。"
+    },
+    {
+      "en": "sea",
+      "zh": "海洋",
+      "ph": "/siː/",
+      "phonics": "s-ee",
+      "ex": "There will be fewer fish in the sea.",
+      "exzh": "海里会有更少的鱼。"
+    },
+    {
+      "en": "sky",
+      "zh": "天空",
+      "ph": "/skaɪ/",
+      "phonics": "s-k-y",
+      "ex": "The sky will be blue again.",
+      "exzh": "天空会再次变蓝。"
+    },
+    {
+      "en": "astronaut",
+      "zh": "宇航员",
+      "ph": "/ˈæstrənɔːt/",
+      "phonics": "as-tro-nau-t",
+      "ex": "He wants to be an astronaut.",
+      "exzh": "他想当宇航员。"
+    },
+    {
+      "en": "already",
+      "zh": "已经",
+      "ph": "/ɔːlˈredi/",
+      "phonics": "al-rea-dy",
+      "ex": "Robots are already here.",
+      "exzh": "机器人已经出现了。"
+    },
+    {
+      "en": "believe",
+      "zh": "相信",
+      "ph": "/bɪˈliːv/",
+      "phonics": "be-lie-ve",
+      "ex": "I believe people will fly to Mars.",
+      "exzh": "我相信人们会飞往火星。"
+    },
+    {
+      "en": "dangerous",
+      "zh": "危险的",
+      "ph": "/ˈdeɪndʒərəs/",
+      "phonics": "dan-ger-ous",
+      "ex": "Space travel is dangerous.",
+      "exzh": "太空旅行很危险。"
+    },
+    {
+      "en": "world",
+      "zh": "世界",
+      "ph": "/wɜːrld/",
+      "phonics": "w-or-l-d",
+      "ex": "The world will be different.",
+      "exzh": "世界将变得不同。"
+    },
+    {
+      "en": "disagree",
+      "zh": "不同意",
+      "ph": "/ˌdɪsəˈɡriː/",
+      "phonics": "dis-a-gree",
+      "ex": "I disagree with you.",
+      "exzh": "我不同意你的看法。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Will people have robots in their homes?",
+      "zh": "人们家里会有机器人吗？"
+    },
+    {
+      "en": "Yes, they will.",
+      "zh": "是的，会有。"
+    },
+    {
+      "en": "Will kids go to school in the future?",
+      "zh": "将来孩子们会去上学吗？"
+    },
+    {
+      "en": "No, they won't. They'll study at home.",
+      "zh": "不，不会。他们会在家学习。"
+    },
+    {
+      "en": "Will the environment be better?",
+      "zh": "环境会变得更好吗？"
+    },
+    {
+      "en": "I believe it will.",
+      "zh": "我相信会的。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "will 表将来预测",
+      "desc": "用 will + 动词原形 表示对未来的预测，否定用 won't。",
+      "ex": "People will have robots."
+    },
+    {
+      "point": "一般疑问句与回答",
+      "desc": "Will 提前构成疑问句，肯定答 Yes,...will. 否定答 No,...won't.",
+      "ex": "Will kids go to school? No, they won't."
+    },
+    {
+      "point": "there will be",
+      "desc": "用 there will be 表示“将来会有……”。",
+      "ex": "There will be more trees."
+    },
+    {
+      "point": "fewer / less 比较",
+      "desc": "可数名词用 fewer，不可数用 less 表示“更少的”。",
+      "ex": "There will be less pollution."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "People will have robots in their homes.",
+      "question": "听到的是？",
+      "options": [
+        "人们家里会有机器人。",
+        "人们家里会有电脑。",
+        "人们将保护环境。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "污染",
+      "question": "“污染”的英文是？",
+      "options": [
+        "pollution",
+        "planet",
+        "future"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "宇航员",
+      "question": "“宇航员”的英文是？",
+      "options": [
+        "astronaut",
+        "peace",
+        "sky"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I believe the world will be better.",
+      "question": "听到的是？",
+      "options": [
+        "我相信世界会变得更好。",
+        "我相信环境会被破坏。",
+        "我相信人们会去火星。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "预测",
+      "question": "“预测”的英文是？",
+      "options": [
+        "predict",
+        "believe",
+        "disagree"
+      ],
+      "answer": 0
+    }
+  ]
+}

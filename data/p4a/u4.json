@@ -1,0 +1,143 @@
+{
+  "book": "p4a",
+  "unit": "u4",
+  "title": "Unit 4 My home",
+  "subtitle": "房间 · 家具 · 家庭",
+  "words": [
+    {
+      "en": "bedroom",
+      "zh": "卧室",
+      "ph": "/ˈbedruːm/",
+      "phonics": "bed-room",
+      "ex": "This is my bedroom.",
+      "exzh": "这是我的卧室。"
+    },
+    {
+      "en": "living room",
+      "zh": "客厅",
+      "ph": "/ˈlɪvɪŋ ruːm/",
+      "phonics": "li-ving room",
+      "ex": "We watch TV in the living room.",
+      "exzh": "我们在客厅看电视。"
+    },
+    {
+      "en": "study",
+      "zh": "书房",
+      "ph": "/ˈstʌdi/",
+      "phonics": "stu-dy",
+      "ex": "He is in the study.",
+      "exzh": "他在书房里。"
+    },
+    {
+      "en": "kitchen",
+      "zh": "厨房",
+      "ph": "/ˈkɪtʃɪn/",
+      "phonics": "ki-tch-en",
+      "ex": "Mom is in the kitchen.",
+      "exzh": "妈妈在厨房里。"
+    },
+    {
+      "en": "bathroom",
+      "zh": "浴室",
+      "ph": "/ˈbɑːθruːm/",
+      "phonics": "bath-room",
+      "ex": "Where is the bathroom?",
+      "exzh": "浴室在哪里？"
+    },
+    {
+      "en": "bed",
+      "zh": "床",
+      "ph": "/bed/",
+      "phonics": "b-e-d",
+      "ex": "I have a big bed.",
+      "exzh": "我有一张大床。"
+    },
+    {
+      "en": "phone",
+      "zh": "电话",
+      "ph": "/fəʊn/",
+      "phonics": "ph-o-ne",
+      "ex": "Answer the phone.",
+      "exzh": "接电话。"
+    },
+    {
+      "en": "table",
+      "zh": "桌子",
+      "ph": "/ˈteɪbl/",
+      "phonics": "ta-ble",
+      "ex": "The book is on the table.",
+      "exzh": "书在桌子上。"
+    },
+    {
+      "en": "sofa",
+      "zh": "沙发",
+      "ph": "/ˈsəʊfə/",
+      "phonics": "so-fa",
+      "ex": "Sit on the sofa.",
+      "exzh": "坐在沙发上。"
+    },
+    {
+      "en": "fridge",
+      "zh": "冰箱",
+      "ph": "/frɪdʒ/",
+      "phonics": "f-ri-d-ge",
+      "ex": "The milk is in the fridge.",
+      "exzh": "牛奶在冰箱里。"
+    }
+  ],
+  "dialogue": [
+    { "en": "Welcome to my home!", "zh": "欢迎来到我家！" },
+    { "en": "Where is your dad?", "zh": "你爸爸在哪里？" },
+    { "en": "He is in the study.", "zh": "他在书房里。" },
+    { "en": "Is Mum in the kitchen?", "zh": "妈妈在厨房里吗？" },
+    { "en": "No, she is in the living room.", "zh": "不，她在客厅里。" },
+    { "en": "Let's watch TV on the sofa!", "zh": "我们坐在沙发上看电视吧！" }
+  ],
+  "grammar": [
+    {
+      "point": "房间名称",
+      "desc": "bedroom 卧室, living room 客厅, study 书房, kitchen 厨房, bathroom 浴室，用来表达家里的不同房间。",
+      "ex": "This is my bedroom. 这是我的卧室。"
+    },
+    {
+      "point": "Where is ...? 与 in + 房间",
+      "desc": "用 Where is + 人? 询问某人在哪里，用 He/She is in the + 房间 回答。",
+      "ex": "— Where is Mum? — She is in the kitchen."
+    },
+    {
+      "point": "家具词汇与 on/in",
+      "desc": "bed 床, sofa 沙发, table 桌子, phone 电话, fridge 冰箱，可搭配方位介词使用。",
+      "ex": "The book is on the table. 书在桌子上。"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["bedroom", "kitchen", "bathroom"],
+      "answer": 1,
+      "audio": "kitchen"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：沙发",
+      "options": ["sofa", "bed", "fridge"],
+      "answer": 0,
+      "zh": "沙发"
+    },
+    {
+      "type": "listen_choose",
+      "question": "听一听，选出你听到的单词",
+      "options": ["study", "table", "phone"],
+      "answer": 2,
+      "audio": "phone"
+    },
+    {
+      "type": "choose_word",
+      "question": "选出与中文对应的英文：客厅",
+      "options": ["living room", "bedroom", "study"],
+      "answer": 0,
+      "zh": "客厅"
+    }
+  ]
+}

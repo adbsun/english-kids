@@ -1,0 +1,229 @@
+{
+  "book": "g9",
+  "unit": "u3",
+  "title": "Unit 3 Could you please tell me where the restrooms are?",
+  "subtitle": "礼貌请求 · 问路与指路 · 宾语从句",
+  "words": [
+    {
+      "en": "restroom",
+      "zh": "洗手间；卫生间",
+      "ph": "/ˈrestruːm/",
+      "phonics": "r-e-st-r-oo-m",
+      "ex": "Could you please tell me where the restrooms are?",
+      "exzh": "你能告诉我洗手间在哪里吗？"
+    },
+    {
+      "en": "stamp",
+      "zh": "邮票",
+      "ph": "/stæmp/",
+      "phonics": "s-t-a-m-p",
+      "ex": "I need a stamp to mail this letter.",
+      "exzh": "我需要一张邮票来寄这封信。"
+    },
+    {
+      "en": "postcard",
+      "zh": "明信片",
+      "ph": "/ˈpəʊstkɑːd/",
+      "phonics": "p-o-st-c-a-r-d",
+      "ex": "She sent me a postcard from Paris.",
+      "exzh": "她从巴黎给我寄了一张明信片。"
+    },
+    {
+      "en": "pardon",
+      "zh": "原谅；请再说一遍",
+      "ph": "/ˈpɑːdn/",
+      "phonics": "p-a-r-d-o-n",
+      "ex": "Pardon? I didn't catch what you said.",
+      "exzh": "抱歉？我没听清你说的话。"
+    },
+    {
+      "en": "rush",
+      "zh": "仓促；急促",
+      "ph": "/rʌʃ/",
+      "phonics": "r-u-sh",
+      "ex": "Don't rush. We still have time.",
+      "exzh": "别急。我们还有时间。"
+    },
+    {
+      "en": "suggest",
+      "zh": "建议；提议",
+      "ph": "/səˈdʒest/",
+      "phonics": "s-u-gg-e-st",
+      "ex": "I suggest going to the library first.",
+      "exzh": "我建议先去图书馆。"
+    },
+    {
+      "en": "pass",
+      "zh": "经过；通过",
+      "ph": "/pɑːs/",
+      "phonics": "p-a-ss",
+      "ex": "Please pass the post office on your left.",
+      "exzh": "请经过你左手边的邮局。"
+    },
+    {
+      "en": "staff",
+      "zh": "工作人员；职员",
+      "ph": "/stɑːf/",
+      "phonics": "s-t-a-ff",
+      "ex": "The staff in the shop are very friendly.",
+      "exzh": "店里的工作人员很友好。"
+    },
+    {
+      "en": "grape",
+      "zh": "葡萄",
+      "ph": "/ɡreɪp/",
+      "phonics": "g-r-a-pe",
+      "ex": "These grapes are sweet and fresh.",
+      "exzh": "这些葡萄又甜又新鲜。"
+    },
+    {
+      "en": "central",
+      "zh": "中心的；中央的",
+      "ph": "/ˈsentrəl/",
+      "phonics": "c-e-n-t-r-a-l",
+      "ex": "The bank is in the central part of the city.",
+      "exzh": "那家银行在这座城市的中心地带。"
+    },
+    {
+      "en": "mail",
+      "zh": "邮寄；邮件",
+      "ph": "/meɪl/",
+      "phonics": "m-ai-l",
+      "ex": "I will mail the package tomorrow.",
+      "exzh": "我明天会把包裹寄出去。"
+    },
+    {
+      "en": "corner",
+      "zh": "角落；拐角",
+      "ph": "/ˈkɔːnə(r)/",
+      "phonics": "c-o-r-ner",
+      "ex": "Turn left at the second corner.",
+      "exzh": "在第二个拐角左转。"
+    },
+    {
+      "en": "polite",
+      "zh": "有礼貌的",
+      "ph": "/pəˈlaɪt/",
+      "phonics": "p-o-li-te",
+      "ex": "It is polite to say 'thank you'.",
+      "exzh": "说「谢谢」是有礼貌的。"
+    },
+    {
+      "en": "request",
+      "zh": "请求；要求",
+      "ph": "/rɪˈkwest/",
+      "phonics": "r-e-qu-e-st",
+      "ex": "He made a request for some water.",
+      "exzh": "他要了一些水。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Excuse me, could you please tell me where the restrooms are?",
+      "zh": "打扰一下，你能告诉我洗手间在哪里吗？"
+    },
+    {
+      "en": "Sure. They're on the second floor, next to the bookstore.",
+      "zh": "当然。它们在二楼，书店旁边。"
+    },
+    {
+      "en": "Do you know when the bookstore closes today?",
+      "zh": "你知道书店今天什么时候关门吗？"
+    },
+    {
+      "en": "It closes at 8:00 p.m. You should hurry.",
+      "zh": "它晚上8点关门。你应该快点。"
+    },
+    {
+      "en": "Could you please tell me how to get to the post office?",
+      "zh": "你能告诉我怎么去邮局吗？"
+    },
+    {
+      "en": "Go along the street and turn left at the second corner.",
+      "zh": "沿着这条街走，在第二个拐角左转。"
+    },
+    {
+      "en": "Thanks for your help. You're so polite.",
+      "zh": "谢谢你的帮助。你真有礼貌。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "礼貌请求 Could you please ...?",
+      "desc": "用 Could you please + 动词原形? 提出有礼貌的请求，比 Can you 更委婉。",
+      "ex": "Could you please tell me where the restrooms are?"
+    },
+    {
+      "point": "宾语从句用陈述语序",
+      "desc": "在 Could you tell me / Do you know 后接宾语从句时，从句要用主语+谓语的陈述语序，而非疑问语序。",
+      "ex": "Do you know when the bookstore closes?"
+    },
+    {
+      "point": "问路与指路",
+      "desc": "用 Go along..., turn left/right at... 描述路线；用 next to / on the ... floor 表示方位。",
+      "ex": "Go along the street and turn left at the second corner."
+    },
+    {
+      "point": "表示建议 suggest",
+      "desc": "suggest 后接动词-ing 形式或名词，表示「建议做某事」。",
+      "ex": "I suggest going to the library first."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Could you please tell me where the restrooms are?",
+      "question": "听到的是？",
+      "options": [
+        "你能告诉我洗手间在哪里吗？",
+        "你知道书店几点关门吗？",
+        "沿着这条街走到拐角。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "邮票",
+      "question": "“邮票”的英文是？",
+      "options": [
+        "stamp",
+        "grape",
+        "mail"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Go along the street and turn left at the second corner.",
+      "question": "听到的是？",
+      "options": [
+        "它们在二楼，书店旁边。",
+        "沿着这条街走，在第二个拐角左转。",
+        "你真有礼貌，谢谢你。"
+      ],
+      "answer": 1
+    },
+    {
+      "type": "choose_word",
+      "zh": "有礼貌的",
+      "question": "“有礼貌的”的英文是？",
+      "options": [
+        "polite",
+        "central",
+        "rush"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "建议；提议",
+      "question": "“建议”的英文是？",
+      "options": [
+        "suggest",
+        "pass",
+        "staff"
+      ],
+      "answer": 0
+    }
+  ]
+}

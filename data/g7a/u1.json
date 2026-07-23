@@ -1,0 +1,229 @@
+{
+  "book": "g7a",
+  "unit": "u1",
+  "title": "Unit 1 My name's Gina.",
+  "subtitle": "姓名 · 问候 · 数字",
+  "words": [
+    {
+      "en": "name",
+      "zh": "名字",
+      "ph": "/neɪm/",
+      "phonics": "n-a-me",
+      "ex": "My name is Gina.",
+      "exzh": "我的名字是吉娜。"
+    },
+    {
+      "en": "nice",
+      "zh": "好的",
+      "ph": "/naɪs/",
+      "phonics": "n-i-ce",
+      "ex": "Nice to meet you.",
+      "exzh": "很高兴见到你。"
+    },
+    {
+      "en": "meet",
+      "zh": "遇见",
+      "ph": "/miːt/",
+      "phonics": "m-ee-t",
+      "ex": "Glad to meet you.",
+      "exzh": "很高兴遇见你。"
+    },
+    {
+      "en": "too",
+      "zh": "也",
+      "ph": "/tuː/",
+      "phonics": "t-oo",
+      "ex": "I am fine, too.",
+      "exzh": "我也很好。"
+    },
+    {
+      "en": "your",
+      "zh": "你的",
+      "ph": "/jɔː(r)/",
+      "phonics": "y-our",
+      "ex": "What is your name?",
+      "exzh": "你叫什么名字？"
+    },
+    {
+      "en": "his",
+      "zh": "他的",
+      "ph": "/hɪz/",
+      "phonics": "h-i-s",
+      "ex": "His name is Eric.",
+      "exzh": "他的名字是埃里克。"
+    },
+    {
+      "en": "her",
+      "zh": "她的",
+      "ph": "/hɜː(r)/",
+      "phonics": "h-er",
+      "ex": "Her name is Mary.",
+      "exzh": "她的名字是玛丽。"
+    },
+    {
+      "en": "she",
+      "zh": "她",
+      "ph": "/ʃiː/",
+      "phonics": "sh-e",
+      "ex": "She is my friend.",
+      "exzh": "她是我的朋友。"
+    },
+    {
+      "en": "he",
+      "zh": "他",
+      "ph": "/hiː/",
+      "phonics": "h-e",
+      "ex": "He is a student.",
+      "exzh": "他是一名学生。"
+    },
+    {
+      "en": "first",
+      "zh": "第一",
+      "ph": "/fɜːst/",
+      "phonics": "f-i-r-st",
+      "ex": "My first name is Gina.",
+      "exzh": "我的名字是吉娜。"
+    },
+    {
+      "en": "last",
+      "zh": "最后的",
+      "ph": "/lɑːst/",
+      "phonics": "l-a-s-t",
+      "ex": "My last name is Smith.",
+      "exzh": "我的姓是史密斯。"
+    },
+    {
+      "en": "number",
+      "zh": "号码",
+      "ph": "/ˈnʌmbə(r)/",
+      "phonics": "nu-m-ber",
+      "ex": "My phone number is 123.",
+      "exzh": "我的电话号码是123。"
+    },
+    {
+      "en": "friend",
+      "zh": "朋友",
+      "ph": "/frend/",
+      "phonics": "f-ri-end",
+      "ex": "She is my friend.",
+      "exzh": "她是我的朋友。"
+    },
+    {
+      "en": "China",
+      "zh": "中国",
+      "ph": "/ˈtʃaɪnə/",
+      "phonics": "Chi-na",
+      "ex": "I am from China.",
+      "exzh": "我来自中国。"
+    },
+    {
+      "en": "middle",
+      "zh": "中间的",
+      "ph": "/ˈmɪdl/",
+      "phonics": "mi-ddle",
+      "ex": "I am in middle school.",
+      "exzh": "我在读初中。"
+    },
+    {
+      "en": "school",
+      "zh": "学校",
+      "ph": "/skuːl/",
+      "phonics": "s-ch-oo-l",
+      "ex": "This is my school.",
+      "exzh": "这是我的学校。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Good morning! I am Cindy.",
+      "zh": "早上好！我是辛迪。"
+    },
+    {
+      "en": "Hello, Cindy! I am Dale.",
+      "zh": "你好，辛迪！我是戴尔。"
+    },
+    {
+      "en": "Nice to meet you!",
+      "zh": "很高兴见到你！"
+    },
+    {
+      "en": "What is your name?",
+      "zh": "你叫什么名字？"
+    },
+    {
+      "en": "My name is Gina.",
+      "zh": "我的名字是吉娜。"
+    },
+    {
+      "en": "I am Jenny. Nice to meet you, Gina.",
+      "zh": "我是珍妮。很高兴见到你，吉娜。"
+    },
+    {
+      "en": "My phone number is 281-9176.",
+      "zh": "我的电话号码是281-9176。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "自我介绍",
+      "desc": "用 My name’s / I’m + 名字 介绍自己。",
+      "ex": "My name is Gina."
+    },
+    {
+      "point": "询问名字",
+      "desc": "用 What’s your name? 问别人名字。",
+      "ex": "What is your name?"
+    },
+    {
+      "point": "问候用语",
+      "desc": "用 Nice to meet you! 表达很高兴认识对方。",
+      "ex": "Nice to meet you!"
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "My name is Gina.",
+      "question": "听到的是？",
+      "options": [
+        "我的名字是吉娜。",
+        "我的名字是辛迪。",
+        "很高兴见到你。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "他的",
+      "question": "“他的”的英文是？",
+      "options": [
+        "his",
+        "her",
+        "your"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "号码",
+      "question": "“号码”的英文是？",
+      "options": [
+        "number",
+        "name",
+        "school"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "Nice to meet you!",
+      "question": "听到的是？",
+      "options": [
+        "很高兴见到你！",
+        "你叫什么名字？",
+        "我来自中国。"
+      ],
+      "answer": 0
+    }
+  ]
+}

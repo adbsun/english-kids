@@ -1,0 +1,233 @@
+{
+  "book": "g8a",
+  "unit": "u9",
+  "title": "Unit 9 Can you come to my party?",
+  "subtitle": "邀请与回应",
+  "words": [
+    {
+      "en": "prepare",
+      "zh": "准备",
+      "ph": "/prɪˈper/",
+      "phonics": "pre-pare",
+      "ex": "I must prepare for the exam.",
+      "exzh": "我必须为考试做准备。"
+    },
+    {
+      "en": "exam",
+      "zh": "考试",
+      "ph": "/ɪɡˈzæm/",
+      "phonics": "ex-am",
+      "ex": "I have an exam tomorrow.",
+      "exzh": "我明天有考试。"
+    },
+    {
+      "en": "flu",
+      "zh": "流感",
+      "ph": "/fluː/",
+      "phonics": "f-l-u",
+      "ex": "She has the flu.",
+      "exzh": "她得了流感。"
+    },
+    {
+      "en": "available",
+      "zh": "有空的",
+      "ph": "/əˈveɪləbl/",
+      "phonics": "a-vai-la-ble",
+      "ex": "Are you available on Sunday?",
+      "exzh": "你周日有空吗？"
+    },
+    {
+      "en": "until",
+      "zh": "直到",
+      "ph": "/ənˈtɪl/",
+      "phonics": "un-til",
+      "ex": "Wait here until I come back.",
+      "exzh": "在这儿等到我回来。"
+    },
+    {
+      "en": "hang",
+      "zh": "悬挂；闲逛",
+      "ph": "/hæŋ/",
+      "phonics": "h-a-ng",
+      "ex": "Let's hang out together.",
+      "exzh": "我们一起出去玩吧。"
+    },
+    {
+      "en": "catch",
+      "zh": "赶上；抓住",
+      "ph": "/kætʃ/",
+      "phonics": "c-a-t-ch",
+      "ex": "I must catch the bus.",
+      "exzh": "我必须赶上公交车。"
+    },
+    {
+      "en": "invite",
+      "zh": "邀请",
+      "ph": "/ɪnˈvaɪt/",
+      "phonics": "in-vite",
+      "ex": "Can you invite him to the party?",
+      "exzh": "你能邀请他参加派对吗？"
+    },
+    {
+      "en": "accept",
+      "zh": "接受",
+      "ph": "/əkˈsept/",
+      "phonics": "ac-cept",
+      "ex": "I accept your invitation.",
+      "exzh": "我接受你的邀请。"
+    },
+    {
+      "en": "refuse",
+      "zh": "拒绝",
+      "ph": "/rɪˈfjuːz/",
+      "phonics": "re-fuse",
+      "ex": "He refused my invitation.",
+      "exzh": "他拒绝了我的邀请。"
+    },
+    {
+      "en": "invitation",
+      "zh": "邀请；请柬",
+      "ph": "/ˌɪnvɪˈteɪʃn/",
+      "phonics": "in-vi-ta-tion",
+      "ex": "Thanks for your invitation.",
+      "exzh": "谢谢你的邀请。"
+    },
+    {
+      "en": "glad",
+      "zh": "高兴的",
+      "ph": "/ɡlæd/",
+      "phonics": "g-l-a-d",
+      "ex": "I'm glad to help you.",
+      "exzh": "我很高兴帮助你。"
+    },
+    {
+      "en": "print",
+      "zh": "打印",
+      "ph": "/prɪnt/",
+      "phonics": "p-r-i-nt",
+      "ex": "Please print the letter.",
+      "exzh": "请打印这封信。"
+    },
+    {
+      "en": "sad",
+      "zh": "伤心的",
+      "ph": "/sæd/",
+      "phonics": "s-a-d",
+      "ex": "I'm sad you can't come.",
+      "exzh": "你不能来我很遗憾。"
+    },
+    {
+      "en": "reply",
+      "zh": "回复",
+      "ph": "/rɪˈplaɪ/",
+      "phonics": "re-ply",
+      "ex": "Please reply to my email.",
+      "exzh": "请回复我的邮件。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "Can you come to my party on Saturday?",
+      "zh": "你周六能来我的派对吗？"
+    },
+    {
+      "en": "Sure, I'd love to.",
+      "zh": "当然，我很乐意。"
+    },
+    {
+      "en": "I'm sorry. I'm not available.",
+      "zh": "抱歉，我没空。"
+    },
+    {
+      "en": "I have to prepare for an exam.",
+      "zh": "我得准备考试。"
+    },
+    {
+      "en": "Maybe another time.",
+      "zh": "也许改天吧。"
+    },
+    {
+      "en": "Thanks for inviting me.",
+      "zh": "谢谢邀请我。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "Can you...? 邀请",
+      "desc": "用 Can you come to...? 发出邀请。",
+      "ex": "Can you come to my party?"
+    },
+    {
+      "point": "接受邀请",
+      "desc": "用 Sure, I'd love to. / Yes, I'd love to. 接受邀请。",
+      "ex": "Sure, I'd love to."
+    },
+    {
+      "point": "拒绝邀请",
+      "desc": "用 I'm sorry, I can't. / I have to... 礼貌拒绝并说明原因。",
+      "ex": "I'm sorry, I have to study."
+    },
+    {
+      "point": "have to 表义务",
+      "desc": "用 have to + 动词原形 表示客观的“必须”。",
+      "ex": "I have to prepare for the exam."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Can you come to my party on Saturday?",
+      "question": "听到的是？",
+      "options": [
+        "你周六能来我的派对吗？",
+        "你周日有空吗？",
+        "你能邀请他吗？"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "准备",
+      "question": "“准备”的英文是？",
+      "options": [
+        "prepare",
+        "catch",
+        "refuse"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "拒绝",
+      "question": "“拒绝”的英文是？",
+      "options": [
+        "refuse",
+        "accept",
+        "hang"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "I'm sorry, I have to prepare for an exam.",
+      "question": "听到的是？",
+      "options": [
+        "抱歉，我得准备考试。",
+        "抱歉，我得了流感。",
+        "当然，我很乐意。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "邀请",
+      "question": "“邀请”的英文是？",
+      "options": [
+        "invite",
+        "flu",
+        "reply"
+      ],
+      "answer": 0
+    }
+  ]
+}

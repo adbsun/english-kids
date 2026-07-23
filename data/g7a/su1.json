@@ -1,0 +1,44 @@
+{
+  "book": "g7a",
+  "unit": "su1",
+  "title": "Starter Unit 1 Good morning!",
+  "subtitle": "字母 Aa-Hh · 问候 · 自我介绍",
+  "words": [
+    { "en": "good", "zh": "好的", "ph": "/ɡʊd/", "phonics": "g-oo-d", "ex": "Good morning, Cindy!", "exzh": "早上好，辛迪！" },
+    { "en": "morning", "zh": "早晨；上午", "ph": "/ˈmɔːnɪŋ/", "phonics": "m-or-ning", "ex": "I read in the morning.", "exzh": "我早上读书。" },
+    { "en": "hello", "zh": "你好", "ph": "/həˈləʊ/", "phonics": "h-e-l-lo", "ex": "Hello, I am Bob.", "exzh": "你好，我是鲍勃。" },
+    { "en": "hi", "zh": "嗨；你好", "ph": "/haɪ/", "phonics": "h-i", "ex": "Hi, Alice!", "exzh": "嗨，爱丽丝！" },
+    { "en": "fine", "zh": "健康的；美好的", "ph": "/faɪn/", "phonics": "f-i-ne", "ex": "I am fine, thanks.", "exzh": "我很好，谢谢。" },
+    { "en": "thanks", "zh": "感谢；谢谢", "ph": "/θæŋks/", "phonics": "th-a-n-ks", "ex": "Thanks for your help.", "exzh": "谢谢你的帮助。" },
+    { "en": "name", "zh": "名字", "ph": "/neɪm/", "phonics": "n-a-me", "ex": "What is your name?", "exzh": "你叫什么名字？" },
+    { "en": "what", "zh": "什么", "ph": "/wɒt/", "phonics": "wh-a-t", "ex": "What is this?", "exzh": "这是什么？" },
+    { "en": "afternoon", "zh": "下午", "ph": "/ˌɑːftəˈnuːn/", "phonics": "a-fter-noon", "ex": "Good afternoon, Mr. Li.", "exzh": "下午好，李先生。" },
+    { "en": "evening", "zh": "晚上", "ph": "/ˈiːvnɪŋ/", "phonics": "e-ve-ning", "ex": "Good evening, Mom.", "exzh": "晚上好，妈妈。" },
+    { "en": "how", "zh": "怎样；如何", "ph": "/haʊ/", "phonics": "h-ow", "ex": "How are you?", "exzh": "你好吗？" },
+    { "en": "are", "zh": "是", "ph": "/ɑː(r)/", "phonics": "a-re", "ex": "You are my friend.", "exzh": "你是我的朋友。" },
+    { "en": "you", "zh": "你；你们", "ph": "/juː/", "phonics": "y-ou", "ex": "How are you today?", "exzh": "你今天好吗？" },
+    { "en": "I", "zh": "我", "ph": "/aɪ/", "phonics": "I", "ex": "I am a student.", "exzh": "我是一名学生。" }
+  ],
+  "dialogue": [
+    { "en": "Good morning, Helen!", "zh": "早上好，海伦！" },
+    { "en": "Good morning, Frank!", "zh": "早上好，弗兰克！" },
+    { "en": "Hello, Eric! How are you?", "zh": "你好，埃里克！你好吗？" },
+    { "en": "I'm fine, thanks. And you?", "zh": "我很好，谢谢。你呢？" },
+    { "en": "I'm OK.", "zh": "我还不错。" },
+    { "en": "Good afternoon, Alice!", "zh": "下午好，爱丽丝！" },
+    { "en": "Good evening, Bob!", "zh": "晚上好，鲍勃！" }
+  ],
+  "grammar": [
+    { "point": "问候用语", "desc": "按时间段用 Good morning / afternoon / evening 问候。", "ex": "Good morning, class!" },
+    { "point": "问候回应", "desc": "用 Hello / Hi 打招呼，用 How are you? 询问对方近况。", "ex": "Hello! How are you?" },
+    { "point": "自我介绍", "desc": "用 I'm / I am + 名字 介绍自己。", "ex": "I'm Dale." },
+    { "point": "字母 Aa-Hh", "desc": "本单元学习字母 Aa 到 Hh 的大小写与书写。", "ex": "A, B, C, D, E, F, G, H" }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Good morning!", "question": "听到的是？", "options": ["早上好！", "下午好！", "晚上好！"], "answer": 0 },
+    { "type": "listen_choose", "audio": "I am fine, thanks.", "question": "听到的是？", "options": ["我是一名学生。", "我很好，谢谢。", "你叫什么名字？"], "answer": 1 },
+    { "type": "choose_word", "zh": "名字", "question": "“名字”的英文是？", "options": ["name", "nice", "nine"], "answer": 0 },
+    { "type": "choose_word", "zh": "谢谢", "question": "“谢谢”的英文是？", "options": ["three", "thanks", "this"], "answer": 1 },
+    { "type": "choose_word", "zh": "怎样；如何", "question": "“怎样”的英文是？", "options": ["how", "who", "where"], "answer": 0 }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "book": "p3a",
+  "unit": "u3",
+  "title": "Unit 3 Look at me!",
+  "subtitle": "五官与身体部位 · 动作指令",
+  "words": [
+    { "en": "face", "zh": "脸", "ph": "/feɪs/", "phonics": "f-a-ce", "ex": "This is my face.", "exzh": "这是我的脸。" },
+    { "en": "eye", "zh": "眼睛", "ph": "/aɪ/", "phonics": "e-y-e", "ex": "I have two eyes.", "exzh": "我有两只眼睛。" },
+    { "en": "ear", "zh": "耳朵", "ph": "/ɪər/", "phonics": "e-a-r", "ex": "Touch your ear.", "exzh": "摸摸你的耳朵。" },
+    { "en": "nose", "zh": "鼻子", "ph": "/noʊz/", "phonics": "n-o-se", "ex": "This is my nose.", "exzh": "这是我的鼻子。" },
+    { "en": "mouth", "zh": "嘴", "ph": "/maʊθ/", "phonics": "m-ou-th", "ex": "Open your mouth.", "exzh": "张开你的嘴。" },
+    { "en": "head", "zh": "头", "ph": "/hed/", "phonics": "h-ea-d", "ex": "Shake your head.", "exzh": "摇摇你的头。" },
+    { "en": "hand", "zh": "手", "ph": "/hænd/", "phonics": "h-a-nd", "ex": "Clap your hands.", "exzh": "拍拍你的手。" },
+    { "en": "arm", "zh": "胳膊", "ph": "/ɑːrm/", "phonics": "a-r-m", "ex": "Wave your arm.", "exzh": "挥挥你的胳膊。" },
+    { "en": "leg", "zh": "腿", "ph": "/leɡ/", "phonics": "l-e-g", "ex": "This is my leg.", "exzh": "这是我的腿。" },
+    { "en": "foot", "zh": "脚", "ph": "/fʊt/", "phonics": "f-oo-t", "ex": "Stamp your foot.", "exzh": "跺跺你的脚。" }
+  ],
+  "dialogue": [
+    { "en": "Look at me!", "zh": "看我！" },
+    { "en": "This is my face.", "zh": "这是我的脸。" },
+    { "en": "Touch your nose.", "zh": "摸摸你的鼻子。" },
+    { "en": "Clap your hands.", "zh": "拍拍你的手。" },
+    { "en": "Wave your arms.", "zh": "挥挥你的胳膊。" },
+    { "en": "Stamp your foot.", "zh": "跺跺你的脚。" }
+  ],
+  "grammar": [
+    { "point": "指认身体部位", "desc": "用 Look at + 身体部位 来指认身体。", "ex": "Look at my nose." },
+    { "point": "动作指令", "desc": "用 Touch / Clap / Wave / Stamp + your + 部位 发出动作指令。", "ex": "Touch your ear." },
+    { "point": "介绍自己的身体", "desc": "用 This is my + 身体部位 介绍自己。", "ex": "This is my mouth." }
+  ],
+  "quiz": [
+    { "type": "listen_choose", "audio": "Look at my nose.", "question": "听到的是？", "options": ["看我的鼻子。", "看我的嘴。", "看我的手。"], "answer": 0 },
+    { "type": "listen_choose", "audio": "Touch your ear.", "question": "听到的是？", "options": ["摸摸你的眼睛。", "摸摸你的耳朵。", "摸摸你的嘴。"], "answer": 1 },
+    { "type": "choose_word", "zh": "眼睛", "question": "“眼睛”的英文是？", "options": ["eye", "ear", "mouth"], "answer": 0 },
+    { "type": "choose_word", "zh": "脚", "question": "“脚”的英文是？", "options": ["foot", "hand", "arm"], "answer": 0 }
+  ]
+}

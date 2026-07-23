@@ -1,0 +1,233 @@
+{
+  "book": "g8b",
+  "unit": "u7",
+  "title": "Unit 7 What’s the highest mountain in the world?",
+  "subtitle": "地理之最 · 比较级与最高级",
+  "words": [
+    {
+      "en": "square",
+      "zh": "平方；广场",
+      "ph": "/skwer/",
+      "phonics": "s-qu-a-re",
+      "ex": "It is 9,600,000 square kilometers.",
+      "exzh": "它有 960 万平方公里。"
+    },
+    {
+      "en": "meter",
+      "zh": "米",
+      "ph": "/ˈmiːtər/",
+      "phonics": "me-ter",
+      "ex": "The river is 6,300 meters long.",
+      "exzh": "这条河 6300 米长。"
+    },
+    {
+      "en": "deep",
+      "zh": "深的",
+      "ph": "/diːp/",
+      "phonics": "d-ee-p",
+      "ex": "The Pacific is very deep.",
+      "exzh": "太平洋很深。"
+    },
+    {
+      "en": "desert",
+      "zh": "沙漠",
+      "ph": "/ˈdezərt/",
+      "phonics": "de-sert",
+      "ex": "The Sahara is a big desert.",
+      "exzh": "撒哈拉是一片大沙漠。"
+    },
+    {
+      "en": "population",
+      "zh": "人口",
+      "ph": "/ˌpɑːpjuˈleɪʃn/",
+      "phonics": "po-pu-la-tion",
+      "ex": "China has a large population.",
+      "exzh": "中国人口众多。"
+    },
+    {
+      "en": "Asia",
+      "zh": "亚洲",
+      "ph": "/ˈeɪʒə/",
+      "phonics": "A-sia",
+      "ex": "China is in Asia.",
+      "exzh": "中国在亚洲。"
+    },
+    {
+      "en": "wall",
+      "zh": "墙；城墙",
+      "ph": "/wɔːl/",
+      "phonics": "w-a-ll",
+      "ex": "The Great Wall is long.",
+      "exzh": "长城很长。"
+    },
+    {
+      "en": "tourist",
+      "zh": "游客",
+      "ph": "/ˈtʊrɪst/",
+      "phonics": "tour-ist",
+      "ex": "Many tourists visit Beijing.",
+      "exzh": "许多游客参观北京。"
+    },
+    {
+      "en": "ancient",
+      "zh": "古代的",
+      "ph": "/ˈeɪnʃənt/",
+      "phonics": "an-cient",
+      "ex": "It is an ancient building.",
+      "exzh": "这是一座古建筑。"
+    },
+    {
+      "en": "protect",
+      "zh": "保护",
+      "ph": "/prəˈtekt/",
+      "phonics": "pro-tect",
+      "ex": "We must protect the nature.",
+      "exzh": "我们必须保护自然。"
+    },
+    {
+      "en": "wide",
+      "zh": "宽的",
+      "ph": "/waɪd/",
+      "phonics": "w-i-de",
+      "ex": "The road is very wide.",
+      "exzh": "这条路很宽。"
+    },
+    {
+      "en": "thick",
+      "zh": "厚的",
+      "ph": "/θɪk/",
+      "phonics": "th-i-ck",
+      "ex": "The ice is thick.",
+      "exzh": "冰很厚。"
+    },
+    {
+      "en": "include",
+      "zh": "包括",
+      "ph": "/ɪnˈkluːd/",
+      "phonics": "in-clude",
+      "ex": "The list includes Asia.",
+      "exzh": "名单包括亚洲。"
+    },
+    {
+      "en": "achieve",
+      "zh": "实现",
+      "ph": "/əˈtʃiːv/",
+      "phonics": "a-chie-ve",
+      "ex": "He achieved his dream.",
+      "exzh": "他实现了梦想。"
+    },
+    {
+      "en": "nature",
+      "zh": "自然",
+      "ph": "/ˈneɪtʃər/",
+      "phonics": "na-ture",
+      "ex": "We should love nature.",
+      "exzh": "我们应该热爱自然。"
+    }
+  ],
+  "dialogue": [
+    {
+      "en": "What's the highest mountain in the world?",
+      "zh": "世界上最高的山是哪座？"
+    },
+    {
+      "en": "Qomolangma is the highest.",
+      "zh": "珠穆朗玛峰最高。"
+    },
+    {
+      "en": "How deep is the Caspian Sea?",
+      "zh": "里海有多深？"
+    },
+    {
+      "en": "It is 1,025 meters deep.",
+      "zh": "它有 1025 米深。"
+    },
+    {
+      "en": "China has the biggest population.",
+      "zh": "中国人口最多。"
+    },
+    {
+      "en": "We should protect the ancient wall.",
+      "zh": "我们应该保护这座古城墙。"
+    }
+  ],
+  "grammar": [
+    {
+      "point": "最高级表之最",
+      "desc": "用 the + 最高级 表示“最……”，如 the highest mountain。",
+      "ex": "Qomolangma is the highest mountain."
+    },
+    {
+      "point": "how 引导的特殊疑问句",
+      "desc": "用 how high / deep / long / big 询问高度、深度、长度、大小。",
+      "ex": "How deep is the sea?"
+    },
+    {
+      "point": "大数字表达",
+      "desc": "million / thousand 表数量，如 9,600,000 square meters。",
+      "ex": "It is 9,600,000 square meters."
+    },
+    {
+      "point": "protect 与 should",
+      "desc": "用 should + 动词原形 提建议，如 protect the nature。",
+      "ex": "We should protect the environment."
+    }
+  ],
+  "quiz": [
+    {
+      "type": "listen_choose",
+      "audio": "Qomolangma is the highest mountain in the world.",
+      "question": "听到的是？",
+      "options": [
+        "珠穆朗玛峰是世界上最高的山。",
+        "里海有1025米深。",
+        "中国人口最多。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "人口",
+      "question": "“人口”的英文是？",
+      "options": [
+        "population",
+        "desert",
+        "wall"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "保护",
+      "question": "“保护”的英文是？",
+      "options": [
+        "protect",
+        "ancient",
+        "tourist"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "listen_choose",
+      "audio": "The Caspian Sea is 1,025 meters deep.",
+      "question": "听到的是？",
+      "options": [
+        "里海有1025米深。",
+        "这条路很宽。",
+        "冰很厚。"
+      ],
+      "answer": 0
+    },
+    {
+      "type": "choose_word",
+      "zh": "亚洲",
+      "question": "“亚洲”的英文是？",
+      "options": [
+        "Asia",
+        "meter",
+        "square"
+      ],
+      "answer": 0
+    }
+  ]
+}
