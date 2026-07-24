@@ -1,0 +1,579 @@
+{
+  "grade": "m9",
+  "subject": "ch",
+  "topics": {
+    "ciyu": [
+      {
+        "id": "m9_ciyu_c01",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“结束”的近义词是？",
+        "options": [
+          "开心",
+          "微小",
+          "帮助",
+          "完毕"
+        ],
+        "answer": 3,
+        "explain": "“结束”和“完毕”意思相近。",
+        "audio": "结束"
+      },
+      {
+        "id": "m9_ciyu_c02",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“上”的反义词是？",
+        "options": [
+          "下",
+          "男",
+          "大",
+          "白"
+        ],
+        "answer": 0,
+        "explain": "“上”和“下”意思相反。",
+        "audio": "上"
+      },
+      {
+        "id": "m9_ciyu_f03",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 牛一毛",
+        "answer": "九",
+        "accept": [
+          "九"
+        ],
+        "explain": "完整成语是「九牛一毛」。",
+        "audio": "九牛一毛"
+      },
+      {
+        "id": "m9_ciyu_f04",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“手”组一个词",
+        "answer": "手心",
+        "accept": [
+          "手心",
+          "双手",
+          "大手"
+        ],
+        "explain": "可以组：手心、双手、大手。",
+        "audio": "手"
+      },
+      {
+        "id": "m9_ciyu_c05",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "妈妈的眼睛（明亮 黑暗）又温柔。",
+        "options": [
+          "困难",
+          "黑暗",
+          "明亮",
+          "睡觉"
+        ],
+        "answer": 2,
+        "explain": "这里应选“明亮”。",
+        "audio": "明亮"
+      },
+      {
+        "id": "m9_ciyu_c06",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“明亮”的近义词是？",
+        "options": [
+          "光亮",
+          "朋友",
+          "寒冷",
+          "美丽"
+        ],
+        "answer": 0,
+        "explain": "“明亮”和“光亮”意思相近。",
+        "audio": "明亮"
+      },
+      {
+        "id": "m9_ciyu_c07",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“胖”的反义词是？",
+        "options": [
+          "女",
+          "坏",
+          "光明",
+          "瘦"
+        ],
+        "answer": 3,
+        "explain": "“胖”和“瘦”意思相反。",
+        "audio": "胖"
+      },
+      {
+        "id": "m9_ciyu_f08",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "五光 __ 色",
+        "answer": "十",
+        "accept": [
+          "十"
+        ],
+        "explain": "完整成语是「五光十色」。",
+        "audio": "五光十色"
+      },
+      {
+        "id": "m9_ciyu_f09",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“书”组一个词",
+        "answer": "书本",
+        "accept": [
+          "书本",
+          "书包",
+          "读书"
+        ],
+        "explain": "可以组：书本、书包、读书。",
+        "audio": "书"
+      },
+      {
+        "id": "m9_ciyu_c10",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "我们要（爱护 破坏）花草树木。",
+        "options": [
+          "马虎",
+          "破坏",
+          "生气",
+          "爱护"
+        ],
+        "answer": 3,
+        "explain": "这里应选“爱护”。",
+        "audio": "爱护"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "m9_gushi_r01",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "楚人有鬻盾与矛者，誉之曰：‘吾盾之坚，物莫能陷也。’又誉其矛曰：‘吾矛之利，于物无不陷也。’或曰：‘以子之矛陷子之盾，何如？’其人弗能应也。",
+        "passage": "楚人有鬻盾与矛者，誉之曰：‘吾盾之坚，物莫能陷也。’又誉其矛曰：‘吾矛之利，于物无不陷也。’或曰：‘以子之矛陷子之盾，何如？’其人弗能应也。",
+        "questions": [
+          {
+            "question": "这个人在卖什么？",
+            "options": [
+              "盾和矛",
+              "剑",
+              "弓"
+            ],
+            "answer": 0,
+            "explain": "鬻盾与矛者。"
+          },
+          {
+            "question": "为什么他答不上来？",
+            "options": [
+              "因为话前后矛盾",
+              "他不会说话",
+              "他忘了"
+            ],
+            "answer": 0,
+            "explain": "矛能穿盾，盾又不能被穿，自相矛盾。"
+          }
+        ],
+        "explain": "说话做事不能前后抵触。",
+        "audio": "自相矛盾"
+      },
+      {
+        "id": "m9_gushi_r02",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "楚人有涉江者，其剑自舟中坠于水，遽契其舟曰：‘是吾剑之所从坠。’舟止，从其所契者入水求之。舟已行矣，而剑不行，求剑若此，不亦惑乎？",
+        "passage": "楚人有涉江者，其剑自舟中坠于水，遽契其舟曰：‘是吾剑之所从坠。’舟止，从其所契者入水求之。舟已行矣，而剑不行，求剑若此，不亦惑乎？",
+        "questions": [
+          {
+            "question": "那个人在船上刻记号是为了？",
+            "options": [
+              "记住剑掉下的位置",
+              "画画",
+              "玩"
+            ],
+            "answer": 0,
+            "explain": "是吾剑之所从坠。"
+          },
+          {
+            "question": "他能找到剑吗？",
+            "options": [
+              "不能，船走了剑没走",
+              "能",
+              "也许能"
+            ],
+            "answer": 0,
+            "explain": "舟已行，剑不行，找不到。"
+          }
+        ],
+        "explain": "情况变了，办法也要变。",
+        "audio": "刻舟求剑"
+      },
+      {
+        "id": "m9_gushi_r03",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "范氏之亡也，百姓有得钟者，欲负而走，则钟大不可负，以椎毁之，钟况然有音，恐人闻之而夺己也，遽掩其耳。",
+        "passage": "范氏之亡也，百姓有得钟者，欲负而走，则钟大不可负，以椎毁之，钟况然有音，恐人闻之而夺己也，遽掩其耳。",
+        "questions": [
+          {
+            "question": "偷钟人为什么捂住自己的耳朵？",
+            "options": [
+              "以为别人也听不见",
+              "耳朵疼",
+              "好玩"
+            ],
+            "answer": 0,
+            "explain": "恐人闻之而夺己，掩其耳。"
+          },
+          {
+            "question": "这个故事说明？",
+            "options": [
+              "自欺欺人",
+              "聪明",
+              "勇敢"
+            ],
+            "answer": 0,
+            "explain": "捂自己耳朵不能让别人听不见。"
+          }
+        ],
+        "explain": "自己骗自己，没有用。",
+        "audio": "掩耳盗铃"
+      },
+      {
+        "id": "m9_gushi_r04",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "磨针溪，在眉州象耳山下。世传李太白读书山中，未成，弃去。过小溪，逢老媪方磨铁杵，问之，曰：‘欲作针。’太白感其意，还卒业。",
+        "passage": "磨针溪，在眉州象耳山下。世传李太白读书山中，未成，弃去。过小溪，逢老媪方磨铁杵，问之，曰：‘欲作针。’太白感其意，还卒业。",
+        "questions": [
+          {
+            "question": "老奶奶在磨什么？",
+            "options": [
+              "铁杵（铁棒）",
+              "针",
+              "石头"
+            ],
+            "answer": 0,
+            "explain": "方磨铁杵。"
+          },
+          {
+            "question": "李白后来怎样了？",
+            "options": [
+              "回去完成了学业",
+              "离开了",
+              "忘了"
+            ],
+            "answer": 0,
+            "explain": "感其意，还卒业。"
+          }
+        ],
+        "explain": "只要有恒心，铁棒也能磨成针。",
+        "audio": "铁杵成针"
+      },
+      {
+        "id": "m9_gushi_f05",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：__鞭东指即天涯",
+        "answer": "吟",
+        "accept": [
+          "吟"
+        ],
+        "explain": "出自《己亥杂诗》：「吟鞭东指即天涯」。",
+        "audio": "吟鞭东指即天涯"
+      },
+      {
+        "id": "m9_gushi_f06",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：山__竦峙",
+        "answer": "岛",
+        "accept": [
+          "岛"
+        ],
+        "explain": "出自《观沧海》：「山岛竦峙」。",
+        "audio": "山岛竦峙"
+      },
+      {
+        "id": "m9_gushi_c07",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《闻王昌龄左迁龙标遥有此寄》的作者是？",
+        "options": [
+          "马致远",
+          "李白",
+          "周敦颐",
+          "龚自珍"
+        ],
+        "answer": 1,
+        "explain": "《闻王昌龄左迁龙标遥有此寄》的作者是李白（唐）。"
+      },
+      {
+        "id": "m9_gushi_f08",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：闻道龙__过五溪",
+        "answer": "标",
+        "accept": [
+          "标"
+        ],
+        "explain": "出自《闻王昌龄左迁龙标遥有此寄》：「闻道龙标过五溪」。",
+        "audio": "闻道龙标过五溪"
+      },
+      {
+        "id": "m9_gushi_f09",
+        "type": "fill",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：不畏浮云__望眼",
+        "answer": "遮",
+        "accept": [
+          "遮"
+        ],
+        "explain": "出自《登飞来峰》：「不畏浮云遮望眼」。",
+        "audio": "不畏浮云遮望眼"
+      },
+      {
+        "id": "m9_gushi_c10",
+        "type": "choose",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《陋室铭》的作者是？",
+        "options": [
+          "周敦颐",
+          "李白",
+          "孔子",
+          "刘禹锡"
+        ],
+        "answer": 3,
+        "explain": "《陋室铭》的作者是刘禹锡（唐）。"
+      }
+    ],
+    "yuedu": [
+      {
+        "id": "m9_yuedu_r01",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "放学路上，小红看见老奶奶提着菜走不动。她连忙上前帮忙，奶奶笑了。",
+        "passage": "放学路上，小红看见老奶奶提着菜走不动。她连忙上前帮忙，奶奶笑了。",
+        "questions": [
+          {
+            "question": "小红帮助了谁？",
+            "options": [
+              "老奶奶",
+              "老师",
+              "同学"
+            ],
+            "answer": 0,
+            "explain": "帮助老奶奶。"
+          },
+          {
+            "question": "小红是个怎样的孩子？",
+            "options": [
+              "乐于助人",
+              "调皮",
+              "冷漠"
+            ],
+            "answer": 0,
+            "explain": "乐于助人。"
+          }
+        ],
+        "explain": "助人为乐好品德。"
+      },
+      {
+        "id": "m9_yuedu_r02",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "山里有一条小溪，溪水清清的，唱着歌流向远方。小鱼在小溪里快活地游。",
+        "passage": "山里有一条小溪，溪水清清的，唱着歌流向远方。小鱼在小溪里快活地游。",
+        "questions": [
+          {
+            "question": "小溪的水怎样？",
+            "options": [
+              "清清的",
+              "浑的",
+              "干的"
+            ],
+            "answer": 0,
+            "explain": "溪水清清。"
+          },
+          {
+            "question": "谁在小溪里游？",
+            "options": [
+              "小鱼",
+              "小鸟",
+              "小羊"
+            ],
+            "answer": 0,
+            "explain": "小鱼快活地游。"
+          }
+        ],
+        "explain": "清澈的小溪。"
+      },
+      {
+        "id": "m9_yuedu_r03",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "春天，乐乐种下向日葵的种子。夏天，向日葵开了，金黄金黄的大花盘朝着太阳。",
+        "passage": "春天，乐乐种下向日葵的种子。夏天，向日葵开了，金黄金黄的大花盘朝着太阳。",
+        "questions": [
+          {
+            "question": "向日葵的花盘朝着哪里？",
+            "options": [
+              "太阳",
+              "月亮",
+              "地面"
+            ],
+            "answer": 0,
+            "explain": "花盘朝太阳。"
+          },
+          {
+            "question": "向日葵什么时候开花？",
+            "options": [
+              "夏天",
+              "冬天",
+              "秋天"
+            ],
+            "answer": 0,
+            "explain": "夏天开花。"
+          }
+        ],
+        "explain": "向日葵向阳生长。"
+      },
+      {
+        "id": "m9_yuedu_r04",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小猴看见河对岸有桃树，可没有桥。它动脑筋，找来木头搭成小桥，过了河。",
+        "passage": "小猴看见河对岸有桃树，可没有桥。它动脑筋，找来木头搭成小桥，过了河。",
+        "questions": [
+          {
+            "question": "小猴怎么过的河？",
+            "options": [
+              "搭木头小桥",
+              "游过去",
+              "飞过去"
+            ],
+            "answer": 0,
+            "explain": "找木头搭桥。"
+          },
+          {
+            "question": "小猴是个怎样的孩子？",
+            "options": [
+              "爱动脑筋",
+              "偷懒",
+              "胆小"
+            ],
+            "answer": 0,
+            "explain": "动脑筋想办法。"
+          }
+        ],
+        "explain": "遇事要开动脑筋。"
+      },
+      {
+        "id": "m9_yuedu_r05",
+        "type": "read",
+        "grade": "m9",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "夏天的夜晚，满天都是星星，像撒在黑布上的钻石。小明数着星星，渐渐睡着了。",
+        "passage": "夏天的夜晚，满天都是星星，像撒在黑布上的钻石。小明数着星星，渐渐睡着了。",
+        "questions": [
+          {
+            "question": "星星像什么？",
+            "options": [
+              "撒在黑布上的钻石",
+              "太阳",
+              "雪花"
+            ],
+            "answer": 0,
+            "explain": "像钻石。"
+          },
+          {
+            "question": "故事发生在什么夜晚？",
+            "options": [
+              "夏天夜晚",
+              "冬天白天",
+              "春天早晨"
+            ],
+            "answer": 0,
+            "explain": "夏天夜晚。"
+          }
+        ],
+        "explain": "夏夜星空真美。"
+      }
+    ]
+  }
+}

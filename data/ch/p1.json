@@ -1,0 +1,861 @@
+{
+  "grade": "p1",
+  "subject": "ch",
+  "topics": {
+    "pinyin": [
+      {
+        "id": "p1_pinyin_c01",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "ao",
+          "u",
+          "m",
+          "zh"
+        ],
+        "answer": 1,
+        "explain": "“u”是韵母。",
+        "audio": "u"
+      },
+      {
+        "id": "p1_pinyin_c02",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "si",
+          "b",
+          "sh",
+          "t"
+        ],
+        "answer": 0,
+        "explain": "“si”是整体认读音节。",
+        "audio": "si"
+      },
+      {
+        "id": "p1_pinyin_f03",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "rén → 写出汉字",
+        "answer": "人",
+        "accept": [
+          "人"
+        ],
+        "explain": "rén 读作「人」。",
+        "audio": "rén"
+      },
+      {
+        "id": "p1_pinyin_c04",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“红”的正确读音是？",
+        "options": [
+          "rén",
+          "yé",
+          "yú",
+          "hóng"
+        ],
+        "answer": 3,
+        "explain": "“红”读 hóng。",
+        "audio": "红"
+      },
+      {
+        "id": "p1_pinyin_m05",
+        "type": "match",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "拼音归类",
+        "question": "把拼音和它们的种类连起来",
+        "pairs": [
+          {
+            "left": "b",
+            "right": "声母",
+            "audio": "b",
+            "leftEmoji": "📝"
+          },
+          {
+            "left": "a",
+            "right": "韵母",
+            "audio": "a",
+            "leftEmoji": "🔠"
+          },
+          {
+            "left": "zhi",
+            "right": "整体认读",
+            "audio": "zhi",
+            "leftEmoji": "🔤"
+          },
+          {
+            "left": "m",
+            "right": "声母",
+            "audio": "m",
+            "leftEmoji": "🔠"
+          }
+        ],
+        "explain": "b是声母；a是韵母；zhi是整体认读；m是声母。"
+      },
+      {
+        "id": "p1_pinyin_c06",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "sh",
+          "ch",
+          "k",
+          "ü"
+        ],
+        "answer": 2,
+        "explain": "“k”是声母。",
+        "audio": "k"
+      },
+      {
+        "id": "p1_pinyin_c07",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "j",
+          "ing",
+          "iu",
+          "zh"
+        ],
+        "answer": 1,
+        "explain": "“ing”是韵母。",
+        "audio": "ing"
+      },
+      {
+        "id": "p1_pinyin_c08",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "f",
+          "ing",
+          "ci",
+          "h"
+        ],
+        "answer": 2,
+        "explain": "“ci”是整体认读音节。",
+        "audio": "ci"
+      },
+      {
+        "id": "p1_pinyin_f09",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "dà → 写出汉字",
+        "answer": "大",
+        "accept": [
+          "大"
+        ],
+        "explain": "dà 读作「大」。",
+        "audio": "dà"
+      },
+      {
+        "id": "p1_pinyin_c10",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“羊”的正确读音是？",
+        "options": [
+          "xuě",
+          "kǒu",
+          "shǒu",
+          "yáng"
+        ],
+        "answer": 3,
+        "explain": "“羊”读 yáng。",
+        "audio": "羊"
+      },
+      {
+        "id": "p1_pinyin_c12",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "m",
+          "z",
+          "y",
+          "s"
+        ],
+        "answer": 2,
+        "explain": "“y”是声母。",
+        "audio": "y"
+      },
+      {
+        "id": "p1_pinyin_c13",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "en",
+          "h",
+          "u",
+          "ou"
+        ],
+        "answer": 0,
+        "explain": "“en”是韵母。",
+        "audio": "en"
+      },
+      {
+        "id": "p1_pinyin_c14",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "ci",
+          "zh",
+          "a",
+          "an"
+        ],
+        "answer": 0,
+        "explain": "“ci”是整体认读音节。",
+        "audio": "ci"
+      },
+      {
+        "id": "p1_pinyin_f15",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "hóng → 写出汉字",
+        "answer": "红",
+        "accept": [
+          "红"
+        ],
+        "explain": "hóng 读作「红」。",
+        "audio": "hóng"
+      },
+      {
+        "id": "p1_pinyin_c16",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“口”的正确读音是？",
+        "options": [
+          "kǒu",
+          "hēi",
+          "gǒu",
+          "mā"
+        ],
+        "answer": 0,
+        "explain": "“口”读 kǒu。",
+        "audio": "口"
+      },
+      {
+        "id": "p1_pinyin_c18",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "r",
+          "an",
+          "zh",
+          "p"
+        ],
+        "answer": 3,
+        "explain": "“p”是声母。",
+        "audio": "p"
+      }
+    ],
+    "shizi": [
+      {
+        "id": "p1_shizi_c01",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“子”字有几画？",
+        "options": [
+          "3",
+          "12",
+          "8",
+          "5"
+        ],
+        "answer": 0,
+        "explain": "“子”有3画。",
+        "audio": "子"
+      },
+      {
+        "id": "p1_shizi_c02",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“纸”的部首是？",
+        "options": [
+          "纟",
+          "木",
+          "⻊",
+          "扌"
+        ],
+        "answer": 0,
+        "explain": "“纸”的部首是“纟”。",
+        "audio": "纸"
+      },
+      {
+        "id": "p1_shizi_c03",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“晴”字形最相近的是哪个？",
+        "options": [
+          "间",
+          "睛",
+          "已",
+          "体"
+        ],
+        "answer": 1,
+        "explain": "“晴”和“睛”是形近字。",
+        "audio": "晴"
+      },
+      {
+        "id": "p1_shizi_c04",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“喝水”中加点字的读音是？",
+        "options": [
+          "hái",
+          "hē",
+          "hào",
+          "hè"
+        ],
+        "answer": 1,
+        "explain": "“喝水”读 hē。",
+        "audio": "喝水"
+      },
+      {
+        "id": "p1_shizi_c05",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“了”字有几画？",
+        "options": [
+          "11",
+          "7",
+          "2",
+          "4"
+        ],
+        "answer": 2,
+        "explain": "“了”有2画。",
+        "audio": "了"
+      },
+      {
+        "id": "p1_shizi_c06",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“树”的部首是？",
+        "options": [
+          "口",
+          "父",
+          "日",
+          "木"
+        ],
+        "answer": 3,
+        "explain": "“树”的部首是“木”。",
+        "audio": "树"
+      },
+      {
+        "id": "p1_shizi_c07",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“人”字形最相近的是哪个？",
+        "options": [
+          "入",
+          "体",
+          "睛",
+          "自"
+        ],
+        "answer": 0,
+        "explain": "“人”和“入”是形近字。",
+        "audio": "人"
+      },
+      {
+        "id": "p1_shizi_c08",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“银行”中加点字的读音是？",
+        "options": [
+          "xíng",
+          "chà",
+          "háng",
+          "yuè"
+        ],
+        "answer": 2,
+        "explain": "“银行”读 háng。",
+        "audio": "银行"
+      },
+      {
+        "id": "p1_shizi_c09",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“去”字有几画？",
+        "options": [
+          "1",
+          "5",
+          "3",
+          "4"
+        ],
+        "answer": 1,
+        "explain": "“去”有5画。",
+        "audio": "去"
+      },
+      {
+        "id": "p1_shizi_c10",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“江”的部首是？",
+        "options": [
+          "⻊",
+          "氵",
+          "纟",
+          "亻"
+        ],
+        "answer": 1,
+        "explain": "“江”的部首是“氵”。",
+        "audio": "江"
+      },
+      {
+        "id": "p1_shizi_s11",
+        "type": "stroke",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：一",
+        "answer": "一",
+        "accept": [
+          "一"
+        ],
+        "explain": "“一”一共1画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "一",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M40 110 H160"
+          ]
+        }
+      },
+      {
+        "id": "p1_shizi_s12",
+        "type": "stroke",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：二",
+        "answer": "二",
+        "accept": [
+          "二"
+        ],
+        "explain": "“二”一共2画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "二",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M45 75 H155",
+            "M55 130 H145"
+          ]
+        }
+      }
+    ],
+    "ciyu": [
+      {
+        "id": "p1_ciyu_c01",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“帮助”的近义词是？",
+        "options": [
+          "开心",
+          "忽然",
+          "美丽",
+          "帮忙"
+        ],
+        "answer": 3,
+        "explain": "“帮助”和“帮忙”意思相近。",
+        "audio": "帮助"
+      },
+      {
+        "id": "p1_ciyu_c02",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“来”的反义词是？",
+        "options": [
+          "去",
+          "错",
+          "好",
+          "关"
+        ],
+        "answer": 0,
+        "explain": "“来”和“去”意思相反。",
+        "audio": "来"
+      },
+      {
+        "id": "p1_ciyu_f03",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 牛一毛",
+        "answer": "九",
+        "accept": [
+          "九"
+        ],
+        "explain": "完整成语是「九牛一毛」。",
+        "audio": "九牛一毛"
+      },
+      {
+        "id": "p1_ciyu_f04",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“花”组一个词",
+        "answer": "花朵",
+        "accept": [
+          "花朵",
+          "花草",
+          "花园"
+        ],
+        "explain": "可以组：花朵、花草、花园。",
+        "audio": "花"
+      },
+      {
+        "id": "p1_ciyu_c05",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "妹妹把玩具（整理 弄乱）得整整齐齐。",
+        "options": [
+          "弄乱",
+          "热闹",
+          "关闭",
+          "整理"
+        ],
+        "answer": 3,
+        "explain": "这里应选“整理”。",
+        "audio": "整理"
+      },
+      {
+        "id": "p1_ciyu_c06",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“慢”的近义词是？",
+        "options": [
+          "难过",
+          "突然",
+          "仔细",
+          "缓慢"
+        ],
+        "answer": 3,
+        "explain": "“慢”和“缓慢”意思相近。",
+        "audio": "慢"
+      },
+      {
+        "id": "p1_ciyu_c07",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“对”的反义词是？",
+        "options": [
+          "假",
+          "下",
+          "错",
+          "哭"
+        ],
+        "answer": 2,
+        "explain": "“对”和“错”意思相反。",
+        "audio": "对"
+      },
+      {
+        "id": "p1_ciyu_f08",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 望无际",
+        "answer": "一",
+        "accept": [
+          "一"
+        ],
+        "explain": "完整成语是「一望无际」。",
+        "audio": "一望无际"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "p1_gushi_f01",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__角数枝梅",
+        "answer": "墙",
+        "accept": [
+          "墙"
+        ],
+        "explain": "原句是：「墙角数枝梅」（出自《梅花》）。",
+        "audio": "墙角数枝梅"
+      },
+      {
+        "id": "p1_gushi_f02",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：鹅__鹅",
+        "answer": "鹅",
+        "accept": [
+          "鹅"
+        ],
+        "explain": "原句是：「鹅鹅鹅」（出自《咏鹅》）。",
+        "audio": "鹅鹅鹅"
+      },
+      {
+        "id": "p1_gushi_f03",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《春晓》中，“夜来风雨声”的下一句是？",
+        "answer": "花落知多少",
+        "accept": [
+          "花落知多少"
+        ],
+        "explain": "下一句是：「花落知多少」。",
+        "audio": "夜来风雨声"
+      },
+      {
+        "id": "p1_gushi_c04",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《寻隐者不遇》的作者是？",
+        "options": [
+          "贺知章",
+          "李白",
+          "贾岛",
+          "柳宗元"
+        ],
+        "answer": 2,
+        "explain": "《寻隐者不遇》的作者是贾岛（唐）。"
+      },
+      {
+        "id": "p1_gushi_c05",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《夜宿山寺》是哪个朝代的作品？",
+        "options": [
+          "宋",
+          "宋",
+          "唐",
+          "北朝"
+        ],
+        "answer": 2,
+        "explain": "《夜宿山寺》是唐的作品。",
+        "audio": "夜宿山寺"
+      },
+      {
+        "id": "p1_gushi_f06",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：敕勒__",
+        "answer": "川",
+        "accept": [
+          "川"
+        ],
+        "explain": "原句是：「敕勒川」（出自《敕勒歌》）。",
+        "audio": "敕勒川"
+      },
+      {
+        "id": "p1_gushi_f07",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：笼盖__野",
+        "answer": "四",
+        "accept": [
+          "四"
+        ],
+        "explain": "原句是：「笼盖四野」（出自《敕勒歌》）。",
+        "audio": "笼盖四野"
+      },
+      {
+        "id": "p1_gushi_f08",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《晓出净慈寺送林子方》中，“风光不与四时同”的下一句是？",
+        "answer": "接天莲叶无穷碧",
+        "accept": [
+          "接天莲叶无穷碧"
+        ],
+        "explain": "下一句是：「接天莲叶无穷碧」。",
+        "audio": "风光不与四时同"
+      },
+      {
+        "id": "p1_gushi_c09",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《池上》的作者是？",
+        "options": [
+          "北朝民歌",
+          "白居易",
+          "杨万里",
+          "骆宾王"
+        ],
+        "answer": 1,
+        "explain": "《池上》的作者是白居易（唐）。"
+      },
+      {
+        "id": "p1_gushi_c10",
+        "type": "choose",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《咏柳》是哪个朝代的作品？",
+        "options": [
+          "北朝",
+          "宋",
+          "宋",
+          "唐"
+        ],
+        "answer": 3,
+        "explain": "《咏柳》是唐的作品。",
+        "audio": "咏柳"
+      },
+      {
+        "id": "p1_gushi_f11",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__风吹又生",
+        "answer": "春",
+        "accept": [
+          "春"
+        ],
+        "explain": "原句是：「春风吹又生」（出自《赋得古原草送别》）。",
+        "audio": "春风吹又生"
+      },
+      {
+        "id": "p1_gushi_f12",
+        "type": "fill",
+        "grade": "p1",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：过__千尺浪",
+        "answer": "江",
+        "accept": [
+          "江"
+        ],
+        "explain": "原句是：「过江千尺浪」（出自《风》）。",
+        "audio": "过江千尺浪"
+      }
+    ]
+  }
+}

@@ -1,0 +1,600 @@
+{
+  "levels": [
+    {
+      "id": "ch-c1",
+      "grade": "p1",
+      "level": 1,
+      "title": "拼音小状元",
+      "topics": [
+        "pinyin"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c2",
+      "grade": "p1",
+      "level": 2,
+      "title": "识字小能手",
+      "topics": [
+        "shizi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c3",
+      "grade": "p1",
+      "level": 3,
+      "title": "词语古诗乐园",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c4",
+      "grade": "p2",
+      "level": 1,
+      "title": "拼音闯关",
+      "topics": [
+        "pinyin"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c5",
+      "grade": "p2",
+      "level": 2,
+      "title": "识字闯关",
+      "topics": [
+        "shizi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c6",
+      "grade": "p2",
+      "level": 3,
+      "title": "词语古诗闯关",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c7",
+      "grade": "p3",
+      "level": 1,
+      "title": "拼音进阶",
+      "topics": [
+        "pinyin"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c8",
+      "grade": "p3",
+      "level": 2,
+      "title": "字词通关",
+      "topics": [
+        "shizi",
+        "ciyu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c9",
+      "grade": "p3",
+      "level": 3,
+      "title": "诗文阅读",
+      "topics": [
+        "gushi",
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c10",
+      "grade": "p4",
+      "level": 1,
+      "title": "拼音高手",
+      "topics": [
+        "pinyin"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c11",
+      "grade": "p4",
+      "level": 2,
+      "title": "字词高手",
+      "topics": [
+        "shizi",
+        "ciyu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c12",
+      "grade": "p4",
+      "level": 3,
+      "title": "诗文阅读",
+      "topics": [
+        "gushi",
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c13",
+      "grade": "p5",
+      "level": 1,
+      "title": "识字高手",
+      "topics": [
+        "shizi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c14",
+      "grade": "p5",
+      "level": 2,
+      "title": "词语古诗",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c15",
+      "grade": "p5",
+      "level": 3,
+      "title": "阅读挑战",
+      "topics": [
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c16",
+      "grade": "p6",
+      "level": 1,
+      "title": "识字达人",
+      "topics": [
+        "shizi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c17",
+      "grade": "p6",
+      "level": 2,
+      "title": "词语古诗",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c18",
+      "grade": "p6",
+      "level": 3,
+      "title": "阅读达人",
+      "topics": [
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read",
+        "stroke"
+      ],
+      "count": 8,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c19",
+      "grade": "m7",
+      "level": 1,
+      "title": "初中字词",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c20",
+      "grade": "m7",
+      "level": 2,
+      "title": "文言文入门",
+      "topics": [
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c21",
+      "grade": "m7",
+      "level": 3,
+      "title": "初中阅读",
+      "topics": [
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c22",
+      "grade": "m8",
+      "level": 1,
+      "title": "初中字词",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c23",
+      "grade": "m8",
+      "level": 2,
+      "title": "古文进阶",
+      "topics": [
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c24",
+      "grade": "m8",
+      "level": 3,
+      "title": "阅读进阶",
+      "topics": [
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c25",
+      "grade": "m9",
+      "level": 1,
+      "title": "中考字词",
+      "topics": [
+        "ciyu",
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c26",
+      "grade": "m9",
+      "level": 2,
+      "title": "古文冲刺",
+      "topics": [
+        "gushi"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    },
+    {
+      "id": "ch-c27",
+      "grade": "m9",
+      "level": 3,
+      "title": "阅读冲刺",
+      "topics": [
+        "yuedu"
+      ],
+      "types": [
+        "choose",
+        "fill",
+        "match",
+        "read"
+      ],
+      "count": 10,
+      "starRule": {
+        "three": 1.0,
+        "two": 0.7,
+        "one": 0.5
+      }
+    }
+  ]
+}

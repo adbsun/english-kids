@@ -47,11 +47,11 @@ function missingUnitCard(book) {
 }
 
 /* ---------- 顶部栏 / 底部导航 ---------- */
-function topbar({ title = '', back = null } = {}) {
+function topbar({ title = '', back = null, cls = '' } = {}) {
   const backBtn = back
     ? `<button class="topbar-back" data-act="nav" data-hash="${esc(back)}" aria-label="返回">‹</button>`
     : '';
-  return `<header class="topbar">
+  return `<header class="topbar ${cls}">
     ${backBtn}
     <div class="topbar-title">${esc(title)}</div>
   </header>`;
@@ -63,6 +63,8 @@ const NAV = [
   { id: 'phrases', ic: '💬', label: '短句', hash: '#/en/phrases' },
   { id: 'me', ic: '⭐', label: '我的', hash: '#/en/me' },
   { id: 'exercises', ic: '📝', label: '练习', hash: '#/en/exercises' },
+  { id: 'hall', ic: '🏠', label: '大厅', hash: '#/' },
+  { id: 'math', ic: '🔢', label: '数学', hash: '#/math' },
 ];
 function bottomnav(active) {
   return `<nav class="bottomnav">${NAV.map((n) =>
@@ -75,7 +77,7 @@ function bottomnav(active) {
 const SUBJECTS = [
   { id: 'en', ic: '🔤', title: '英语', desc: '单词·拼读·练习', meta: '已学多单元', hash: '#/en', cls: 'en' },
   { id: 'math', ic: '🔢', title: '数学', desc: '口算·几何·方程', meta: '小学1-6/初中7-9', hash: '#/math', cls: 'math' },
-  { id: 'ch', ic: '📚', title: '语文', desc: '敬请期待', meta: '', hash: '#/ch', cls: 'soon' },
+  { id: 'ch', ic: '📚', title: '语文', desc: '拼音·识字·古诗', meta: '小学1-6/初中7-9', hash: '#/ch', cls: 'ch' },
 ];
 
 /* 兼容重定向层：旧英语根路径（无 #/en 前缀）一律改写为 #/en 前缀，
@@ -136,7 +138,7 @@ function route() {
   if (legacyEnglishRedirect(h)) return;                           // ② 兼容层：旧英语根路径 -> #/en 前缀
   if (h.startsWith('#/en')) return dispatchEnglishCore(view, stripEn(h)); // ③ 英语（含 exercises/game/path）
   if (h.startsWith('#/math')) return dispatchMath(view, h);        // ④ 数学
-  if (h.startsWith('#/ch')) return renderChineseSoon(view);        // ⑤ 语文预留
+  if (h.startsWith('#/ch')) return dispatchChinese(view, h);        // ⑤ 语文模块
   return renderSubjectHall(view);                                 // ⑥ 兜底 -> 大厅
 }
 
@@ -211,18 +213,39 @@ function dispatchEnglishCore(view, h) {
 
 /* 数学模块分支（#/math*）。 */
 function dispatchMath(view, h) {
-  if (h === '#/math') return Math.renderHome(view);
+  if (h === '#/math') return MathMod.renderHome(view);
   if (h.startsWith('#/math/practice/')) {
     const p = h.split('/');
-    return Math.renderPractice(view, p[3], p[4]);
+    return MathMod.renderPractice(view, p[3], p[4]);
   }
   if (h.startsWith('#/math/challenge/')) {
     const p = h.split('/');
-    return Math.renderChallenge(view, p[3], p[4]);
+    return MathMod.renderChallenge(view, p[3], p[4]);
   }
-  if (h === '#/math/result') return Math.renderResult(view);
-  if (h === '#/math/wrong') return Math.renderWrong(view);
-  return Math.renderHome(view);
+  if (h === '#/math/result') return MathMod.renderResult(view);
+  if (h === '#/math/wrong') return MathMod.renderWrong(view);
+  return MathMod.renderHome(view);
+}
+
+/* 语文学科分支（#/ch*）。镜像 dispatchMath，仅前缀 ch / 调用 ChiMod。 */
+function dispatchChinese(view, h) {
+  if (h === '#/ch') return ChiMod.renderHome(view);
+  if (h === '#/ch/pinyin' || h === '#/ch/shizi' || h === '#/ch/ciyu' || h === '#/ch/gushi') {
+    const t = h.split('/')[2];
+    return ChiMod.renderTopic(view, t);
+  }
+  if (h.startsWith('#/ch/practice/')) {
+    const p = h.split('/');
+    return ChiMod.renderPractice(view, p[3], p[4]);
+  }
+  if (h.startsWith('#/ch/challenge/')) {
+    const p = h.split('/');
+    return ChiMod.renderChallenge(view, p[3], p[4]);
+  }
+  if (h === '#/ch/result') return ChiMod.renderResult(view);
+  if (h === '#/ch/wrong') return ChiMod.renderWrong(view);
+  if (h === '#/ch/me') return ChiMod.renderMe(view);
+  return ChiMod.renderHome(view); // 兜底（含原 renderChineseSoon 降级语义）
 }
 
 /* ============ 首页（英语） ============ */
@@ -880,7 +903,8 @@ function bindEvents() {
       if (confirm('确定清空所有学习进度吗？')) {
         Store.reset(); // 清空学习进度（ek_progress_v1 等）
         if (window.GameStore && window.GameStore.clearAll) window.GameStore.clearAll(); // 一并清空游戏进度 engame_*
-        if (window.Math && window.Math.clearAll) window.Math.clearAll(); // 一并清空数学进度
+        if (window.MathMod && window.MathMod.clearAll) window.MathMod.clearAll(); // 一并清空数学进度
+        if (window.ChiMod && window.ChiMod.clearAll) window.ChiMod.clearAll(); // 一并清空语文进度
         toast('已清空'); location.hash = '#/en/me'; renderMe(view);
       }
     }
@@ -891,7 +915,11 @@ function bindEvents() {
     }
     else if (act.startsWith('mth-')) {
       // 数学学科模块：mth-* 统一转发（与 ex-/game-/path- 范式一致）
-      if (window.Math && Math.onAct) Math.onAct(act, t, e);
+      if (window.MathMod && MathMod.onAct) MathMod.onAct(act, t, e);
+    }
+    else if (act.startsWith('ch-')) {
+      // 语文学科模块：ch-* 统一转发（与 mth-/ex-/game-/path- 范式一致）
+      if (window.ChiMod && ChiMod.onAct) ChiMod.onAct(act, t, e);
     }
   });
   // quiz 序号跟踪

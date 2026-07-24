@@ -1,0 +1,527 @@
+{
+  "grade": "m7",
+  "subject": "ch",
+  "topics": {
+    "ciyu": [
+      {
+        "id": "m7_ciyu_c01",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“忽然”的近义词是？",
+        "options": [
+          "办法",
+          "突然",
+          "寂静",
+          "巨大"
+        ],
+        "answer": 1,
+        "explain": "“忽然”和“突然”意思相近。",
+        "audio": "忽然"
+      },
+      {
+        "id": "m7_ciyu_c02",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“上”的反义词是？",
+        "options": [
+          "男",
+          "后",
+          "下",
+          "胖"
+        ],
+        "answer": 2,
+        "explain": "“上”和“下”意思相反。",
+        "audio": "上"
+      },
+      {
+        "id": "m7_ciyu_f03",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 方百计",
+        "answer": "千",
+        "accept": [
+          "千"
+        ],
+        "explain": "完整成语是「千方百计」。",
+        "audio": "千方百计"
+      },
+      {
+        "id": "m7_ciyu_f04",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“红”组一个词",
+        "answer": "红色",
+        "accept": [
+          "红色",
+          "红花",
+          "红日"
+        ],
+        "explain": "可以组：红色、红花、红日。",
+        "audio": "红"
+      },
+      {
+        "id": "m7_ciyu_c05",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "春天到了，花儿（开放 关闭）了。",
+        "options": [
+          "开放",
+          "热闹",
+          "关闭",
+          "破坏"
+        ],
+        "answer": 0,
+        "explain": "这里应选“开放”。",
+        "audio": "开放"
+      },
+      {
+        "id": "m7_ciyu_c06",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“办法”的近义词是？",
+        "options": [
+          "方法",
+          "暖和",
+          "漆黑",
+          "立刻"
+        ],
+        "answer": 0,
+        "explain": "“办法”和“方法”意思相近。",
+        "audio": "办法"
+      },
+      {
+        "id": "m7_ciyu_c07",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“真”的反义词是？",
+        "options": [
+          "假",
+          "丑",
+          "后",
+          "早"
+        ],
+        "answer": 0,
+        "explain": "“真”和“假”意思相反。",
+        "audio": "真"
+      },
+      {
+        "id": "m7_ciyu_f08",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 海为家",
+        "answer": "四",
+        "accept": [
+          "四"
+        ],
+        "explain": "完整成语是「四海为家」。",
+        "audio": "四海为家"
+      },
+      {
+        "id": "m7_ciyu_f09",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“天”组一个词",
+        "answer": "天空",
+        "accept": [
+          "天空",
+          "天气",
+          "春天"
+        ],
+        "explain": "可以组：天空、天气、春天。",
+        "audio": "天"
+      },
+      {
+        "id": "m7_ciyu_c10",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "妈妈的眼睛（明亮 黑暗）又温柔。",
+        "options": [
+          "明亮",
+          "难过",
+          "黑暗",
+          "破坏"
+        ],
+        "answer": 0,
+        "explain": "这里应选“明亮”。",
+        "audio": "明亮"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "m7_gushi_r01",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "群儿戏于庭，一儿登瓮，足跌没水中。众皆弃去，光持石击瓮破之，水迸，儿得活。",
+        "passage": "群儿戏于庭，一儿登瓮，足跌没水中。众皆弃去，光持石击瓮破之，水迸，儿得活。",
+        "questions": [
+          {
+            "question": "司马光用什么办法救了小伙伴？",
+            "options": [
+              "用石头砸破水缸",
+              "跳进水里",
+              "去找大人"
+            ],
+            "answer": 0,
+            "explain": "光持石击瓮破之。"
+          },
+          {
+            "question": "这个故事说明司马光是个怎样的孩子？",
+            "options": [
+              "聪明勇敢",
+              "胆小怕事",
+              "粗心大意"
+            ],
+            "answer": 0,
+            "explain": "他临危不乱，想出好办法。"
+          }
+        ],
+        "explain": "司马光砸破水缸放水救友，机智勇敢。",
+        "audio": "司马光"
+      },
+      {
+        "id": "m7_gushi_r02",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "王戎七岁，尝与诸小儿游。看道边李树多子折枝，诸儿竞走取之，唯戎不动。人问之，答曰：‘树在道边而多子，此必苦李。’取之信然。",
+        "passage": "王戎七岁，尝与诸小儿游。看道边李树多子折枝，诸儿竞走取之，唯戎不动。人问之，答曰：‘树在道边而多子，此必苦李。’取之信然。",
+        "questions": [
+          {
+            "question": "王戎为什么不摘路边的李子？",
+            "options": [
+              "他认为李子是苦的",
+              "他够不着",
+              "他不喜欢吃"
+            ],
+            "answer": 0,
+            "explain": "树在道边而多子，此必苦李。"
+          },
+          {
+            "question": "这个故事说明王戎？",
+            "options": [
+              "善于观察思考",
+              "不爱动",
+              "贪吃"
+            ],
+            "answer": 0,
+            "explain": "他通过观察做出正确判断。"
+          }
+        ],
+        "explain": "道边李树果实多却无人摘，必是苦李。",
+        "audio": "王戎不取道旁李"
+      },
+      {
+        "id": "m7_gushi_r03",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "宋人有耕者。田中有株，兔走触株，折颈而死。因释其耒而守株，冀复得兔。兔不可复得，而身为宋国笑。",
+        "passage": "宋人有耕者。田中有株，兔走触株，折颈而死。因释其耒而守株，冀复得兔。兔不可复得，而身为宋国笑。",
+        "questions": [
+          {
+            "question": "农夫为什么守在树桩旁？",
+            "options": [
+              "希望再捡到撞死的兔子",
+              "休息",
+              "睡觉"
+            ],
+            "answer": 0,
+            "explain": "冀复得兔。"
+          },
+          {
+            "question": "这个故事告诉我们？",
+            "options": [
+              "不能存侥幸心理",
+              "要勤快种地",
+              "兔子很多"
+            ],
+            "answer": 0,
+            "explain": "不劳而获只是偶然。"
+          }
+        ],
+        "explain": "偶然捡到一次兔子，不能当常态。",
+        "audio": "守株待兔"
+      },
+      {
+        "id": "m7_gushi_f04",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：__不在高",
+        "answer": "山",
+        "accept": [
+          "山"
+        ],
+        "explain": "出自《陋室铭》：「山不在高」。",
+        "audio": "山不在高"
+      },
+      {
+        "id": "m7_gushi_f05",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：出__泥而不染",
+        "answer": "淤",
+        "accept": [
+          "淤"
+        ],
+        "explain": "出自《爱莲说》：「出淤泥而不染」。",
+        "audio": "出淤泥而不染"
+      },
+      {
+        "id": "m7_gushi_c06",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《爱莲说》的作者是？",
+        "options": [
+          "孔子",
+          "周敦颐",
+          "李白",
+          "范仲淹"
+        ],
+        "answer": 1,
+        "explain": "《爱莲说》的作者是周敦颐（宋）。"
+      },
+      {
+        "id": "m7_gushi_f07",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：濯清涟__不妖",
+        "answer": "而",
+        "accept": [
+          "而"
+        ],
+        "explain": "出自《爱莲说》：「濯清涟而不妖」。",
+        "audio": "濯清涟而不妖"
+      },
+      {
+        "id": "m7_gushi_f08",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：杨花落尽__规啼",
+        "answer": "子",
+        "accept": [
+          "子"
+        ],
+        "explain": "出自《闻王昌龄左迁龙标遥有此寄》：「杨花落尽子规啼」。",
+        "audio": "杨花落尽子规啼"
+      },
+      {
+        "id": "m7_gushi_c09",
+        "type": "choose",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《登飞来峰》的作者是？",
+        "options": [
+          "龚自珍",
+          "王安石",
+          "曹操",
+          "陶渊明"
+        ],
+        "answer": 1,
+        "explain": "《登飞来峰》的作者是王安石（宋）。"
+      },
+      {
+        "id": "m7_gushi_f10",
+        "type": "fill",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：杨花落尽子规__",
+        "answer": "啼",
+        "accept": [
+          "啼"
+        ],
+        "explain": "出自《闻王昌龄左迁龙标遥有此寄》：「杨花落尽子规啼」。",
+        "audio": "杨花落尽子规啼"
+      }
+    ],
+    "yuedu": [
+      {
+        "id": "m7_yuedu_r01",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "早晨，太阳从东方升起，照亮了大地。傍晚，太阳从西方落下。",
+        "passage": "早晨，太阳从东方升起，照亮了大地。傍晚，太阳从西方落下。",
+        "questions": [
+          {
+            "question": "太阳从哪边升起？",
+            "options": [
+              "东方",
+              "西方",
+              "南方"
+            ],
+            "answer": 0,
+            "explain": "太阳从东方升起。"
+          },
+          {
+            "question": "太阳从哪边落下？",
+            "options": [
+              "西方",
+              "东方",
+              "北方"
+            ],
+            "answer": 0,
+            "explain": "太阳从西方落下。"
+          }
+        ],
+        "explain": "太阳东升西落。"
+      },
+      {
+        "id": "m7_yuedu_r02",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小松鼠有一条大尾巴，秋天它收集松果，藏在地洞里准备过冬。",
+        "passage": "小松鼠有一条大尾巴，秋天它收集松果，藏在地洞里准备过冬。",
+        "questions": [
+          {
+            "question": "小松鼠收集什么过冬？",
+            "options": [
+              "松果",
+              "鱼",
+              "花"
+            ],
+            "answer": 0,
+            "explain": "收集松果过冬。"
+          },
+          {
+            "question": "小松鼠的尾巴怎样？",
+            "options": [
+              "很大",
+              "很小",
+              "没有"
+            ],
+            "answer": 0,
+            "explain": "有一条大尾巴。"
+          }
+        ],
+        "explain": "松鼠囤粮过冬。"
+      },
+      {
+        "id": "m7_yuedu_r03",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "大雨过后，天空中出现了一道彩虹，红橙黄绿青蓝紫，真漂亮！",
+        "passage": "大雨过后，天空中出现了一道彩虹，红橙黄绿青蓝紫，真漂亮！",
+        "questions": [
+          {
+            "question": "彩虹出现在什么时候？",
+            "options": [
+              "大雨过后",
+              "下雪时",
+              "刮风时"
+            ],
+            "answer": 0,
+            "explain": "大雨过后出彩虹。"
+          },
+          {
+            "question": "彩虹有几种颜色？",
+            "options": [
+              "七种",
+              "三种",
+              "一种"
+            ],
+            "answer": 0,
+            "explain": "红橙黄绿青蓝紫七色。"
+          }
+        ],
+        "explain": "彩虹有七种颜色。"
+      },
+      {
+        "id": "m7_yuedu_r04",
+        "type": "read",
+        "grade": "m7",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "乌鸦口渴了，看见瓶子里有水，但喝不着。它往瓶里丢石子，水面升高，就喝到了。",
+        "passage": "乌鸦口渴了，看见瓶子里有水，但喝不着。它往瓶里丢石子，水面升高，就喝到了。",
+        "questions": [
+          {
+            "question": "乌鸦怎么喝到水？",
+            "options": [
+              "丢石子让水升高",
+              "打破瓶子",
+              "等下雨"
+            ],
+            "answer": 0,
+            "explain": "丢石子水面升高。"
+          },
+          {
+            "question": "这个故事说明乌鸦？",
+            "options": [
+              "聪明",
+              "懒惰",
+              "粗心"
+            ],
+            "answer": 0,
+            "explain": "乌鸦想办法喝到水，很聪明。"
+          }
+        ],
+        "explain": "遇事要动脑筋。"
+      }
+    ]
+  }
+}

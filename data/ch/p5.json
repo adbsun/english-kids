@@ -1,0 +1,838 @@
+{
+  "grade": "p5",
+  "subject": "ch",
+  "topics": {
+    "pinyin": [
+      {
+        "id": "p5_pinyin_c01",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "ie",
+          "e",
+          "üe",
+          "p"
+        ],
+        "answer": 0,
+        "explain": "“ie”是韵母。",
+        "audio": "ie"
+      },
+      {
+        "id": "p5_pinyin_c02",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "e",
+          "i",
+          "p",
+          "yi"
+        ],
+        "answer": 3,
+        "explain": "“yi”是整体认读音节。",
+        "audio": "yi"
+      },
+      {
+        "id": "p5_pinyin_f03",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "bǐ → 写出汉字",
+        "answer": "笔",
+        "accept": [
+          "笔"
+        ],
+        "explain": "bǐ 读作「笔」。",
+        "audio": "bǐ"
+      },
+      {
+        "id": "p5_pinyin_c04",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“火”的正确读音是？",
+        "options": [
+          "huǒ",
+          "shū",
+          "chē",
+          "yuè"
+        ],
+        "answer": 0,
+        "explain": "“火”读 huǒ。",
+        "audio": "火"
+      }
+    ],
+    "shizi": [
+      {
+        "id": "p5_shizi_c01",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“牛”字有几画？",
+        "options": [
+          "6",
+          "4",
+          "11",
+          "12"
+        ],
+        "answer": 1,
+        "explain": "“牛”有4画。",
+        "audio": "牛"
+      },
+      {
+        "id": "p5_shizi_c02",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“明”的部首是？",
+        "options": [
+          "日",
+          "氵",
+          "马",
+          "女"
+        ],
+        "answer": 0,
+        "explain": "“明”的部首是“日”。",
+        "audio": "明"
+      },
+      {
+        "id": "p5_shizi_c03",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“鸟”字形最相近的是哪个？",
+        "options": [
+          "牛",
+          "自",
+          "力",
+          "乌"
+        ],
+        "answer": 3,
+        "explain": "“鸟”和“乌”是形近字。",
+        "audio": "鸟"
+      },
+      {
+        "id": "p5_shizi_c04",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“种地”中加点字的读音是？",
+        "options": [
+          "hào",
+          "lè",
+          "zhòng",
+          "zhǒng"
+        ],
+        "answer": 2,
+        "explain": "“种地”读 zhòng。",
+        "audio": "种地"
+      },
+      {
+        "id": "p5_shizi_c05",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“下”字有几画？",
+        "options": [
+          "8",
+          "11",
+          "3",
+          "6"
+        ],
+        "answer": 2,
+        "explain": "“下”有3画。",
+        "audio": "下"
+      },
+      {
+        "id": "p5_shizi_c06",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“你”的部首是？",
+        "options": [
+          "口",
+          "艹",
+          "亻",
+          "父"
+        ],
+        "answer": 2,
+        "explain": "“你”的部首是“亻”。",
+        "audio": "你"
+      },
+      {
+        "id": "p5_shizi_c07",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“外”字形最相近的是哪个？",
+        "options": [
+          "士",
+          "间",
+          "处",
+          "牛"
+        ],
+        "answer": 2,
+        "explain": "“外”和“处”是形近字。",
+        "audio": "外"
+      },
+      {
+        "id": "p5_shizi_c08",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“信号”中加点字的读音是？",
+        "options": [
+          "hào",
+          "hái",
+          "háo",
+          "zhòng"
+        ],
+        "answer": 0,
+        "explain": "“信号”读 hào。",
+        "audio": "信号"
+      },
+      {
+        "id": "p5_shizi_c09",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“右”字有几画？",
+        "options": [
+          "6",
+          "1",
+          "5",
+          "3"
+        ],
+        "answer": 2,
+        "explain": "“右”有5画。",
+        "audio": "右"
+      },
+      {
+        "id": "p5_shizi_s10",
+        "type": "stroke",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：一",
+        "answer": "一",
+        "accept": [
+          "一"
+        ],
+        "explain": "“一”一共1画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "一",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M40 110 H160"
+          ]
+        }
+      },
+      {
+        "id": "p5_shizi_s11",
+        "type": "stroke",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：二",
+        "answer": "二",
+        "accept": [
+          "二"
+        ],
+        "explain": "“二”一共2画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "二",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M45 75 H155",
+            "M55 130 H145"
+          ]
+        }
+      }
+    ],
+    "ciyu": [
+      {
+        "id": "p5_ciyu_c01",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“朋友”的近义词是？",
+        "options": [
+          "马上",
+          "伙伴",
+          "慢",
+          "开始"
+        ],
+        "answer": 1,
+        "explain": "“朋友”和“伙伴”意思相近。",
+        "audio": "朋友"
+      },
+      {
+        "id": "p5_ciyu_c02",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“对”的反义词是？",
+        "options": [
+          "错",
+          "假",
+          "生",
+          "高"
+        ],
+        "answer": 0,
+        "explain": "“对”和“错”意思相反。",
+        "audio": "对"
+      },
+      {
+        "id": "p5_ciyu_f03",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 由自在",
+        "answer": "自",
+        "accept": [
+          "自"
+        ],
+        "explain": "完整成语是「自由自在」。",
+        "audio": "自由自在"
+      },
+      {
+        "id": "p5_ciyu_f04",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“水”组一个词",
+        "answer": "水果",
+        "accept": [
+          "水果",
+          "河水",
+          "喝水"
+        ],
+        "explain": "可以组：水果、河水、喝水。",
+        "audio": "水"
+      },
+      {
+        "id": "p5_ciyu_c05",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "妹妹把玩具（整理 弄乱）得整整齐齐。",
+        "options": [
+          "破坏",
+          "整理",
+          "弄乱",
+          "西方"
+        ],
+        "answer": 1,
+        "explain": "这里应选“整理”。",
+        "audio": "整理"
+      },
+      {
+        "id": "p5_ciyu_c06",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“温暖”的近义词是？",
+        "options": [
+          "整洁",
+          "冰冷",
+          "安静",
+          "暖和"
+        ],
+        "answer": 3,
+        "explain": "“温暖”和“暖和”意思相近。",
+        "audio": "温暖"
+      },
+      {
+        "id": "p5_ciyu_c07",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“前”的反义词是？",
+        "options": [
+          "后",
+          "瘦",
+          "错",
+          "左"
+        ],
+        "answer": 0,
+        "explain": "“前”和“后”意思相反。",
+        "audio": "前"
+      },
+      {
+        "id": "p5_ciyu_f08",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 颜六色",
+        "answer": "五",
+        "accept": [
+          "五"
+        ],
+        "explain": "完整成语是「五颜六色」。",
+        "audio": "五颜六色"
+      },
+      {
+        "id": "p5_ciyu_f09",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“手”组一个词",
+        "answer": "手心",
+        "accept": [
+          "手心",
+          "双手",
+          "大手"
+        ],
+        "explain": "可以组：手心、双手、大手。",
+        "audio": "手"
+      },
+      {
+        "id": "p5_ciyu_c10",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "春天到了，花儿（开放 关闭）了。",
+        "options": [
+          "关闭",
+          "明亮",
+          "开放",
+          "生气"
+        ],
+        "answer": 2,
+        "explain": "这里应选“开放”。",
+        "audio": "开放"
+      },
+      {
+        "id": "p5_ciyu_c11",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“慢”的近义词是？",
+        "options": [
+          "高兴",
+          "缓慢",
+          "冰冷",
+          "高兴"
+        ],
+        "answer": 1,
+        "explain": "“慢”和“缓慢”意思相近。",
+        "audio": "慢"
+      },
+      {
+        "id": "p5_ciyu_c12",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“开”的反义词是？",
+        "options": [
+          "生",
+          "关",
+          "黑",
+          "左"
+        ],
+        "answer": 1,
+        "explain": "“开”和“关”意思相反。",
+        "audio": "开"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "p5_gushi_f01",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__堤杨柳醉春烟",
+        "answer": "拂",
+        "accept": [
+          "拂"
+        ],
+        "explain": "原句是：「拂堤杨柳醉春烟」（出自《村居》）。",
+        "audio": "拂堤杨柳醉春烟"
+      },
+      {
+        "id": "p5_gushi_f02",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：夜__风雨声",
+        "answer": "来",
+        "accept": [
+          "来"
+        ],
+        "explain": "原句是：「夜来风雨声」（出自《春晓》）。",
+        "audio": "夜来风雨声"
+      },
+      {
+        "id": "p5_gushi_f03",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《登鹳雀楼》中，“白日依山尽”的下一句是？",
+        "answer": "黄河入海流",
+        "accept": [
+          "黄河入海流"
+        ],
+        "explain": "下一句是：「黄河入海流」。",
+        "audio": "白日依山尽"
+      },
+      {
+        "id": "p5_gushi_c04",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《梅花》的作者是？",
+        "options": [
+          "王之涣",
+          "李峤",
+          "王安石",
+          "骆宾王"
+        ],
+        "answer": 2,
+        "explain": "《梅花》的作者是王安石（宋）。"
+      },
+      {
+        "id": "p5_gushi_c05",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《风》是哪个朝代的作品？",
+        "options": [
+          "北朝",
+          "宋",
+          "唐",
+          "清"
+        ],
+        "answer": 2,
+        "explain": "《风》是唐的作品。",
+        "audio": "风"
+      },
+      {
+        "id": "p5_gushi_f06",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__上一层楼",
+        "answer": "更",
+        "accept": [
+          "更"
+        ],
+        "explain": "原句是：「更上一层楼」（出自《登鹳雀楼》）。",
+        "audio": "更上一层楼"
+      },
+      {
+        "id": "p5_gushi_f07",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：孤__蓑笠翁",
+        "answer": "舟",
+        "accept": [
+          "舟"
+        ],
+        "explain": "原句是：「孤舟蓑笠翁」（出自《江雪》）。",
+        "audio": "孤舟蓑笠翁"
+      },
+      {
+        "id": "p5_gushi_f08",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《寻隐者不遇》中，“言师采药去”的下一句是？",
+        "answer": "只在此山中",
+        "accept": [
+          "只在此山中"
+        ],
+        "explain": "下一句是：「只在此山中」。",
+        "audio": "言师采药去"
+      },
+      {
+        "id": "p5_gushi_c09",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《晓出净慈寺送林子方》的作者是？",
+        "options": [
+          "高鼎",
+          "杨万里",
+          "王之涣",
+          "白居易"
+        ],
+        "answer": 1,
+        "explain": "《晓出净慈寺送林子方》的作者是杨万里（宋）。"
+      },
+      {
+        "id": "p5_gushi_c10",
+        "type": "choose",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《望庐山瀑布》是哪个朝代的作品？",
+        "options": [
+          "唐",
+          "北朝",
+          "宋",
+          "宋"
+        ],
+        "answer": 0,
+        "explain": "《望庐山瀑布》是唐的作品。",
+        "audio": "望庐山瀑布"
+      },
+      {
+        "id": "p5_gushi_f11",
+        "type": "fill",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：敕__川",
+        "answer": "勒",
+        "accept": [
+          "勒"
+        ],
+        "explain": "原句是：「敕勒川」（出自《敕勒歌》）。",
+        "audio": "敕勒川"
+      }
+    ],
+    "yuedu": [
+      {
+        "id": "p5_yuedu_r01",
+        "type": "read",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "秋天到了，树叶变黄了，一片片落下来。果园里，苹果红了，梨子黄了。",
+        "passage": "秋天到了，树叶变黄了，一片片落下来。果园里，苹果红了，梨子黄了。",
+        "questions": [
+          {
+            "question": "秋天树叶怎样了？",
+            "options": [
+              "变黄落下来",
+              "变绿",
+              "开花"
+            ],
+            "answer": 0,
+            "explain": "秋天树叶变黄落下。"
+          },
+          {
+            "question": "果园里什么红了？",
+            "options": [
+              "苹果",
+              "梨子",
+              "叶子"
+            ],
+            "answer": 0,
+            "explain": "苹果红了，梨子黄了。"
+          }
+        ],
+        "explain": "描写秋天的丰收。"
+      },
+      {
+        "id": "p5_yuedu_r02",
+        "type": "read",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "爷爷养了一只小狗，它天天守在大门口。有陌生人来，小狗就汪汪叫。",
+        "passage": "爷爷养了一只小狗，它天天守在大门口。有陌生人来，小狗就汪汪叫。",
+        "questions": [
+          {
+            "question": "小狗天天守在哪里？",
+            "options": [
+              "大门口",
+              "屋顶",
+              "厨房"
+            ],
+            "answer": 0,
+            "explain": "小狗守在大门口。"
+          },
+          {
+            "question": "陌生人来小狗怎样？",
+            "options": [
+              "汪汪叫",
+              "摇尾巴",
+              "睡觉"
+            ],
+            "answer": 0,
+            "explain": "陌生人来小狗汪汪叫。"
+          }
+        ],
+        "explain": "小狗会看家。"
+      },
+      {
+        "id": "p5_yuedu_r03",
+        "type": "read",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小兔子长着长耳朵，红眼睛，爱吃胡萝卜。它蹦蹦跳跳真可爱。",
+        "passage": "小兔子长着长耳朵，红眼睛，爱吃胡萝卜。它蹦蹦跳跳真可爱。",
+        "questions": [
+          {
+            "question": "小兔子爱吃什么？",
+            "options": [
+              "胡萝卜",
+              "肉",
+              "鱼"
+            ],
+            "answer": 0,
+            "explain": "小兔子爱吃胡萝卜。"
+          },
+          {
+            "question": "小兔子长着什么？",
+            "options": [
+              "长耳朵",
+              "长尾巴",
+              "短耳朵"
+            ],
+            "answer": 0,
+            "explain": "小兔子长着长耳朵。"
+          }
+        ],
+        "explain": "描写小兔子的样子。"
+      },
+      {
+        "id": "p5_yuedu_r04",
+        "type": "read",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "冬天，下了一场大雪。小朋友们堆了一个大大的雪人，还给它戴了帽子。",
+        "passage": "冬天，下了一场大雪。小朋友们堆了一个大大的雪人，还给它戴了帽子。",
+        "questions": [
+          {
+            "question": "小朋友们堆了什么？",
+            "options": [
+              "雪人",
+              "房子",
+              "雪球"
+            ],
+            "answer": 0,
+            "explain": "小朋友们堆了雪人。"
+          },
+          {
+            "question": "故事发生在什么季节？",
+            "options": [
+              "冬天",
+              "春天",
+              "夏天"
+            ],
+            "answer": 0,
+            "explain": "下大雪是冬天。"
+          }
+        ],
+        "explain": "冬天的游戏。"
+      },
+      {
+        "id": "p5_yuedu_r05",
+        "type": "read",
+        "grade": "p5",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小蜜蜂在花丛中飞来飞去，忙着采蜜。它采的蜜又香又甜。",
+        "passage": "小蜜蜂在花丛中飞来飞去，忙着采蜜。它采的蜜又香又甜。",
+        "questions": [
+          {
+            "question": "小蜜蜂在做什么？",
+            "options": [
+              "采蜜",
+              "睡觉",
+              "唱歌"
+            ],
+            "answer": 0,
+            "explain": "小蜜蜂忙着采蜜。"
+          },
+          {
+            "question": "蜜蜂采的蜜怎样？",
+            "options": [
+              "又香又甜",
+              "很苦",
+              "很酸"
+            ],
+            "answer": 0,
+            "explain": "蜜又香又甜。"
+          }
+        ],
+        "explain": "蜜蜂勤劳采蜜。"
+      }
+    ]
+  }
+}

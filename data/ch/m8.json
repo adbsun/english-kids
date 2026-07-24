@@ -1,0 +1,545 @@
+{
+  "grade": "m8",
+  "subject": "ch",
+  "topics": {
+    "ciyu": [
+      {
+        "id": "m8_ciyu_c01",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“喜欢”的近义词是？",
+        "options": [
+          "喜爱",
+          "安静",
+          "开心",
+          "开始"
+        ],
+        "answer": 0,
+        "explain": "“喜欢”和“喜爱”意思相近。",
+        "audio": "喜欢"
+      },
+      {
+        "id": "m8_ciyu_c02",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“高兴”的反义词是？",
+        "options": [
+          "对",
+          "难过",
+          "关",
+          "慢"
+        ],
+        "answer": 1,
+        "explain": "“高兴”和“难过”意思相反。",
+        "audio": "高兴"
+      },
+      {
+        "id": "m8_ciyu_f03",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 颜六色",
+        "answer": "五",
+        "accept": [
+          "五"
+        ],
+        "explain": "完整成语是「五颜六色」。",
+        "audio": "五颜六色"
+      },
+      {
+        "id": "m8_ciyu_f04",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“云”组一个词",
+        "answer": "白云",
+        "accept": [
+          "白云",
+          "云朵",
+          "乌云"
+        ],
+        "explain": "可以组：白云、云朵、乌云。",
+        "audio": "云"
+      },
+      {
+        "id": "m8_ciyu_c05",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "夜晚，天空（黑暗 明亮）下来。",
+        "options": [
+          "难过",
+          "黑暗",
+          "明亮",
+          "破坏"
+        ],
+        "answer": 1,
+        "explain": "这里应选“黑暗”。",
+        "audio": "黑暗"
+      },
+      {
+        "id": "m8_ciyu_c06",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“美丽”的近义词是？",
+        "options": [
+          "漂亮",
+          "忽然",
+          "漆黑",
+          "高兴"
+        ],
+        "answer": 0,
+        "explain": "“美丽”和“漂亮”意思相近。",
+        "audio": "美丽"
+      },
+      {
+        "id": "m8_ciyu_c07",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“快”的反义词是？",
+        "options": [
+          "小",
+          "胖",
+          "高",
+          "慢"
+        ],
+        "answer": 3,
+        "explain": "“快”和“慢”意思相反。",
+        "audio": "快"
+      },
+      {
+        "id": "m8_ciyu_f09",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“马”组一个词",
+        "answer": "马车",
+        "accept": [
+          "马车",
+          "白马",
+          "小马"
+        ],
+        "explain": "可以组：马车、白马、小马。",
+        "audio": "马"
+      },
+      {
+        "id": "m8_ciyu_c10",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "教室里很（安静 热闹），同学们在看书。",
+        "options": [
+          "安静",
+          "热闹",
+          "睡觉",
+          "生气"
+        ],
+        "answer": 0,
+        "explain": "这里应选“安静”。",
+        "audio": "安静"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "m8_gushi_r01",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "曹冲年少聪慧。孙权曾致巨象，太祖欲知其斤重，访之群下，莫能出其理。冲曰：‘置象大船之上，而刻其水痕所至，称物以载之，则校可知矣。’",
+        "passage": "曹冲年少聪慧。孙权曾致巨象，太祖欲知其斤重，访之群下，莫能出其理。冲曰：‘置象大船之上，而刻其水痕所至，称物以载之，则校可知矣。’",
+        "questions": [
+          {
+            "question": "曹冲用什么办法称象？",
+            "options": [
+              "用船和水痕",
+              "用大秤",
+              "用绳子"
+            ],
+            "answer": 0,
+            "explain": "把象放船上，刻水位，再用石头比。"
+          },
+          {
+            "question": "曹冲是个怎样的孩子？",
+            "options": [
+              "聪明爱动脑",
+              "力气大",
+              "调皮"
+            ],
+            "answer": 0,
+            "explain": "他巧妙解决了难题。"
+          }
+        ],
+        "explain": "曹冲以船代秤，利用浮力称象。",
+        "audio": "曹冲称象"
+      },
+      {
+        "id": "m8_gushi_r02",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
+        "passage": "炎帝之少女，名曰女娃。女娃游于东海，溺而不返，故为精卫，常衔西山之木石，以堙于东海。",
+        "questions": [
+          {
+            "question": "精卫原来是？",
+            "options": [
+              "炎帝的女儿女娃",
+              "一只鸟",
+              "东海龙王"
+            ],
+            "answer": 0,
+            "explain": "炎帝之少女，名曰女娃。"
+          },
+          {
+            "question": "精卫衔木石想做什么？",
+            "options": [
+              "填平东海",
+              "造船",
+              "玩耍"
+            ],
+            "answer": 0,
+            "explain": "以堙于东海。"
+          }
+        ],
+        "explain": "精卫化鸟衔石填海，意志坚强。",
+        "audio": "精卫填海"
+      },
+      {
+        "id": "m8_gushi_r03",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "文言文",
+        "question": "虎求百兽而食之，得狐。狐曰：‘子无敢食我也！天帝使我长百兽。’虎以为然，故遂与之行，兽见之皆走。虎不知兽畏己而走也。",
+        "passage": "虎求百兽而食之，得狐。狐曰：‘子无敢食我也！天帝使我长百兽。’虎以为然，故遂与之行，兽见之皆走。虎不知兽畏己而走也。",
+        "questions": [
+          {
+            "question": "百兽看见狐狸和老虎为什么逃跑？",
+            "options": [
+              "它们怕的是老虎",
+              "怕狐狸",
+              "不怕"
+            ],
+            "answer": 0,
+            "explain": "兽畏虎而走。"
+          },
+          {
+            "question": "“狐假虎威”比喻？",
+            "options": [
+              "借别人势力吓人",
+              "勇敢",
+              "聪明"
+            ],
+            "answer": 0,
+            "explain": "狐狸借老虎的威风吓唬百兽。"
+          }
+        ],
+        "explain": "狐狸借老虎威风，比喻仗势欺人。",
+        "audio": "狐假虎威"
+      },
+      {
+        "id": "m8_gushi_f04",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：__寄愁心与明月",
+        "answer": "我",
+        "accept": [
+          "我"
+        ],
+        "explain": "出自《闻王昌龄左迁龙标遥有此寄》：「我寄愁心与明月」。",
+        "audio": "我寄愁心与明月"
+      },
+      {
+        "id": "m8_gushi_f05",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：吟__东指即天涯",
+        "answer": "鞭",
+        "accept": [
+          "鞭"
+        ],
+        "explain": "出自《己亥杂诗》：「吟鞭东指即天涯」。",
+        "audio": "吟鞭东指即天涯"
+      },
+      {
+        "id": "m8_gushi_c06",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《陋室铭》的作者是？",
+        "options": [
+          "龚自珍",
+          "李白",
+          "刘禹锡",
+          "周敦颐"
+        ],
+        "answer": 2,
+        "explain": "《陋室铭》的作者是刘禹锡（唐）。"
+      },
+      {
+        "id": "m8_gushi_f07",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：濯清涟__不妖",
+        "answer": "而",
+        "accept": [
+          "而"
+        ],
+        "explain": "出自《爱莲说》：「濯清涟而不妖」。",
+        "audio": "濯清涟而不妖"
+      },
+      {
+        "id": "m8_gushi_f08",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：随君直到__郎西",
+        "answer": "夜",
+        "accept": [
+          "夜"
+        ],
+        "explain": "出自《闻王昌龄左迁龙标遥有此寄》：「随君直到夜郎西」。",
+        "audio": "随君直到夜郎西"
+      },
+      {
+        "id": "m8_gushi_c09",
+        "type": "choose",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《爱莲说》的作者是？",
+        "options": [
+          "范仲淹",
+          "王安石",
+          "陶渊明",
+          "周敦颐"
+        ],
+        "answer": 3,
+        "explain": "《爱莲说》的作者是周敦颐（宋）。"
+      },
+      {
+        "id": "m8_gushi_f10",
+        "type": "fill",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "古诗补全",
+        "question": "补全诗句：落英__纷",
+        "answer": "缤",
+        "accept": [
+          "缤"
+        ],
+        "explain": "出自《桃花源记》：「落英缤纷」。",
+        "audio": "落英缤纷"
+      }
+    ],
+    "yuedu": [
+      {
+        "id": "m8_yuedu_r01",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "六一儿童节到了，校园里挂满了彩旗。同学们表演节目，脸上挂着笑容。",
+        "passage": "六一儿童节到了，校园里挂满了彩旗。同学们表演节目，脸上挂着笑容。",
+        "questions": [
+          {
+            "question": "故事写的是哪个节日？",
+            "options": [
+              "六一儿童节",
+              "春节",
+              "中秋节"
+            ],
+            "answer": 0,
+            "explain": "六一儿童节。"
+          },
+          {
+            "question": "同学们脸上有什么？",
+            "options": [
+              "笑容",
+              "眼泪",
+              "泥土"
+            ],
+            "answer": 0,
+            "explain": "脸上挂着笑容。"
+          }
+        ],
+        "explain": "快乐的儿童节。"
+      },
+      {
+        "id": "m8_yuedu_r02",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小青蛙住在池塘里，白天睡觉，晚上捉害虫。它是庄稼的好朋友。",
+        "passage": "小青蛙住在池塘里，白天睡觉，晚上捉害虫。它是庄稼的好朋友。",
+        "questions": [
+          {
+            "question": "小青蛙什么时候捉害虫？",
+            "options": [
+              "晚上",
+              "早上",
+              "中午"
+            ],
+            "answer": 0,
+            "explain": "晚上捉害虫。"
+          },
+          {
+            "question": "小青蛙是庄稼的？",
+            "options": [
+              "好朋友",
+              "敌人",
+              "玩具"
+            ],
+            "answer": 0,
+            "explain": "是庄稼的好朋友。"
+          }
+        ],
+        "explain": "青蛙保护庄稼。"
+      },
+      {
+        "id": "m8_yuedu_r03",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "山坡上有一座大风车，风一吹，叶片就转起来，带动机器磨面粉。",
+        "passage": "山坡上有一座大风车，风一吹，叶片就转起来，带动机器磨面粉。",
+        "questions": [
+          {
+            "question": "什么让风车转起来？",
+            "options": [
+              "风",
+              "太阳",
+              "水"
+            ],
+            "answer": 0,
+            "explain": "风一吹叶片转。"
+          },
+          {
+            "question": "风车能做什么？",
+            "options": [
+              "磨面粉",
+              "发电唱歌",
+              "种地"
+            ],
+            "answer": 0,
+            "explain": "带动机器磨面粉。"
+          }
+        ],
+        "explain": "风车利用风力。"
+      },
+      {
+        "id": "m8_yuedu_r04",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小蜗牛背着重重的壳，爬得很慢很慢。它不怕累，一步一步向前走。",
+        "passage": "小蜗牛背着重重的壳，爬得很慢很慢。它不怕累，一步一步向前走。",
+        "questions": [
+          {
+            "question": "小蜗牛爬得怎样？",
+            "options": [
+              "很慢",
+              "很快",
+              "会飞"
+            ],
+            "answer": 0,
+            "explain": "爬得很慢。"
+          },
+          {
+            "question": "小蜗牛身上有什么？",
+            "options": [
+              "重重的壳",
+              "翅膀",
+              "长腿"
+            ],
+            "answer": 0,
+            "explain": "背着重重壳。"
+          }
+        ],
+        "explain": "蜗牛慢但坚持。"
+      },
+      {
+        "id": "m8_yuedu_r05",
+        "type": "read",
+        "grade": "m8",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "图书馆里安安静静，大家都在认真读书。小明也挑了一本故事书看了起来。",
+        "passage": "图书馆里安安静静，大家都在认真读书。小明也挑了一本故事书看了起来。",
+        "questions": [
+          {
+            "question": "图书馆里怎样？",
+            "options": [
+              "安安静静",
+              "吵吵闹闹",
+              "很热闹"
+            ],
+            "answer": 0,
+            "explain": "安安静静。"
+          },
+          {
+            "question": "小明看了什么书？",
+            "options": [
+              "故事书",
+              "课本",
+              "漫画"
+            ],
+            "answer": 0,
+            "explain": "挑了一本故事书。"
+          }
+        ],
+        "explain": "图书馆要安静。"
+      }
+    ]
+  }
+}

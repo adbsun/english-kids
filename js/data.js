@@ -29,5 +29,8 @@ const Data = (() => {
     // —— 数学学科模块：按年级取题库 / 取闯关关卡配置 ——
     mathExercises: (grade) => get(`./data/math/${grade}.json`),
     mathChallenge: () => get('./data/math_challenge.json'),
+    // —— 语文学科模块：按年级取题库 / 取闯关关卡配置（镜像数学，仅前缀 ch） ——
+    chExercises: (grade) => get(`./data/ch/${grade}.json`),
+    chChallenge: () => get('./data/ch_challenge.json'),
   };
 })();

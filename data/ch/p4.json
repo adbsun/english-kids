@@ -1,0 +1,895 @@
+{
+  "grade": "p4",
+  "subject": "ch",
+  "topics": {
+    "pinyin": [
+      {
+        "id": "p4_pinyin_c01",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "k",
+          "ao",
+          "m",
+          "u"
+        ],
+        "answer": 1,
+        "explain": "“ao”是韵母。",
+        "audio": "ao"
+      },
+      {
+        "id": "p4_pinyin_c02",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "e",
+          "üe",
+          "ang",
+          "wu"
+        ],
+        "answer": 3,
+        "explain": "“wu”是整体认读音节。",
+        "audio": "wu"
+      },
+      {
+        "id": "p4_pinyin_f03",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "shǒu → 写出汉字",
+        "answer": "手",
+        "accept": [
+          "手"
+        ],
+        "explain": "shǒu 读作「手」。",
+        "audio": "shǒu"
+      },
+      {
+        "id": "p4_pinyin_c04",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“鸟”的正确读音是？",
+        "options": [
+          "hǎo",
+          "yáng",
+          "dà",
+          "niǎo"
+        ],
+        "answer": 3,
+        "explain": "“鸟”读 niǎo。",
+        "audio": "鸟"
+      },
+      {
+        "id": "p4_pinyin_m05",
+        "type": "match",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "拼音归类",
+        "question": "把拼音和它们的种类连起来",
+        "pairs": [
+          {
+            "left": "b",
+            "right": "声母",
+            "audio": "b",
+            "leftEmoji": "🔤"
+          },
+          {
+            "left": "a",
+            "right": "韵母",
+            "audio": "a",
+            "leftEmoji": "🔡"
+          },
+          {
+            "left": "zhi",
+            "right": "整体认读",
+            "audio": "zhi",
+            "leftEmoji": "🔡"
+          },
+          {
+            "left": "m",
+            "right": "声母",
+            "audio": "m",
+            "leftEmoji": "🔤"
+          }
+        ],
+        "explain": "b是声母；a是韵母；zhi是整体认读；m是声母。"
+      },
+      {
+        "id": "p4_pinyin_c06",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "y",
+          "u",
+          "sh",
+          "d"
+        ],
+        "answer": 2,
+        "explain": "“sh”是声母。",
+        "audio": "sh"
+      },
+      {
+        "id": "p4_pinyin_c07",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "ing",
+          "er",
+          "ao",
+          "ong"
+        ],
+        "answer": 1,
+        "explain": "“er”是韵母。",
+        "audio": "er"
+      },
+      {
+        "id": "p4_pinyin_c08",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "ün",
+          "ui",
+          "wu",
+          "w"
+        ],
+        "answer": 2,
+        "explain": "“wu”是整体认读音节。",
+        "audio": "wu"
+      },
+      {
+        "id": "p4_pinyin_f09",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "hēi → 写出汉字",
+        "answer": "黑",
+        "accept": [
+          "黑"
+        ],
+        "explain": "hēi 读作「黑」。",
+        "audio": "hēi"
+      },
+      {
+        "id": "p4_pinyin_c10",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“奶”的正确读音是？",
+        "options": [
+          "dì",
+          "mā",
+          "lǜ",
+          "nǎi"
+        ],
+        "answer": 3,
+        "explain": "“奶”读 nǎi。",
+        "audio": "奶"
+      },
+      {
+        "id": "p4_pinyin_c12",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "er",
+          "s",
+          "r",
+          "in"
+        ],
+        "answer": 2,
+        "explain": "“r”是声母。",
+        "audio": "r"
+      }
+    ],
+    "shizi": [
+      {
+        "id": "p4_shizi_c01",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“十”字有几画？",
+        "options": [
+          "4",
+          "12",
+          "1",
+          "2"
+        ],
+        "answer": 3,
+        "explain": "“十”有2画。",
+        "audio": "十"
+      },
+      {
+        "id": "p4_shizi_c02",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“爸”的部首是？",
+        "options": [
+          "父",
+          "竹",
+          "马",
+          "纟"
+        ],
+        "answer": 0,
+        "explain": "“爸”的部首是“父”。",
+        "audio": "爸"
+      },
+      {
+        "id": "p4_shizi_c03",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“土”字形最相近的是哪个？",
+        "options": [
+          "爪",
+          "已",
+          "士",
+          "右"
+        ],
+        "answer": 2,
+        "explain": "“土”和“士”是形近字。",
+        "audio": "土"
+      },
+      {
+        "id": "p4_shizi_c04",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“银行”中加点字的读音是？",
+        "options": [
+          "xíng",
+          "háng",
+          "jiāo",
+          "háo"
+        ],
+        "answer": 1,
+        "explain": "“银行”读 háng。",
+        "audio": "银行"
+      },
+      {
+        "id": "p4_shizi_c05",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“马”字有几画？",
+        "options": [
+          "1",
+          "10",
+          "3",
+          "8"
+        ],
+        "answer": 2,
+        "explain": "“马”有3画。",
+        "audio": "马"
+      },
+      {
+        "id": "p4_shizi_c06",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“花”的部首是？",
+        "options": [
+          "女",
+          "艹",
+          "马",
+          "氵"
+        ],
+        "answer": 1,
+        "explain": "“花”的部首是“艹”。",
+        "audio": "花"
+      },
+      {
+        "id": "p4_shizi_c07",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“白”字形最相近的是哪个？",
+        "options": [
+          "令",
+          "玉",
+          "力",
+          "自"
+        ],
+        "answer": 3,
+        "explain": "“白”和“自”是形近字。",
+        "audio": "白"
+      },
+      {
+        "id": "p4_shizi_c08",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“信号”中加点字的读音是？",
+        "options": [
+          "háo",
+          "hào",
+          "chà",
+          "zhòng"
+        ],
+        "answer": 1,
+        "explain": "“信号”读 hào。",
+        "audio": "信号"
+      },
+      {
+        "id": "p4_shizi_c09",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“羊”字有几画？",
+        "options": [
+          "7",
+          "2",
+          "4",
+          "6"
+        ],
+        "answer": 3,
+        "explain": "“羊”有6画。",
+        "audio": "羊"
+      },
+      {
+        "id": "p4_shizi_c10",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“笔”的部首是？",
+        "options": [
+          "鸟",
+          "纟",
+          "竹",
+          "木"
+        ],
+        "answer": 2,
+        "explain": "“笔”的部首是“竹”。",
+        "audio": "笔"
+      },
+      {
+        "id": "p4_shizi_s11",
+        "type": "stroke",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：一",
+        "answer": "一",
+        "accept": [
+          "一"
+        ],
+        "explain": "“一”一共1画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "一",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M40 110 H160"
+          ]
+        }
+      },
+      {
+        "id": "p4_shizi_s12",
+        "type": "stroke",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：二",
+        "answer": "二",
+        "accept": [
+          "二"
+        ],
+        "explain": "“二”一共2画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "二",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M45 75 H155",
+            "M55 130 H145"
+          ]
+        }
+      }
+    ],
+    "ciyu": [
+      {
+        "id": "p4_ciyu_c01",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“开始”的近义词是？",
+        "options": [
+          "开端",
+          "仔细",
+          "干净",
+          "本事"
+        ],
+        "answer": 0,
+        "explain": "“开始”和“开端”意思相近。",
+        "audio": "开始"
+      },
+      {
+        "id": "p4_ciyu_c02",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“远”的反义词是？",
+        "options": [
+          "对",
+          "胖",
+          "近",
+          "真"
+        ],
+        "answer": 2,
+        "explain": "“远”和“近”意思相反。",
+        "audio": "远"
+      },
+      {
+        "id": "p4_ciyu_f03",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 影无踪",
+        "answer": "无",
+        "accept": [
+          "无"
+        ],
+        "explain": "完整成语是「无影无踪」。",
+        "audio": "无影无踪"
+      },
+      {
+        "id": "p4_ciyu_f04",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“花”组一个词",
+        "answer": "花朵",
+        "accept": [
+          "花朵",
+          "花草",
+          "花园"
+        ],
+        "explain": "可以组：花朵、花草、花园。",
+        "audio": "花"
+      },
+      {
+        "id": "p4_ciyu_c05",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "妈妈的眼睛（明亮 黑暗）又温柔。",
+        "options": [
+          "睡觉",
+          "明亮",
+          "黑暗",
+          "破坏"
+        ],
+        "answer": 1,
+        "explain": "这里应选“明亮”。",
+        "audio": "明亮"
+      },
+      {
+        "id": "p4_ciyu_c06",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“本领”的近义词是？",
+        "options": [
+          "伙伴",
+          "帮助",
+          "仔细",
+          "本事"
+        ],
+        "answer": 3,
+        "explain": "“本领”和“本事”意思相近。",
+        "audio": "本领"
+      },
+      {
+        "id": "p4_ciyu_c07",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“开”的反义词是？",
+        "options": [
+          "女",
+          "慢",
+          "美",
+          "关"
+        ],
+        "answer": 3,
+        "explain": "“开”和“关”意思相反。",
+        "audio": "开"
+      },
+      {
+        "id": "p4_ciyu_f08",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 上八下",
+        "answer": "七",
+        "accept": [
+          "七"
+        ],
+        "explain": "完整成语是「七上八下」。",
+        "audio": "七上八下"
+      },
+      {
+        "id": "p4_ciyu_f09",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“水”组一个词",
+        "answer": "水果",
+        "accept": [
+          "水果",
+          "河水",
+          "喝水"
+        ],
+        "explain": "可以组：水果、河水、喝水。",
+        "audio": "水"
+      },
+      {
+        "id": "p4_ciyu_c10",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "我们（认真 马虎）地写作业。",
+        "options": [
+          "热闹",
+          "弄乱",
+          "马虎",
+          "认真"
+        ],
+        "answer": 3,
+        "explain": "这里应选“认真”。",
+        "audio": "认真"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "p4_gushi_f01",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__禾日当午",
+        "answer": "锄",
+        "accept": [
+          "锄"
+        ],
+        "explain": "原句是：「锄禾日当午」（出自《悯农》）。",
+        "audio": "锄禾日当午"
+      },
+      {
+        "id": "p4_gushi_f02",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：汗__禾下土",
+        "answer": "滴",
+        "accept": [
+          "滴"
+        ],
+        "explain": "原句是：「汗滴禾下土」（出自《悯农》）。",
+        "audio": "汗滴禾下土"
+      },
+      {
+        "id": "p4_gushi_f03",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《敕勒歌》中，“天似穹庐”的下一句是？",
+        "answer": "笼盖四野",
+        "accept": [
+          "笼盖四野"
+        ],
+        "explain": "下一句是：「笼盖四野」。",
+        "audio": "天似穹庐"
+      },
+      {
+        "id": "p4_gushi_c04",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《夜宿山寺》的作者是？",
+        "options": [
+          "贺知章",
+          "李白",
+          "柳宗元",
+          "白居易"
+        ],
+        "answer": 1,
+        "explain": "《夜宿山寺》的作者是李白（唐）。"
+      },
+      {
+        "id": "p4_gushi_c05",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《咏柳》是哪个朝代的作品？",
+        "options": [
+          "宋",
+          "唐",
+          "清",
+          "宋"
+        ],
+        "answer": 1,
+        "explain": "《咏柳》是唐的作品。",
+        "audio": "咏柳"
+      },
+      {
+        "id": "p4_gushi_f06",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__采白莲回",
+        "answer": "偷",
+        "accept": [
+          "偷"
+        ],
+        "explain": "原句是：「偷采白莲回」（出自《池上》）。",
+        "audio": "偷采白莲回"
+      },
+      {
+        "id": "p4_gushi_f07",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：不知细叶谁裁__",
+        "answer": "出",
+        "accept": [
+          "出"
+        ],
+        "explain": "原句是：「不知细叶谁裁出」（出自《咏柳》）。",
+        "audio": "不知细叶谁裁出"
+      },
+      {
+        "id": "p4_gushi_c09",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《小池》的作者是？",
+        "options": [
+          "杨万里",
+          "李峤",
+          "孟浩然",
+          "李白"
+        ],
+        "answer": 0,
+        "explain": "《小池》的作者是杨万里（宋）。"
+      },
+      {
+        "id": "p4_gushi_c10",
+        "type": "choose",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《江雪》是哪个朝代的作品？",
+        "options": [
+          "唐",
+          "宋",
+          "北朝",
+          "宋"
+        ],
+        "answer": 0,
+        "explain": "《江雪》是唐的作品。",
+        "audio": "江雪"
+      },
+      {
+        "id": "p4_gushi_f11",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__毛浮绿水",
+        "answer": "白",
+        "accept": [
+          "白"
+        ],
+        "explain": "原句是：「白毛浮绿水」（出自《咏鹅》）。",
+        "audio": "白毛浮绿水"
+      },
+      {
+        "id": "p4_gushi_f12",
+        "type": "fill",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：一__一枯荣",
+        "answer": "岁",
+        "accept": [
+          "岁"
+        ],
+        "explain": "原句是：「一岁一枯荣」（出自《赋得古原草送别》）。",
+        "audio": "一岁一枯荣"
+      }
+    ],
+    "yuedu": [
+      {
+        "id": "p4_yuedu_r01",
+        "type": "read",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "晚上，月亮挂在天上，像一只弯弯的小船。星星眨着眼睛，陪着月亮。",
+        "passage": "晚上，月亮挂在天上，像一只弯弯的小船。星星眨着眼睛，陪着月亮。",
+        "questions": [
+          {
+            "question": "月亮像什么？",
+            "options": [
+              "弯弯的小船",
+              "大树",
+              "房子"
+            ],
+            "answer": 0,
+            "explain": "月亮像弯弯的小船。"
+          },
+          {
+            "question": "谁陪着月亮？",
+            "options": [
+              "星星",
+              "太阳",
+              "云"
+            ],
+            "answer": 0,
+            "explain": "星星眨眼睛陪着月亮。"
+          }
+        ],
+        "explain": "描写夜空的美丽。"
+      },
+      {
+        "id": "p4_yuedu_r02",
+        "type": "read",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "一群小蚂蚁发现了一块饼干。它们齐心协力，把饼干搬回了家。",
+        "passage": "一群小蚂蚁发现了一块饼干。它们齐心协力，把饼干搬回了家。",
+        "questions": [
+          {
+            "question": "小蚂蚁怎么把饼干搬回家的？",
+            "options": [
+              "齐心协力",
+              "一只蚂蚁扛",
+              "丢掉"
+            ],
+            "answer": 0,
+            "explain": "大家齐心协力搬回家。"
+          },
+          {
+            "question": "这个故事说明？",
+            "options": [
+              "团结力量大",
+              "蚂蚁很小",
+              "饼干好吃"
+            ],
+            "answer": 0,
+            "explain": "大家齐心才能办成事。"
+          }
+        ],
+        "explain": "团结就是力量。"
+      },
+      {
+        "id": "p4_yuedu_r03",
+        "type": "read",
+        "grade": "p4",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "天空乌云密布，下起了大雨。小青蛙在荷叶上快乐地唱歌。",
+        "passage": "天空乌云密布，下起了大雨。小青蛙在荷叶上快乐地唱歌。",
+        "questions": [
+          {
+            "question": "谁在荷叶上唱歌？",
+            "options": [
+              "小青蛙",
+              "小鸟",
+              "小鱼"
+            ],
+            "answer": 0,
+            "explain": "小青蛙在荷叶上唱歌。"
+          },
+          {
+            "question": "天气怎样？",
+            "options": [
+              "下大雨",
+              "出太阳",
+              "下雪"
+            ],
+            "answer": 0,
+            "explain": "天空乌云密布下大雨。"
+          }
+        ],
+        "explain": "夏天下雨的景象。"
+      }
+    ]
+  }
+}

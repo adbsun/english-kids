@@ -1,9 +1,9 @@
 /* ============ 数学学科模块 · 全部逻辑 ============
- * 全局对象：Math（renderHome / renderPractice / renderChallenge / renderResult / renderWrong / onAct / nav / clearAll）
+ * 全局对象：MathMod（renderHome / renderPractice / renderChallenge / renderResult / renderWrong / onAct / nav / clearAll）
  * 内部：MathSession（练习/闯关/错题重练 统一会话引擎）、MathStore（3 个独立 localStorage 命名空间）
  *
  * 契约与红线：
- *  1) 模块挂载 window.Math，供 app.js 路由分发（mth-* 统一转发，范式同 ex-/game-/path-）。
+ *  1) 模块挂载 window.MathMod，供 app.js 路由分发（mth-* 统一转发，范式同 ex-/game-/path-）。
  *  2) TTS.speak 仅在「🔊 读题（mth-play）」点击手势内【同步】调用，
  *     绝不包 setTimeout / async / Promise 移出手势（TTS 红线）。
  *  3) timer 超时只做【纯视觉】反馈 + clearInterval，绝不调用 TTS（独立红线）。
@@ -863,7 +863,7 @@
       else if (act === 'mth-wrong-clear') { MathStore.clearWrong(); renderWrong(activeView); }
       else if (act === 'mth-wrong-redo-all') { startWrongRedo(activeView); }
     } catch (err) {
-      console.warn('Math.onAct error:', err);
+      console.warn('MathMod.onAct error:', err);
     }
   }
 
@@ -883,7 +883,7 @@
   }
 
   /* ============================ 对外暴露 ============================ */
-  window.Math = {
+  window.MathMod = {
     renderHome,
     renderPractice,
     renderChallenge,

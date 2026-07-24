@@ -1,60 +1,46 @@
 sequenceDiagram
     actor U as 用户
-    participant V as #view
-    participant App as app.route / bindEvents
-    participant Ex as Exercises
+    participant A as app.js (route/dispatchChinese)
+    participant C as ChiMod
     participant D as Data
-    participant B as ExerciseBank(JSON)
-    participant TTS as TTS
-    participant ES as ExStore(localStorage)
+    participant S as ChiStore
+    participant V as #view DOM
 
-    Note over U,App: ① 进入模块
-    U->>V: 点底部导航「📝 练习」
-    App->>App: location.hash = '#/exercises'
-    App->>Ex: renderHome(view)
-    Ex->>V: 渲染 模式 / 年级 / 知识点 选择卡片
+    U->>A: 点「语文」卡片 (location.hash=#/ch)
+    A->>A: route() → dispatchChinese(view,'#/ch')
+    A->>C: ChiMod.renderHome(view)
+    C->>S: wrongCount()
+    C->>V: 渲染首页（年级/知识点/模式卡）
 
-    Note over U,Ex: ② 选模式 + 年级 + 知识点 → 开始
-    U->>V: 选 刷题 / 年级p3 / 词汇
-    U->>V: 点「开始练习」(data-act=ex-start)
-    V->>App: act='ex-start' → location.hash='#/exercises/practice/p3/vocab'
-    App->>Ex: renderPractice(view,'p3','vocab')
-    Ex->>D: exercises('p3')
-    D->>B: fetch data/exercises/p3.json（或 __DATA__ 内联兜底）
-    B-->>D: ExerciseBank
-    D-->>Ex: ExerciseBank
-    Ex->>Ex: 按 topic=vocab + types 过滤 → 洗牌构建 queue
-    Ex->>V: 渲染第 1 题卡片（choose/fill/listen/match）
+    U->>V: 选「一年级」→ 选「拼音」
+    V->>A: location.hash=#/ch/practice/p1/pinyin
+    A->>C: ChiMod.renderPractice(view,'p1','pinyin')
+    C->>D: chExercises('p1')
+    D-->>C: {topics:{pinyin:[...]}}
+    C->>C: new ChiSession + buildQueue(shuffle)
+    C->>V: renderQuestion() 渲染单题
 
-    Note over U,TTS: ③ 发音（🔴 点击手势内【同步】调用，无 setTimeout/async）
-    U->>V: 点 🔊 (data-act=ex-play / ex-listen)
-    V->>App: act.startsWith('ex-') → Exercises.onAct
-    App->>Ex: onAct('ex-play', t)
-    Ex->>TTS: TTS.speak(t.dataset.text)  %% 同步·手势内·禁止包裹定时器
-    TTS-->>U: 朗读 audio 字段
+    Note over U,V: 题型交互（choose/fill/match/read）
+    U->>V: 点选项/填字/连线
+    V->>C: ChiMod.onAct('ch-opt'|'ch-submit'|'ch-match', t, e)
+    C->>C: 判分 → event(correct,item)
+    C->>S: addWrong(snapshot)/removeWrong
+    C->>V: 反馈 + nextBtn
 
-    Note over U,Ex: ④ 作答与判分（同步）
-    U->>V: 选选项(ex-opt) / 提交(ex-submit)
-    V->>Ex: onAct('ex-opt', t, i)
-    Ex->>Ex: judge(i) 同步判分
-    Ex->>V: 高亮正确/错误 + 解析 + 连击动画
-    Ex->>V: 渲染「下一题」(ex-next)
+    Note over U,C: 🔴 TTS 红线：仅在点击手势内【同步】调用
+    U->>V: 点「🔊 读拼音」(ch-play)
+    V->>C: ChiMod.onAct('ch-play', t, e)
+    C->>C: TTS.speak(t.dataset.text)  %% 同步，绝无 setTimeout/async/Promise
 
-    U->>V: 点「下一题」
-    V->>Ex: onAct('ex-next')
-    Ex->>Ex: next()；current()?
-    alt 还有题
-        Ex->>V: 渲染下一题
-    else 完成
-        Ex->>Ex: settle() → Summary
-        Ex->>ES: saveProgress('p3','vocab', Summary)
-        Ex->>V: renderResult(view, Summary)
-    end
+    Note over U,C: 笔顺动画（纯 CSS，不调 TTS）
+    U->>V: 点笔顺演示(ch-stroke-play)
+    V->>C: ChiMod.onAct('ch-stroke-play', t, e)
+    C->>V: 重播 .ch-stroke（stroke-dashoffset 顺序动画）
 
-    Note over U,ES: ⑤ 结果页 → 错题本
-    U->>V: 点「看错题」(ex-wrong)
-    Ex->>ES: listWrong()
-    ES-->>Ex: WrongItem[]
-    Ex->>V: renderWrong(view) 列表
-    U->>V: 点「重练错题」(ex-wrong-practice)
-    Ex->>Ex: 用 WrongItem[] 构建 queue → renderPractice
+    U->>V: 点「下一题」→ 末题「看结果」
+    V->>C: ChiMod.onAct('ch-next')
+    C->>C: finishSession() → computeStars
+    C->>S: recordSession / setStars
+    C->>A: location.hash=#/ch/result
+    A->>C: ChiMod.renderResult(view)
+    C->>A: location.hash=#/ch/wrong | #/ch

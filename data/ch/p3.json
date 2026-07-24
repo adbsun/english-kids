@@ -1,0 +1,946 @@
+{
+  "grade": "p3",
+  "subject": "ch",
+  "topics": {
+    "pinyin": [
+      {
+        "id": "p3_pinyin_c01",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "o",
+          "a",
+          "ai",
+          "u"
+        ],
+        "answer": 0,
+        "explain": "“o”是韵母。",
+        "audio": "o"
+      },
+      {
+        "id": "p3_pinyin_c02",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "yuan",
+          "yin",
+          "yun",
+          "d"
+        ],
+        "answer": 1,
+        "explain": "“yin”是整体认读音节。",
+        "audio": "yin"
+      },
+      {
+        "id": "p3_pinyin_f03",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "dì di → 写出汉字",
+        "answer": "弟弟",
+        "accept": [
+          "弟弟"
+        ],
+        "explain": "dì di 读作「弟弟」。",
+        "audio": "dì di"
+      },
+      {
+        "id": "p3_pinyin_c04",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“日”的正确读音是？",
+        "options": [
+          "dì",
+          "rì",
+          "xuě",
+          "lǜ"
+        ],
+        "answer": 1,
+        "explain": "“日”读 rì。",
+        "audio": "日"
+      },
+      {
+        "id": "p3_pinyin_m05",
+        "type": "match",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "拼音归类",
+        "question": "把拼音和它们的种类连起来",
+        "pairs": [
+          {
+            "left": "b",
+            "right": "声母",
+            "audio": "b",
+            "leftEmoji": "📝"
+          },
+          {
+            "left": "a",
+            "right": "韵母",
+            "audio": "a",
+            "leftEmoji": "🔡"
+          },
+          {
+            "left": "zhi",
+            "right": "整体认读",
+            "audio": "zhi",
+            "leftEmoji": "🔤"
+          },
+          {
+            "left": "m",
+            "right": "声母",
+            "audio": "m",
+            "leftEmoji": "🔡"
+          }
+        ],
+        "explain": "b是声母；a是韵母；zhi是整体认读；m是声母。"
+      },
+      {
+        "id": "p3_pinyin_c06",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "eng",
+          "t",
+          "un",
+          "h"
+        ],
+        "answer": 1,
+        "explain": "“t”是声母。",
+        "audio": "t"
+      },
+      {
+        "id": "p3_pinyin_c07",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "ou",
+          "ai",
+          "sh",
+          "un"
+        ],
+        "answer": 1,
+        "explain": "“ai”是韵母。",
+        "audio": "ai"
+      },
+      {
+        "id": "p3_pinyin_c08",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "ye",
+          "ü",
+          "g",
+          "er"
+        ],
+        "answer": 0,
+        "explain": "“ye”是整体认读音节。",
+        "audio": "ye"
+      },
+      {
+        "id": "p3_pinyin_f09",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "看拼音写汉字",
+        "question": "dà → 写出汉字",
+        "answer": "大",
+        "accept": [
+          "大"
+        ],
+        "explain": "dà 读作「大」。",
+        "audio": "dà"
+      },
+      {
+        "id": "p3_pinyin_c10",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "选正确读音",
+        "question": "“爷”的正确读音是？",
+        "options": [
+          "yún",
+          "cǎo",
+          "yé",
+          "fēng"
+        ],
+        "answer": 2,
+        "explain": "“爷”读 yé。",
+        "audio": "爷"
+      },
+      {
+        "id": "p3_pinyin_c12",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "声母",
+        "question": "下面哪个是声母？",
+        "options": [
+          "ün",
+          "f",
+          "l",
+          "sh"
+        ],
+        "answer": 3,
+        "explain": "“sh”是声母。",
+        "audio": "sh"
+      },
+      {
+        "id": "p3_pinyin_c13",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "韵母",
+        "question": "下面哪个是韵母？",
+        "options": [
+          "i",
+          "an",
+          "o",
+          "ün"
+        ],
+        "answer": 3,
+        "explain": "“ün”是韵母。",
+        "audio": "ün"
+      },
+      {
+        "id": "p3_pinyin_c14",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "pinyin",
+        "point": "整体认读",
+        "question": "下面哪个是整体认读音节？",
+        "options": [
+          "ying",
+          "en",
+          "ie",
+          "ü"
+        ],
+        "answer": 0,
+        "explain": "“ying”是整体认读音节。",
+        "audio": "ying"
+      }
+    ],
+    "shizi": [
+      {
+        "id": "p3_shizi_c01",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“白”字有几画？",
+        "options": [
+          "5",
+          "8",
+          "11",
+          "6"
+        ],
+        "answer": 0,
+        "explain": "“白”有5画。",
+        "audio": "白"
+      },
+      {
+        "id": "p3_shizi_c02",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“妈”的部首是？",
+        "options": [
+          "氵",
+          "女",
+          "鱼",
+          "父"
+        ],
+        "answer": 1,
+        "explain": "“妈”的部首是“女”。",
+        "audio": "妈"
+      },
+      {
+        "id": "p3_shizi_c03",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“抱”字形最相近的是哪个？",
+        "options": [
+          "力",
+          "玉",
+          "跑",
+          "令"
+        ],
+        "answer": 2,
+        "explain": "“抱”和“跑”是形近字。",
+        "audio": "抱"
+      },
+      {
+        "id": "p3_shizi_c04",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“银行”中加点字的读音是？",
+        "options": [
+          "bó",
+          "hái",
+          "xíng",
+          "háng"
+        ],
+        "answer": 3,
+        "explain": "“银行”读 háng。",
+        "audio": "银行"
+      },
+      {
+        "id": "p3_shizi_c05",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“我”字有几画？",
+        "options": [
+          "6",
+          "4",
+          "12",
+          "7"
+        ],
+        "answer": 3,
+        "explain": "“我”有7画。",
+        "audio": "我"
+      },
+      {
+        "id": "p3_shizi_c06",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“跑”的部首是？",
+        "options": [
+          "⻊",
+          "口",
+          "马",
+          "讠"
+        ],
+        "answer": 0,
+        "explain": "“跑”的部首是“⻊”。",
+        "audio": "跑"
+      },
+      {
+        "id": "p3_shizi_c07",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "形近字",
+        "question": "和“土”字形最相近的是哪个？",
+        "options": [
+          "太",
+          "士",
+          "令",
+          "处"
+        ],
+        "answer": 1,
+        "explain": "“土”和“士”是形近字。",
+        "audio": "土"
+      },
+      {
+        "id": "p3_shizi_c08",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "多音字",
+        "question": "“教室”中加点字的读音是？",
+        "options": [
+          "jiào",
+          "jiāo",
+          "chóng",
+          "zhòng"
+        ],
+        "answer": 0,
+        "explain": "“教室”读 jiào。",
+        "audio": "教室"
+      },
+      {
+        "id": "p3_shizi_c09",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔画数",
+        "question": "“山”字有几画？",
+        "options": [
+          "8",
+          "3",
+          "5",
+          "12"
+        ],
+        "answer": 1,
+        "explain": "“山”有3画。",
+        "audio": "山"
+      },
+      {
+        "id": "p3_shizi_c10",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "偏旁部首",
+        "question": "“妹”的部首是？",
+        "options": [
+          "竹",
+          "女",
+          "讠",
+          "氵"
+        ],
+        "answer": 1,
+        "explain": "“妹”的部首是“女”。",
+        "audio": "妹"
+      },
+      {
+        "id": "p3_shizi_s11",
+        "type": "stroke",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：一",
+        "answer": "一",
+        "accept": [
+          "一"
+        ],
+        "explain": "“一”一共1画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "一",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M40 110 H160"
+          ]
+        }
+      },
+      {
+        "id": "p3_shizi_s12",
+        "type": "stroke",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "shizi",
+        "point": "笔顺",
+        "question": "看笔顺，写出这个字：二",
+        "answer": "二",
+        "accept": [
+          "二"
+        ],
+        "explain": "“二”一共2画，跟着笔顺写一写。",
+        "stroke": {
+          "char": "二",
+          "viewBox": "0 0 200 200",
+          "paths": [
+            "M45 75 H155",
+            "M55 130 H145"
+          ]
+        }
+      }
+    ],
+    "ciyu": [
+      {
+        "id": "p3_ciyu_c01",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“干净”的近义词是？",
+        "options": [
+          "小",
+          "开心",
+          "突然",
+          "整洁"
+        ],
+        "answer": 3,
+        "explain": "“干净”和“整洁”意思相近。",
+        "audio": "干净"
+      },
+      {
+        "id": "p3_ciyu_c02",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“真”的反义词是？",
+        "options": [
+          "进",
+          "新",
+          "丑",
+          "假"
+        ],
+        "answer": 3,
+        "explain": "“真”和“假”意思相反。",
+        "audio": "真"
+      },
+      {
+        "id": "p3_ciyu_f03",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 顾茅庐",
+        "answer": "三",
+        "accept": [
+          "三"
+        ],
+        "explain": "完整成语是「三顾茅庐」。",
+        "audio": "三顾茅庐"
+      },
+      {
+        "id": "p3_ciyu_f04",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“王”组一个词",
+        "answer": "王子",
+        "accept": [
+          "王子",
+          "国王",
+          "大王"
+        ],
+        "explain": "可以组：王子、国王、大王。",
+        "audio": "王"
+      },
+      {
+        "id": "p3_ciyu_c05",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "我们（认真 马虎）地写作业。",
+        "options": [
+          "认真",
+          "关闭",
+          "马虎",
+          "生气"
+        ],
+        "answer": 0,
+        "explain": "这里应选“认真”。",
+        "audio": "认真"
+      },
+      {
+        "id": "p3_ciyu_c06",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "近义词",
+        "question": "“干净”的近义词是？",
+        "options": [
+          "伙伴",
+          "完毕",
+          "整洁",
+          "帮忙"
+        ],
+        "answer": 2,
+        "explain": "“干净”和“整洁”意思相近。",
+        "audio": "干净"
+      },
+      {
+        "id": "p3_ciyu_c07",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "反义词",
+        "question": "“远”的反义词是？",
+        "options": [
+          "前",
+          "近",
+          "上",
+          "白"
+        ],
+        "answer": 1,
+        "explain": "“远”和“近”意思相反。",
+        "audio": "远"
+      },
+      {
+        "id": "p3_ciyu_f08",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "成语填空",
+        "question": "__ 望无际",
+        "answer": "一",
+        "accept": [
+          "一"
+        ],
+        "explain": "完整成语是「一望无际」。",
+        "audio": "一望无际"
+      },
+      {
+        "id": "p3_ciyu_f09",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "组词",
+        "question": "用“山”组一个词",
+        "answer": "高山",
+        "accept": [
+          "高山",
+          "山上",
+          "大山"
+        ],
+        "explain": "可以组：高山、山上、大山。",
+        "audio": "山"
+      },
+      {
+        "id": "p3_ciyu_c10",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "ciyu",
+        "point": "选词填空",
+        "question": "这道题很（简单 困难），我会做。",
+        "options": [
+          "黑暗",
+          "简单",
+          "困难",
+          "破坏"
+        ],
+        "answer": 1,
+        "explain": "这里应选“简单”。",
+        "audio": "简单"
+      }
+    ],
+    "gushi": [
+      {
+        "id": "p3_gushi_f01",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__舟蓑笠翁",
+        "answer": "孤",
+        "accept": [
+          "孤"
+        ],
+        "explain": "原句是：「孤舟蓑笠翁」（出自《江雪》）。",
+        "audio": "孤舟蓑笠翁"
+      },
+      {
+        "id": "p3_gushi_f02",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：红__拨清波",
+        "answer": "掌",
+        "accept": [
+          "掌"
+        ],
+        "explain": "原句是：「红掌拨清波」（出自《咏鹅》）。",
+        "audio": "红掌拨清波"
+      },
+      {
+        "id": "p3_gushi_f03",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《静夜思》中，“床前明月光”的下一句是？",
+        "answer": "疑是地上霜",
+        "accept": [
+          "疑是地上霜"
+        ],
+        "explain": "下一句是：「疑是地上霜」。",
+        "audio": "床前明月光"
+      },
+      {
+        "id": "p3_gushi_c04",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《敕勒歌》的作者是？",
+        "options": [
+          "孟浩然",
+          "李白",
+          "北朝民歌",
+          "李白"
+        ],
+        "answer": 2,
+        "explain": "《敕勒歌》的作者是北朝民歌（北朝）。"
+      },
+      {
+        "id": "p3_gushi_c05",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《小池》是哪个朝代的作品？",
+        "options": [
+          "唐",
+          "唐",
+          "宋",
+          "唐"
+        ],
+        "answer": 2,
+        "explain": "《小池》是宋的作品。",
+        "audio": "小池"
+      },
+      {
+        "id": "p3_gushi_f06",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__日依山尽",
+        "answer": "白",
+        "accept": [
+          "白"
+        ],
+        "explain": "原句是：「白日依山尽」（出自《登鹳雀楼》）。",
+        "audio": "白日依山尽"
+      },
+      {
+        "id": "p3_gushi_f07",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：碧玉妆成一树__",
+        "answer": "高",
+        "accept": [
+          "高"
+        ],
+        "explain": "原句是：「碧玉妆成一树高」（出自《咏柳》）。",
+        "audio": "碧玉妆成一树高"
+      },
+      {
+        "id": "p3_gushi_f08",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "默写",
+        "question": "《江雪》中，“孤舟蓑笠翁”的下一句是？",
+        "answer": "独钓寒江雪",
+        "accept": [
+          "独钓寒江雪"
+        ],
+        "explain": "下一句是：「独钓寒江雪」。",
+        "audio": "孤舟蓑笠翁"
+      },
+      {
+        "id": "p3_gushi_c09",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "作者",
+        "question": "《敕勒歌》的作者是？",
+        "options": [
+          "杜甫",
+          "北朝民歌",
+          "杨万里",
+          "孟浩然"
+        ],
+        "answer": 1,
+        "explain": "《敕勒歌》的作者是北朝民歌（北朝）。"
+      },
+      {
+        "id": "p3_gushi_c10",
+        "type": "choose",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "朝代",
+        "question": "《古朗月行》是哪个朝代的作品？",
+        "options": [
+          "清",
+          "宋",
+          "宋",
+          "唐"
+        ],
+        "answer": 3,
+        "explain": "《古朗月行》是唐的作品。",
+        "audio": "古朗月行"
+      },
+      {
+        "id": "p3_gushi_f11",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：__在此山中",
+        "answer": "只",
+        "accept": [
+          "只"
+        ],
+        "explain": "原句是：「只在此山中」（出自《寻隐者不遇》）。",
+        "audio": "只在此山中"
+      },
+      {
+        "id": "p3_gushi_f12",
+        "type": "fill",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "gushi",
+        "point": "补全诗句",
+        "question": "补全诗句：更__一层楼",
+        "answer": "上",
+        "accept": [
+          "上"
+        ],
+        "explain": "原句是：「更上一层楼」（出自《登鹳雀楼》）。",
+        "audio": "更上一层楼"
+      }
+    ],
+    "yuedu": [
+      {
+        "id": "p3_yuedu_r01",
+        "type": "read",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小猫跟着妈妈去河边钓鱼。它一会儿追蝴蝶，一会儿捉蜻蜓，一条鱼也没钓到。",
+        "passage": "小猫跟着妈妈去河边钓鱼。它一会儿追蝴蝶，一会儿捉蜻蜓，一条鱼也没钓到。",
+        "questions": [
+          {
+            "question": "小猫为什么没钓到鱼？",
+            "options": [
+              "它不专心",
+              "河里没鱼",
+              "妈妈钓走了"
+            ],
+            "answer": 0,
+            "explain": "小猫一会儿追蝴蝶一会儿捉蜻蜓，不专心。"
+          },
+          {
+            "question": "这个故事告诉我们？",
+            "options": [
+              "做事要专心",
+              "要追蝴蝶",
+              "鱼不好吃"
+            ],
+            "answer": 0,
+            "explain": "三心二意做不成事。"
+          }
+        ],
+        "explain": "做事要专心致志。"
+      },
+      {
+        "id": "p3_yuedu_r02",
+        "type": "read",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "春风轻轻地吹，吹绿了柳树，吹开了桃花。小鸟在枝头唱着歌。",
+        "passage": "春风轻轻地吹，吹绿了柳树，吹开了桃花。小鸟在枝头唱着歌。",
+        "questions": [
+          {
+            "question": "春风把什么吹绿了？",
+            "options": [
+              "柳树",
+              "桃花",
+              "小鸟"
+            ],
+            "answer": 0,
+            "explain": "春风吹绿了柳树。"
+          },
+          {
+            "question": "这段话写的是哪个季节？",
+            "options": [
+              "春天",
+              "夏天",
+              "秋天"
+            ],
+            "answer": 0,
+            "explain": "春风、柳树、桃花都是春天。"
+          }
+        ],
+        "explain": "描写春天的景象。"
+      },
+      {
+        "id": "p3_yuedu_r03",
+        "type": "read",
+        "grade": "p3",
+        "subject": "ch",
+        "topic": "yuedu",
+        "point": "阅读理解",
+        "question": "小熊在山坡上种了一棵小树。它每天浇水，小树慢慢长高了。",
+        "passage": "小熊在山坡上种了一棵小树。它每天浇水，小树慢慢长高了。",
+        "questions": [
+          {
+            "question": "小熊种了什么？",
+            "options": [
+              "一棵小树",
+              "一朵花",
+              "一棵草"
+            ],
+            "answer": 0,
+            "explain": "小熊种了一棵小树。"
+          },
+          {
+            "question": "小树为什么长高了？",
+            "options": [
+              "小熊每天浇水",
+              "自己长的",
+              "被风吹的"
+            ],
+            "answer": 0,
+            "explain": "小熊每天浇水，小树慢慢长高。"
+          }
+        ],
+        "explain": "付出劳动才有收获。"
+      }
+    ]
+  }
+}
